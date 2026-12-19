@@ -196,7 +196,8 @@ def _run_capture_loop(
             else:
                 lights_api_app = build_lights_api(lights.config, lights)
                 lights_api_config = uvicorn.Config(
-                    lights_api_app, host="127.0.0.1", port=lights_api_port, log_level="warning"
+                    lights_api_app, host="127.0.0.1", port=lights_api_port, log_level="warning",
+                    log_config=None,   # sans console (pythonw), la config de journal d'uvicorn plante
                 )
                 lights_api_server = uvicorn.Server(lights_api_config)
                 asyncio.ensure_future(lights_api_server.serve())
