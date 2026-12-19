@@ -36,15 +36,11 @@ L'installateur fabrique les fichiers `.icuewidget` à importer dans iCUE.
 
 Ouvre une « Issue » sur ce dépôt. N'y colle jamais de clé, de phrase secrète ni de journal complet. Le détail de ce qui quitte ton PC est dans `NOTICE.html`, partie « Tes données ».
 
-<!-- DON PAYPAL : à activer en remplaçant TON_PSEUDO_PAYPAL et NOM_AFFICHÉ, puis en retirant ces marques de commentaire.
-
 ## Soutenir le projet
 
-[![Faire un don avec PayPal](https://img.shields.io/badge/Faire%20un%20don-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/TON_PSEUDO_PAYPAL)
+[![Faire un don avec PayPal](https://img.shields.io/badge/Faire%20un%20don-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/jesfr306)
 
-Don libre et facultatif à **NOM_AFFICHÉ**, l'auteur d'ARIA Share, pour le développement de l'outil. Roberts Space Industries ne collecte pas ces dons et ne les cautionne pas. Un don ne donne aucun avantage : ni fonction, ni accès anticipé, ni assistance prioritaire.
-
--->
+Don libre et facultatif à **jesfr306**, l'auteur d'ARIA Share, pour le développement de l'outil. Roberts Space Industries ne collecte pas ces dons et ne les cautionne pas. Un don ne donne aucun avantage : ni fonction, ni accès anticipé, ni assistance prioritaire.
 
 ## Pour les développeurs
 
