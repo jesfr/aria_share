@@ -1,0 +1,6349 @@
+[
+  {
+    "key": "RPOD_S3_FSKI_9x_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rocket_pods/rpod_s3_fski_9x_s3.xml",
+    "name": "Jericho XL",
+    "manufacturer": "FSKI",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Rocket",
+    "fire_modes": [
+      {
+        "mode_name": "Rapid",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 2100.0,
+        "projectile_speed": 700.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RPOD_S1_HRST_6x_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rocket_pods/rpod_s1_hrst_6x_s1.xml",
+    "name": "Jericho",
+    "manufacturer": "HRST",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Rocket",
+    "fire_modes": [
+      {
+        "mode_name": "Rapid",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 2100.0,
+        "projectile_speed": 700.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RPOD_S2_THCN_8x_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rocket_pods/rpod_s2_thcn_8x_s2.xml",
+    "name": "Liberator Prime",
+    "manufacturer": "THCN",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Rocket",
+    "fire_modes": [
+      {
+        "mode_name": "Rapid",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 2100.0,
+        "projectile_speed": 700.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RPOD_S2_HRST_12x_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rocket_pods/rpod_s2_hrst_12x_s1.xml",
+    "name": "Jericho X",
+    "manufacturer": "HRST",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Rocket",
+    "fire_modes": [
+      {
+        "mode_name": "Rapid",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 2100.0,
+        "projectile_speed": 700.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RPOD_S3_THCN_12x_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rocket_pods/rpod_s3_thcn_12x_s2.xml",
+    "name": "Liberator Ultra",
+    "manufacturer": "THCN",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Rocket",
+    "fire_modes": [
+      {
+        "mode_name": "Rapid",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 2100.0,
+        "projectile_speed": 700.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RPOD_S2_FSKI_6x_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rocket_pods/rpod_s2_fski_6x_s3.xml",
+    "name": "Yebira II",
+    "manufacturer": "FSKI",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Rocket",
+    "fire_modes": [
+      {
+        "mode_name": "Rapid",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 2100.0,
+        "projectile_speed": 700.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RPOD_S1_THCN_4x_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rocket_pods/rpod_s1_thcn_4x_s2.xml",
+    "name": "Liberator",
+    "manufacturer": "THCN",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Rocket",
+    "fire_modes": [
+      {
+        "mode_name": "Rapid",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 2100.0,
+        "projectile_speed": 700.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RPOD_S3_HRST_18x_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rocket_pods/rpod_s3_hrst_18x_s1.xml",
+    "name": "Jericho XL",
+    "manufacturer": "HRST",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Rocket",
+    "fire_modes": [
+      {
+        "mode_name": "Rapid",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 2100.0,
+        "projectile_speed": 700.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RPOD_S1_FSKI_3x_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rocket_pods/rpod_s1_fski_3x_s3.xml",
+    "name": "Yebira I",
+    "manufacturer": "FSKI",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Rocket",
+    "fire_modes": [
+      {
+        "mode_name": "Rapid",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 2100.0,
+        "projectile_speed": 700.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_LaserRepeater_VNG_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_laserrepeater_vng_s2.xml",
+    "name": "GVSR Repeater",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 99.72000122070312,
+        "dps": 581.7000071207682,
+        "range_m": 1734.1999500989914,
+        "projectile_speed": 1495.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 99.72000122070312,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 55.400001525878906,
+      "regen_cooldown": 0.7620000243186951
+    }
+  },
+  {
+    "key": "NONE_LaserRepeater_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/none_laserrepeater_s1.xml",
+    "name": "Ardor-1 Salvaged Repeater",
+    "manufacturer": "HRST",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 36.0,
+        "dps": 210.0,
+        "range_m": 1605.000078678131,
+        "projectile_speed": 1500.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 36.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 64.30000305175781,
+      "regen_cooldown": 0.6600000262260437
+    }
+  },
+  {
+    "key": "NONE_LaserRepeater_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/none_laserrepeater_s3.xml",
+    "name": "Ardor-3 Salvaged Repeater",
+    "manufacturer": "HRST",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 92.0,
+        "dps": 536.6666666666666,
+        "range_m": 1923.9999294281006,
+        "projectile_speed": 1480.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 92.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 144.6999969482422,
+      "regen_cooldown": 0.7269999980926514
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s5.xml",
+    "name": "CF-557 Galdereen Repeater",
+    "manufacturer": "KLWE",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 98.19000244140625,
+        "dps": 1227.3750305175781,
+        "range_m": 3196.999933719635,
+        "projectile_speed": 1390.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 98.19000244140625,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 109.0999984741211,
+      "regen_cooldown": 0.8820000290870667
+    }
+  },
+  {
+    "key": "HRST_LaserRepeater_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserrepeater_s6.xml",
+    "name": "Attrition-6 Repeater",
+    "manufacturer": "HRST",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 505.3500061035156,
+        "dps": 2947.875035603841,
+        "range_m": 4805.99992275238,
+        "projectile_speed": 1350.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 505.3500061035156,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 280.79998779296875,
+      "regen_cooldown": 0.8420000076293945
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s6.xml",
+    "name": "CF-667 Mammoth Repeater",
+    "manufacturer": "KLWE",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 147.3300018310547,
+        "dps": 1841.6250228881836,
+        "range_m": 4805.99992275238,
+        "projectile_speed": 1350.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 147.3300018310547,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 163.6999969482422,
+      "regen_cooldown": 0.9259999990463257
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s2.xml",
+    "name": "CF-227 Badger Repeater",
+    "manufacturer": "KLWE",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 26.243999481201172,
+        "dps": 328.04999351501465,
+        "range_m": 1734.1999500989914,
+        "projectile_speed": 1495.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 26.243999481201172,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 32.400001525878906,
+      "regen_cooldown": 0.7620000243186951
+    }
+  },
+  {
+    "key": "TOAG_LaserRepeater_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/toag_laserrepeater_s3.xml",
+    "name": "Yeng’tu Repeater",
+    "manufacturer": "XIAN",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 41.0,
+        "dps": 512.5,
+        "range_m": 1923.9999294281006,
+        "projectile_speed": 1480.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 41.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 40.5,
+      "regen_cooldown": 0.6669999957084656
+    }
+  },
+  {
+    "key": "HRST_LaserRepeater_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserrepeater_s5.xml",
+    "name": "Attrition-5 Repeater",
+    "manufacturer": "HRST",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 150.0,
+        "dps": 875.0,
+        "range_m": 3196.999933719635,
+        "projectile_speed": 1390.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 150.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 187.10000610351562,
+      "regen_cooldown": 0.8019999861717224
+    }
+  },
+  {
+    "key": "BEHR_LaserRepeater_PDC_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_laserrepeater_pdc_s1.xml",
+    "name": "M2C \"Swarm\"",
+    "manufacturer": "BEHR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 1000,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 10.0,
+        "dps": 166.66666666666669,
+        "range_m": 1605.000078678131,
+        "projectile_speed": 1500.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 10.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 32.400001525878906,
+      "regen_cooldown": 0.6050000190734863
+    }
+  },
+  {
+    "key": "GLSN_LaserRepeater_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/glsn_laserrepeater_s2.xml",
+    "name": "Snapper S2 Repeater",
+    "manufacturer": "GREY",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Sequence",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 28.0,
+        "dps": 350.0,
+        "range_m": 1734.1999500989914,
+        "projectile_speed": 1495.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 28.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 65.0,
+      "max_regen_per_sec": 20.0,
+      "regen_cost_per_bullet": 32.400001525878906,
+      "regen_cooldown": 0.25
+    }
+  },
+  {
+    "key": "MXOX_NeutronRepeater_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/mxox_neutronrepeater_s1.xml",
+    "name": "NDB-26 Repeater",
+    "manufacturer": "MXOX",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 500,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 37.97999954223633,
+        "dps": 316.49999618530273,
+        "range_m": 2001.7500668764114,
+        "projectile_speed": 1275.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 37.97999954223633,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 31.600000381469727,
+      "regen_cooldown": 0.7260000109672546
+    }
+  },
+  {
+    "key": "MXOX_NeutronRepeater_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/mxox_neutronrepeater_s2.xml",
+    "name": "NDB-28 Repeater",
+    "manufacturer": "MXOX",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 500,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 56.970001220703125,
+        "dps": 474.75001017252606,
+        "range_m": 2160.275060594082,
+        "projectile_speed": 1270.75,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 56.970001220703125,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 47.5,
+      "regen_cooldown": 0.7620000243186951
+    }
+  },
+  {
+    "key": "BEHR_LaserRepeater_S10",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_laserrepeater_s10.xml",
+    "name": "GVSR Repeater",
+    "manufacturer": "BEHR",
+    "size": 10,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 25000.0,
+        "dps": 145833.3333333333,
+        "range_m": 6405.0,
+        "projectile_speed": 1220.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 25000.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 947.5,
+      "regen_cooldown": 1.2400000095367432
+    }
+  },
+  {
+    "key": "MXOX_NeutronRepeater_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/mxox_neutronrepeater_s3.xml",
+    "name": "NDB-30 Repeater",
+    "manufacturer": "MXOX",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 500,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 85.5,
+        "dps": 712.5,
+        "range_m": 2402.77995800972,
+        "projectile_speed": 1258.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 85.5,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 71.25,
+      "regen_cooldown": 0.800000011920929
+    }
+  },
+  {
+    "key": "BEHR_DistortionRepeater_VNG_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_distortionrepeater_vng_s2.xml",
+    "name": "ATVS Repeater",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 500,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 9.999999747378752e-05,
+        "dps": 0.0008333333122815627,
+        "range_m": 1291.6799711287022,
+        "projectile_speed": 1345.5,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 9.999999747378752e-05,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 27.0,
+      "regen_cooldown": 0.5
+    }
+  },
+  {
+    "key": "HRST_LaserRepeater_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserrepeater_s2.xml",
+    "name": "Attrition-2 Repeater",
+    "manufacturer": "HRST",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 55.0,
+        "dps": 320.8333333333333,
+        "range_m": 1734.1999500989914,
+        "projectile_speed": 1495.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 55.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 55.400001525878906,
+      "regen_cooldown": 0.6930000185966492
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s3.xml",
+    "name": "CF-337 Panther Repeater",
+    "manufacturer": "KLWE",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 43.650001525878906,
+        "dps": 545.6250190734863,
+        "range_m": 1923.9999294281006,
+        "projectile_speed": 1480.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 43.650001525878906,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 48.5,
+      "regen_cooldown": 0.7400000095367432
+    }
+  },
+  {
+    "key": "ASAD_DistortionRepeater_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/asad_distortionrepeater_s2.xml",
+    "name": "DR Model-XJ2 Repeater",
+    "manufacturer": "ASD",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 400,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 9.999999747378752e-05,
+        "dps": 0.0006666666498252501,
+        "range_m": 1291.6799711287022,
+        "projectile_speed": 1345.5,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 9.999999747378752e-05,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 38.5,
+      "regen_cooldown": 0.75
+    }
+  },
+  {
+    "key": "RSI_Meteor_LaserRepeater_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rsi_meteor_laserrepeater_s5.xml",
+    "name": "Echion Repeater",
+    "manufacturer": "RSI",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Sequence",
+        "fire_rate_rpm": 800,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 95.0,
+        "dps": 1266.6666666666667,
+        "range_m": 3196.999933719635,
+        "projectile_speed": 1390.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 95.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      },
+      {
+        "mode_name": "Sequence",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 95.0,
+        "dps": 1187.5,
+        "range_m": 3196.999933719635,
+        "projectile_speed": 1390.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 95.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 225.0,
+      "max_regen_per_sec": 2787.0,
+      "regen_cost_per_bullet": 72.69999694824219,
+      "regen_cooldown": 0.25
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s1.xml",
+    "name": "CF-117 Bulldog Repeater",
+    "manufacturer": "KLWE",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 17.496000289916992,
+        "dps": 218.7000036239624,
+        "range_m": 1605.000078678131,
+        "projectile_speed": 1500.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 17.496000289916992,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 21.600000381469727,
+      "regen_cooldown": 0.7260000109672546
+    }
+  },
+  {
+    "key": "ASAD_DistortionRepeater_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/asad_distortionrepeater_s3.xml",
+    "name": "DR Model-XJ3 Repeater",
+    "manufacturer": "ASD",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 400,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 9.999999747378752e-05,
+        "dps": 0.0006666666498252501,
+        "range_m": 1438.5600571632385,
+        "projectile_speed": 1332.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 9.999999747378752e-05,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 57.900001525878906,
+      "regen_cooldown": 0.75
+    }
+  },
+  {
+    "key": "VNCL_Gen2_LaserRepeater_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_gen2_laserrepeater_s6.xml",
+    "name": "Vanduul Mauler 'STRIKER' Repeater",
+    "manufacturer": null,
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 4,
+        "damage_per_shot": 64.0,
+        "dps": 800.0,
+        "range_m": 4805.99992275238,
+        "projectile_speed": 1350.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 64.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 225.0,
+      "max_regen_per_sec": 2787.0,
+      "regen_cost_per_bullet": 1.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "HRST_LaserRepeater_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserrepeater_s4.xml",
+    "name": "Attrition-4 Repeater",
+    "manufacturer": "HRST",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 100.0,
+        "dps": 583.3333333333333,
+        "range_m": 2246.399917602539,
+        "projectile_speed": 1440.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 100.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 124.80000305175781,
+      "regen_cooldown": 0.7639999985694885
+    }
+  },
+  {
+    "key": "NONE_LaserRepeater_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/none_laserrepeater_s2.xml",
+    "name": "Ardor-2 Salvaged Repeater",
+    "manufacturer": "HRST",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 59.0,
+        "dps": 344.16666666666663,
+        "range_m": 1734.1999500989914,
+        "projectile_speed": 1495.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 59.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 96.30000305175781,
+      "regen_cooldown": 0.6930000185966492
+    }
+  },
+  {
+    "key": "GLSN_LaserRepeater_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/glsn_laserrepeater_s3.xml",
+    "name": "Tormenter S3 Repeater",
+    "manufacturer": "GREY",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Sequence",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 39.5,
+        "dps": 493.75,
+        "range_m": 1923.9999294281006,
+        "projectile_speed": 1480.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 39.5,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      },
+      {
+        "mode_name": "Sequence",
+        "fire_rate_rpm": 850,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 39.5,
+        "dps": 559.5833333333333,
+        "range_m": 1923.9999294281006,
+        "projectile_speed": 1480.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 39.5,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 48.5,
+      "regen_cooldown": 0.25
+    }
+  },
+  {
+    "key": "ASAD_DistortionRepeater_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/asad_distortionrepeater_s1.xml",
+    "name": "DR Model-XJ1 Repeater",
+    "manufacturer": "ASD",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 400,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 9.999999747378752e-05,
+        "dps": 0.0006666666498252501,
+        "range_m": 1201.499980688095,
+        "projectile_speed": 1350.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 9.999999747378752e-05,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 25.700000762939453,
+      "regen_cooldown": 0.75
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s4.xml",
+    "name": "CF-447 Rhino Repeater",
+    "manufacturer": "KLWE",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 65.43000030517578,
+        "dps": 817.8750038146973,
+        "range_m": 2246.399917602539,
+        "projectile_speed": 1440.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 65.43000030517578,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 72.69999694824219,
+      "regen_cooldown": 0.8399999737739563
+    }
+  },
+  {
+    "key": "HRST_LaserRepeater_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserrepeater_s1.xml",
+    "name": "Attrition-1 Repeater",
+    "manufacturer": "HRST",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 34.0,
+        "dps": 198.33333333333331,
+        "range_m": 1605.000078678131,
+        "projectile_speed": 1500.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 34.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 37.0,
+      "regen_cooldown": 0.6600000262260437
+    }
+  },
+  {
+    "key": "Krig_LaserRepeater_Bespoke_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/krig_laserrepeater_bespoke_s4.xml",
+    "name": "Axiom L-22 Repeater",
+    "manufacturer": "KRIG",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 85.0,
+        "dps": 1062.5,
+        "range_m": 2246.399917602539,
+        "projectile_speed": 1440.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 85.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 72.69999694824219,
+      "regen_cooldown": 0.25
+    }
+  },
+  {
+    "key": "HRST_LaserRepeater_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserrepeater_s3.xml",
+    "name": "Attrition-3 Repeater",
+    "manufacturer": "HRST",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 86.0,
+        "dps": 501.66666666666663,
+        "range_m": 1923.9999294281006,
+        "projectile_speed": 1480.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 86.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 84.0,
+      "regen_cooldown": 0.7269999980926514
+    }
+  },
+  {
+    "key": "HRST_Nova_BallisticCannon_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_nova_ballisticcannon_s5.xml",
+    "name": "Slayer Cannon",
+    "manufacturer": "HRST",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 12,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 18500.0,
+        "dps": 3700.0,
+        "range_m": 6003.410074234009,
+        "projectile_speed": 973.0,
+        "damage_breakdown": {
+          "DamagePhysical": 18500.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GATS_BallisticCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/gats_ballisticcannon_s2.xml",
+    "name": "Tarantula GT-870 Mark 2 Cannon",
+    "manufacturer": "GATS",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 200,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 91.26000213623047,
+        "dps": 304.20000712076825,
+        "range_m": 2702.959988594055,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 91.26000213623047,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticCannon_S7_Tiburon",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticcannon_s7_tiburon.xml",
+    "name": "C-07T Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 35,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 4600.0,
+        "dps": 2683.3333333333335,
+        "range_m": 9096.640319824219,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 4600.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "ESPR_BallisticCannon_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_ballisticcannon_s5.xml",
+    "name": "Deadbolt V Cannon",
+    "manufacturer": "ESPR",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 950.0,
+        "dps": 1583.3333333333335,
+        "range_m": 5004.0,
+        "projectile_speed": 1112.0,
+        "damage_breakdown": {
+          "DamagePhysical": 950.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "KBAR_BallisticCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/kbar_ballisticcannon_s1.xml",
+    "name": "9-Series Longsword Cannon",
+    "manufacturer": "KBAR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 48.599998474121094,
+        "dps": 202.49999364217123,
+        "range_m": 2495.9999084472656,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 48.599998474121094,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "Bengal_BallisticCannon_S7",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/bengal_ballisticcannon_s7.xml",
+    "name": "Tarantula GT-870 Mark 3 Cannon",
+    "manufacturer": "GATS",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 2562.60009765625,
+        "dps": 4271.000162760417,
+        "range_m": 9096.640319824219,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 2562.60009765625,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "ESPR_BallisticCannon_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_ballisticcannon_s4.xml",
+    "name": "Deadbolt IV Cannon",
+    "manufacturer": "ESPR",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 610.0,
+        "dps": 1016.6666666666667,
+        "range_m": 3502.0799560546875,
+        "projectile_speed": 1152.0,
+        "damage_breakdown": {
+          "DamagePhysical": 610.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_JavelinBallisticCannon_S7",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_javelinballisticcannon_s7.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 2306.340087890625,
+        "dps": 3843.900146484375,
+        "range_m": 9096.640319824219,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 2306.340087890625,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "Bengal_Turret_BallisticCannon_S8",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/bengal_turret_ballisticcannon_s8.xml",
+    "name": "Slayer Cannon",
+    "manufacturer": "RSI",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 12,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 18500.0,
+        "dps": 3700.0,
+        "range_m": 5004.0,
+        "projectile_speed": 1112.0,
+        "damage_breakdown": {
+          "DamagePhysical": 18500.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "KBAR_BallisticCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/kbar_ballisticcannon_s3.xml",
+    "name": "11-Series Broadsword Cannon",
+    "manufacturer": "KBAR",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 109.26000213623047,
+        "dps": 455.2500089009603,
+        "range_m": 2995.5199661254883,
+        "projectile_speed": 1184.0,
+        "damage_breakdown": {
+          "DamagePhysical": 109.26000213623047,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "ESPR_BallisticCannon_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_ballisticcannon_s6.xml",
+    "name": "Deadbolt VI Cannon",
+    "manufacturer": "ESPR",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 1537.199951171875,
+        "dps": 2561.999918619792,
+        "range_m": 7495.200061798096,
+        "projectile_speed": 1080.0,
+        "damage_breakdown": {
+          "DamagePhysical": 1537.199951171875,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticCannon_VNG_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticcannon_vng_s2.xml",
+    "name": "CVSA Cannon",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 162.0,
+        "dps": 405.0,
+        "range_m": 2702.959988594055,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 162.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RSI_Bespoke_BallisticCannon_A",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rsi_bespoke_ballisticcannon_a.xml",
+    "name": "Maris Cannon",
+    "manufacturer": "RSI",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 50,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 3400.0,
+        "dps": 2833.3333333333335,
+        "range_m": 5004.0,
+        "projectile_speed": 1112.0,
+        "damage_breakdown": {
+          "DamagePhysical": 3400.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticCannon_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticcannon_s4.xml",
+    "name": "C-788 Cannon",
+    "manufacturer": "BEHR",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 50,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 1090.0,
+        "dps": 908.3333333333334,
+        "range_m": 3502.0799560546875,
+        "projectile_speed": 1152.0,
+        "damage_breakdown": {
+          "DamagePhysical": 1090.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "KBAR_BallisticCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/kbar_ballisticcannon_s2.xml",
+    "name": "10-Series Greatsword Cannon",
+    "manufacturer": "KBAR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 72.98999786376953,
+        "dps": 304.12499109903973,
+        "range_m": 2702.959988594055,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 72.98999786376953,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "ESPR_BallisticCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_ballisticcannon_s3.xml",
+    "name": "Deadbolt III Cannon",
+    "manufacturer": "ESPR",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 225.39999389648438,
+        "dps": 375.6666564941406,
+        "range_m": 2995.5199661254883,
+        "projectile_speed": 1184.0,
+        "damage_breakdown": {
+          "DamagePhysical": 225.39999389648438,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "Bengal_BallisticCannon_S8",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/bengal_ballisticcannon_s8.xml",
+    "name": "Tarantula GT-870 Mark 3 Cannon",
+    "manufacturer": "GATS",
+    "size": 8,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 3844.199951171875,
+        "dps": 6406.999918619792,
+        "range_m": 9702.800193786621,
+        "projectile_speed": 1016.0,
+        "damage_breakdown": {
+          "DamagePhysical": 3844.199951171875,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticCannon_S7_Idris",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticcannon_s7_idris.xml",
+    "name": "Conqueror-7",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 50,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 4000.0,
+        "dps": 3333.3333333333335,
+        "range_m": 9096.640319824219,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 4000.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "ESPR_BallisticCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_ballisticcannon_s1.xml",
+    "name": "Deadbolt I Cannon",
+    "manufacturer": "ESPR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 120.0,
+        "dps": 200.0,
+        "range_m": 2495.9999084472656,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 120.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GATS_BallisticCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/gats_ballisticcannon_s1.xml",
+    "name": "Tarantula GT-870 Mark 1 Cannon",
+    "manufacturer": "GATS",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 200,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 60.75,
+        "dps": 202.5,
+        "range_m": 2495.9999084472656,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 60.75,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "ESPR_BallisticCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_ballisticcannon_s2.xml",
+    "name": "Deadbolt II Cannon",
+    "manufacturer": "ESPR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 140.0,
+        "dps": 233.33333333333334,
+        "range_m": 2702.959988594055,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 140.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GATS_BallisticCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/gats_ballisticcannon_s3.xml",
+    "name": "Tarantula GT-870 Mark 3 Cannon",
+    "manufacturer": "GATS",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 200,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 136.6199951171875,
+        "dps": 455.39998372395837,
+        "range_m": 2995.5199661254883,
+        "projectile_speed": 1184.0,
+        "damage_breakdown": {
+          "DamagePhysical": 136.6199951171875,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RSI_BallisticCannon_S5_Meteor_Bespoke",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rsi_ballisticcannon_s5_meteor_bespoke.xml",
+    "name": "Leonids Cannon",
+    "manufacturer": "RSI",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 50,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 1600.0,
+        "dps": 1333.3333333333335,
+        "range_m": 5004.0,
+        "projectile_speed": 1112.0,
+        "damage_breakdown": {
+          "DamagePhysical": 1600.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      },
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 225,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 1600.0,
+        "dps": 6000.0,
+        "range_m": 5004.0,
+        "projectile_speed": 1112.0,
+        "damage_breakdown": {
+          "DamagePhysical": 1600.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "RSI_Perseus_BallisticCannon_B_S8",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/rsi_perseus_ballisticcannon_b_s8.xml",
+    "name": "RSI Medusa Cannon",
+    "manufacturer": "RSI",
+    "size": 8,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 50,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 5400.0,
+        "dps": 4500.0,
+        "range_m": 9702.800193786621,
+        "projectile_speed": 1016.0,
+        "damage_breakdown": {
+          "DamagePhysical": 5400.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticRepeater_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticrepeater_s1.xml",
+    "name": "SW16BR1 “Buzzsaw” Repeater",
+    "manufacturer": "BEHR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Sequence",
+        "fire_rate_rpm": 500,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 18.0,
+        "dps": 150.0,
+        "range_m": 1995.0000643730164,
+        "projectile_speed": 1500.0,
+        "damage_breakdown": {
+          "DamagePhysical": 18.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticRepeater_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticrepeater_s2.xml",
+    "name": "SW16BR2 “Sawbuck” Repeater",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Sequence",
+        "fire_rate_rpm": 500,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 24.0,
+        "dps": 200.0,
+        "range_m": 2152.800085544586,
+        "projectile_speed": 1495.0,
+        "damage_breakdown": {
+          "DamagePhysical": 24.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticRepeater_VNG_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticrepeater_vng_s2.xml",
+    "name": "BRVS Repeater",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Sequence",
+        "fire_rate_rpm": 500,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 54.0,
+        "dps": 450.00000000000006,
+        "range_m": 2152.800085544586,
+        "projectile_speed": 1495.0,
+        "damage_breakdown": {
+          "DamagePhysical": 54.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticRepeater_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticrepeater_s3.xml",
+    "name": "SW16BR3 “Shredder” Repeater",
+    "manufacturer": "BEHR",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Sequence",
+        "fire_rate_rpm": 500,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 45.0,
+        "dps": 375.0,
+        "range_m": 2397.60000705719,
+        "projectile_speed": 1480.0,
+        "damage_breakdown": {
+          "DamagePhysical": 45.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "VNCL_Gen2_TachyonCannon_S7",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_gen2_tachyoncannon_s7.xml",
+    "name": "Vanduul Mauler 'ERADICATOR' Cannon",
+    "manufacturer": null,
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 125.0,
+        "dps": 125.0,
+        "range_m": 10921.469860076904,
+        "projectile_speed": 917.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 125.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 225.0,
+      "max_regen_per_sec": 537.0,
+      "regen_cost_per_bullet": 1.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "BEHR_DistortionCannon_VNG_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_distortioncannon_vng_s2.xml",
+    "name": "EVSD Cannon",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 9.000000136438757e-05,
+        "dps": 0.00022500000341096893,
+        "range_m": 1625.3640265998838,
+        "projectile_speed": 1076.4000244140625,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 9.000000136438757e-05,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 90.0,
+      "regen_cooldown": 1.3899999856948853
+    }
+  },
+  {
+    "key": "JOKR_DistortionCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/jokr_distortioncannon_s3.xml",
+    "name": "Suckerpunch-XL Cannon",
+    "manufacturer": "JOKR",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 9.000000136438757e-05,
+        "dps": 0.0001500000022739793,
+        "range_m": 1800.864019714354,
+        "projectile_speed": 1065.5999755859375,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 9.000000136438757e-05,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 202.8000030517578,
+      "regen_cooldown": 1.7599999904632568
+    }
+  },
+  {
+    "key": "AMRS_LaserCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/amrs_lasercannon_s3.xml",
+    "name": "Omnisky IX Cannon",
+    "manufacturer": "AMRS",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 218.6999969482422,
+        "dps": 546.7499923706055,
+        "range_m": 2403.5199661254883,
+        "projectile_speed": 1184.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 218.6999969482422,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 202.0,
+      "regen_cooldown": 0.5
+    }
+  },
+  {
+    "key": "VNCL_Gen2_PlasmaCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_gen2_plasmacannon_s2.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": null,
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 156.923095703125,
+        "dps": 915.3847249348958,
+        "range_m": 2431.468014699931,
+        "projectile_speed": 1136.199951171875,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 156.923095703125,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 60.0,
+      "regen_cooldown": 1.0
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s5.xml",
+    "name": "M7A Cannon",
+    "manufacturer": "BEHR",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 921.780029296875,
+        "dps": 1536.300048828125,
+        "range_m": 4003.199893951416,
+        "projectile_speed": 1112.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 921.780029296875,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 569.0,
+      "regen_cooldown": 1.4700000286102295
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s2.xml",
+    "name": "M4A Cannon",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 273.375,
+        "dps": 455.625,
+        "range_m": 2164.759931564331,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 273.375,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 168.0,
+      "regen_cooldown": 0.75
+    }
+  },
+  {
+    "key": "VNCL_LaserCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_lasercannon_s2.xml",
+    "name": "'WASP' Repeater",
+    "manufacturer": "VNCL",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 89.0999984741211,
+        "dps": 519.7499910990397,
+        "range_m": 2164.759931564331,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 89.0999984741211,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 60.0,
+      "regen_cooldown": 1.9800000190734863
+    }
+  },
+  {
+    "key": "ESPR_LaserCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_lasercannon_s1.xml",
+    "name": "Lightstrike I Cannon",
+    "manufacturer": "ESPR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 49.24800109863281,
+        "dps": 205.20000457763675,
+        "range_m": 2003.999948501587,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 49.24800109863281,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 52.29999923706055,
+      "regen_cooldown": 1.2100000381469727
+    }
+  },
+  {
+    "key": "KRIG_LaserCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/krig_lasercannon_s3.xml",
+    "name": "Quarreler Cannon",
+    "manufacturer": "KRIG",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 218.6999969482422,
+        "dps": 546.7499923706055,
+        "range_m": 2403.5199661254883,
+        "projectile_speed": 1184.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 218.6999969482422,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 202.0,
+      "regen_cooldown": 1.7599999904632568
+    }
+  },
+  {
+    "key": "MXOX_NeutronCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/mxox_neutroncannon_s2.xml",
+    "name": "NN-14 Cannon",
+    "manufacturer": "MXOX",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 152.8000030517578,
+        "dps": 382.00000762939453,
+        "range_m": 1349.5365070638654,
+        "projectile_speed": 762.4500122070312,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 152.8000030517578,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 135.0,
+      "regen_cooldown": 0.38100001215934753
+    }
+  },
+  {
+    "key": "VNCL_Gen2_LaserCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_gen2_lasercannon_s1.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": null,
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 85.0,
+        "dps": 85.0,
+        "range_m": 2003.999948501587,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 85.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 225.0,
+      "max_regen_per_sec": 537.0,
+      "regen_cost_per_bullet": 1.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_VNG_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_vng_s2.xml",
+    "name": "MVSA Cannon",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 272.9700012207031,
+        "dps": 454.95000203450525,
+        "range_m": 2164.759931564331,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 272.9700012207031,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 168.0,
+      "regen_cooldown": 1.5199999809265137
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s3.xml",
+    "name": "M5A Cannon",
+    "manufacturer": "BEHR",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 410.1839904785156,
+        "dps": 683.6399841308594,
+        "range_m": 2403.5199661254883,
+        "projectile_speed": 1184.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 410.1839904785156,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 253.0,
+      "regen_cooldown": 1.3300000429153442
+    }
+  },
+  {
+    "key": "VNCL_PlasmaCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_plasmacannon_s2.xml",
+    "name": "'WHIP' Cannon",
+    "manufacturer": "VNCL",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 273.1319885253906,
+        "dps": 455.21998087565106,
+        "range_m": 2431.468014699931,
+        "projectile_speed": 1136.199951171875,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 273.1319885253906,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 168.0,
+      "regen_cooldown": 0.75
+    }
+  },
+  {
+    "key": "MXOX_NeutronCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/mxox_neutroncannon_s1.xml",
+    "name": "NN-13 Cannon",
+    "manufacturer": "MXOX",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 101.19999694824219,
+        "dps": 252.99999237060547,
+        "range_m": 1246.9499963521957,
+        "projectile_speed": 765.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 101.19999694824219,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 90.0,
+      "regen_cooldown": 0.5
+    }
+  },
+  {
+    "key": "ESPR_LaserCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_lasercannon_s2.xml",
+    "name": "Lightstrike II Cannon",
+    "manufacturer": "ESPR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 74.03399658203125,
+        "dps": 308.47498575846356,
+        "range_m": 2164.759931564331,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 74.03399658203125,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 78.5999984741211,
+      "regen_cooldown": 1.2699999809265137
+    }
+  },
+  {
+    "key": "VNCL_Gen2_PlasmaCannon_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_gen2_plasmacannon_s5.xml",
+    "name": "'WRATH' Cannon",
+    "manufacturer": "VNCL",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 50,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 972.0,
+        "dps": 810.0,
+        "range_m": 4500.264345794683,
+        "projectile_speed": 1056.4000244140625,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 972.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 450.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "VNCL_PlasmaCannon_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_plasmacannon_s5.xml",
+    "name": "'WRATH' Cannon",
+    "manufacturer": "VNCL",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 50,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 970.0,
+        "dps": 808.3333333333334,
+        "range_m": 4500.264345794683,
+        "projectile_speed": 1056.4000244140625,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 970.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 450.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "ESPR_LaserCannon_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_lasercannon_s5.xml",
+    "name": "Lightstrike V Cannon",
+    "manufacturer": "ESPR",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 248.6699981689453,
+        "dps": 1036.1249923706055,
+        "range_m": 4003.199893951416,
+        "projectile_speed": 1112.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 248.6699981689453,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 264.0,
+      "regen_cooldown": 1.4700000286102295
+    }
+  },
+  {
+    "key": "ESPR_LaserCannon_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_lasercannon_s4.xml",
+    "name": "Lightstrike IV Cannon",
+    "manufacturer": "ESPR",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 166.21200561523438,
+        "dps": 692.5500233968099,
+        "range_m": 2799.360076904297,
+        "projectile_speed": 1152.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 166.21200561523438,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 176.5,
+      "regen_cooldown": 1.399999976158142
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S7",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s7.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 2075.7060546875,
+        "dps": 3459.5100911458335,
+        "range_m": 7283.599800109863,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 2075.7060546875,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 1281.0,
+      "regen_cooldown": 1.6200000047683716
+    }
+  },
+  {
+    "key": "AMRS_LaserCannon_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/amrs_lasercannon_s5.xml",
+    "name": "Omnisky XV Cannon",
+    "manufacturer": "AMRS",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 492.156005859375,
+        "dps": 1230.3900146484375,
+        "range_m": 4003.199893951416,
+        "projectile_speed": 1112.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 492.156005859375,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 455.0,
+      "regen_cooldown": 0.5
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s1.xml",
+    "name": "M3A Cannon",
+    "manufacturer": "BEHR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 182.25,
+        "dps": 303.75,
+        "range_m": 2003.999948501587,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 182.25,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 112.0,
+      "regen_cooldown": 0.75
+    }
+  },
+  {
+    "key": "ESPR_LaserCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_lasercannon_s3.xml",
+    "name": "Lightstrike III Cannon",
+    "manufacturer": "ESPR",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 110.80799865722656,
+        "dps": 461.6999944051107,
+        "range_m": 2403.5199661254883,
+        "projectile_speed": 1184.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 110.80799865722656,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 117.5999984741211,
+      "regen_cooldown": 1.3300000429153442
+    }
+  },
+  {
+    "key": "VNCL_Gen2_PlasmaCannon_S8",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_gen2_plasmacannon_s8.xml",
+    "name": "Vanduul Mauler 'RAGE' Cannon",
+    "manufacturer": null,
+    "size": 8,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 4671.27001953125,
+        "dps": 4671.27001953125,
+        "range_m": 8725.408073532104,
+        "projectile_speed": 965.2000122070312,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 4671.27001953125,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 225.0,
+      "max_regen_per_sec": 537.0,
+      "regen_cost_per_bullet": 1.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "VNCL_Gen2_TachyonBeam_S10",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_gen2_tachyonbeam_s10.xml",
+    "name": "Vanduul Mauler 'ANNIHILATOR' Cannon",
+    "manufacturer": null,
+    "size": 10,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 225.0,
+      "max_regen_per_sec": 537.0,
+      "regen_cost_per_bullet": 1.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "KRON_LaserCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/kron_lasercannon_s1.xml",
+    "name": "FL-11 Cannon",
+    "manufacturer": "KRON",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 49.24800109863281,
+        "dps": 205.20000457763675,
+        "range_m": 2003.999948501587,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 49.24800109863281,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 52.29999923706055,
+      "regen_cooldown": 1.600000023841858
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s4.xml",
+    "name": "M6A Cannon",
+    "manufacturer": "BEHR",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 615.2760009765625,
+        "dps": 1025.4600016276042,
+        "range_m": 2799.360076904297,
+        "projectile_speed": 1152.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 615.2760009765625,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 379.0,
+      "regen_cooldown": 1.399999976158142
+    }
+  },
+  {
+    "key": "VNCL_Gen2_PlasmaCannon_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_gen2_plasmacannon_s4.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": null,
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 185.45449829101562,
+        "dps": 309.09083048502606,
+        "range_m": 3151.8721955566434,
+        "projectile_speed": 1094.4000244140625,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 185.45449829101562,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 450.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "ESPR_LaserCannon_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/espr_lasercannon_s6.xml",
+    "name": "Lightstrike VI Cannon",
+    "manufacturer": "ESPR",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 374.1390075683594,
+        "dps": 1558.9125315348308,
+        "range_m": 6004.799938201904,
+        "projectile_speed": 1080.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 374.1390075683594,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 397.0,
+      "regen_cooldown": 1.5399999618530273
+    }
+  },
+  {
+    "key": "BRRA_LaserCannon_AP_AutomatedTurret",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/brra_lasercannon_ap_automatedturret.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": "BRRA",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 120,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 8.0,
+        "dps": 16.0,
+        "range_m": 2003.999948501587,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 8.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 32.400001525878906,
+      "regen_cooldown": 0.25
+    }
+  },
+  {
+    "key": "VNCL_PlasmaCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_plasmacannon_s3.xml",
+    "name": "'WARLORD' Cannon",
+    "manufacturer": "VNCL",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 526.5,
+        "dps": 877.5,
+        "range_m": 2699.5202244567918,
+        "projectile_speed": 1124.800048828125,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 526.5,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 375.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "KRON_LaserCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/kron_lasercannon_s2.xml",
+    "name": "FL-22 Cannon",
+    "manufacturer": "KRON",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 74.03399658203125,
+        "dps": 308.47498575846356,
+        "range_m": 2164.759931564331,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 74.03399658203125,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 78.5999984741211,
+      "regen_cooldown": 1.6799999475479126
+    }
+  },
+  {
+    "key": "AMRS_LaserCannon_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/amrs_lasercannon_s4.xml",
+    "name": "Omnisky XII Cannon",
+    "manufacturer": "AMRS",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 327.88800048828125,
+        "dps": 819.7200012207031,
+        "range_m": 2799.360076904297,
+        "projectile_speed": 1152.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 327.88800048828125,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 303.0,
+      "regen_cooldown": 0.5
+    }
+  },
+  {
+    "key": "AMRS_LaserCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/amrs_lasercannon_s2.xml",
+    "name": "Omnisky VI Cannon",
+    "manufacturer": "AMRS",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 145.8000030517578,
+        "dps": 364.50000762939453,
+        "range_m": 2164.759931564331,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 145.8000030517578,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 135.0,
+      "regen_cooldown": 0.5
+    }
+  },
+  {
+    "key": "JOKR_DistortionCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/jokr_distortioncannon_s1.xml",
+    "name": "Suckerpunch Cannon",
+    "manufacturer": "JOKR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 9.000000136438757e-05,
+        "dps": 0.0001500000022739793,
+        "range_m": 1501.199984550476,
+        "projectile_speed": 1080.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 9.000000136438757e-05,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 90.0,
+      "regen_cooldown": 1.600000023841858
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S9",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s9.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 9,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 4670.4599609375,
+        "dps": 7784.099934895834,
+        "range_m": 7916.160018920898,
+        "projectile_speed": 992.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 4670.4599609375,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 2883.0,
+      "regen_cooldown": 1.7899999618530273
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s6.xml",
+    "name": "M8A Cannon",
+    "manufacturer": "BEHR",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 1383.47998046875,
+        "dps": 2305.799967447917,
+        "range_m": 6004.799938201904,
+        "projectile_speed": 1080.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 1383.47998046875,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 854.0,
+      "regen_cooldown": 1.5399999618530273
+    }
+  },
+  {
+    "key": "AMRS_LaserCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/amrs_lasercannon_s1.xml",
+    "name": "Omnisky III Cannon",
+    "manufacturer": "AMRS",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 97.19999694824219,
+        "dps": 242.99999237060547,
+        "range_m": 2003.999948501587,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 97.19999694824219,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 90.0,
+      "regen_cooldown": 0.5
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S8",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s8.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 8,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 3113.639892578125,
+        "dps": 5189.399820963542,
+        "range_m": 7762.239864349365,
+        "projectile_speed": 1016.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 3113.639892578125,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 1922.0,
+      "regen_cooldown": 1.7000000476837158
+    }
+  },
+  {
+    "key": "JOKR_DistortionCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/jokr_distortioncannon_s2.xml",
+    "name": "Suckerpunch-L Cannon",
+    "manufacturer": "JOKR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 9.000000136438757e-05,
+        "dps": 0.0001500000022739793,
+        "range_m": 1625.3640265998838,
+        "projectile_speed": 1076.4000244140625,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 9.000000136438757e-05,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 135.0,
+      "regen_cooldown": 1.6799999475479126
+    }
+  },
+  {
+    "key": "VNCL_NeutronCannon_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_neutroncannon_s5.xml",
+    "name": "'WAR' Cannon",
+    "manufacturer": "VNCL",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 200,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 567.0,
+        "dps": 1890.0,
+        "range_m": 2502.4170658998482,
+        "projectile_speed": 708.9000244140625,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 567.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 200.0,
+      "regen_cooldown": 0.48500001430511475
+    }
+  },
+  {
+    "key": "MXOX_NeutronCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/mxox_neutroncannon_s3.xml",
+    "name": "NN-15 Cannon",
+    "manufacturer": "MXOX",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 220.6999969482422,
+        "dps": 551.7499923706055,
+        "range_m": 1502.0519829063414,
+        "projectile_speed": 754.7999877929688,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 220.6999969482422,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 202.0,
+      "regen_cooldown": 0.4000000059604645
+    }
+  },
+  {
+    "key": "VNCL_LaserCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_lasercannon_s1.xml",
+    "name": "'WEAK' Repeater",
+    "manufacturer": "VNCL",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 50.0,
+        "dps": 291.66666666666663,
+        "range_m": 2003.999948501587,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 50.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 55.0,
+      "regen_cooldown": 1.7400000095367432
+    }
+  },
+  {
+    "key": "KRON_LaserCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/kron_lasercannon_s3.xml",
+    "name": "FL-33 Cannon",
+    "manufacturer": "KRON",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 250,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 110.80799865722656,
+        "dps": 461.6999944051107,
+        "range_m": 2403.5199661254883,
+        "projectile_speed": 1184.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 110.80799865722656,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 117.5999984741211,
+      "regen_cooldown": 1.7599999904632568
+    }
+  },
+  {
+    "key": "AMRS_LaserCannon_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/amrs_lasercannon_s6.xml",
+    "name": "Omnisky XVIII Cannon",
+    "manufacturer": "AMRS",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 150,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 738.39599609375,
+        "dps": 1845.989990234375,
+        "range_m": 6004.799938201904,
+        "projectile_speed": 1080.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 738.39599609375,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 683.0,
+      "regen_cooldown": 0.5
+    }
+  },
+  {
+    "key": "HRST_LaserScatterGun_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserscattergun_s1.xml",
+    "name": "Dominance-1 Scattergun",
+    "manufacturer": "HRST",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 70.0,
+      "regen_cooldown": 0.33000001311302185
+    }
+  },
+  {
+    "key": "AMRS_AAgun_CC_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/amrs_aagun_cc_s3.xml",
+    "name": "PyroBurst Scattergun",
+    "manufacturer": "AMRS",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 60.0,
+      "max_regen_per_sec": 1947.0,
+      "regen_cost_per_bullet": 1.0,
+      "regen_cooldown": 0.36399999260902405
+    }
+  },
+  {
+    "key": "AMRS_ScatterGun_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/amrs_scattergun_s3.xml",
+    "name": "PyroBurst Scattergun",
+    "manufacturer": "AMRS",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 440.0,
+      "regen_cooldown": 0.36399999260902405
+    }
+  },
+  {
+    "key": "HRST_LaserScatterGun_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserscattergun_s3.xml",
+    "name": "Dominance-3 Scattergun",
+    "manufacturer": "HRST",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 155.0,
+      "regen_cooldown": 0.36399999260902405
+    }
+  },
+  {
+    "key": "PRAR_DistortionScatterGun_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/prar_distortionscattergun_s4.xml",
+    "name": "Salvation Distortion Scattergun",
+    "manufacturer": "PRAR",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 120.0,
+      "regen_cooldown": 0.38199999928474426
+    }
+  },
+  {
+    "key": "PRAR_DistortionScatterGun_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/prar_distortionscattergun_s5.xml",
+    "name": "Absolution Distortion Scattergun",
+    "manufacturer": "PRAR",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 180.0,
+      "regen_cooldown": 0.4009999930858612
+    }
+  },
+  {
+    "key": "PRAR_DistortionScatterGun_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/prar_distortionscattergun_s6.xml",
+    "name": "Condemnation Distortion Scattergun",
+    "manufacturer": "PRAR",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 265.0,
+      "regen_cooldown": 0.42100000381469727
+    }
+  },
+  {
+    "key": "HRST_LaserScatterGun_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserscattergun_s2.xml",
+    "name": "Dominance-2 Scattergun",
+    "manufacturer": "HRST",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 110.0,
+      "regen_cooldown": 0.34599998593330383
+    }
+  },
+  {
+    "key": "APAR_BallisticScatterGun_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticscattergun_s3.xml",
+    "name": "Predator Scattergun",
+    "manufacturer": "APAR",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "APAR_BallisticScatterGun_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticscattergun_s1.xml",
+    "name": "Havoc Scattergun",
+    "manufacturer": "APAR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "APAR_BallisticScatterGun_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticscattergun_s2.xml",
+    "name": "Hellion Scattergun",
+    "manufacturer": "APAR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "APAR_BallisticScatterGun_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticscattergun_s6.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": "APAR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BANU_TachyonCannon_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/banu_tachyoncannon_s2.xml",
+    "name": "Singe Cannon (S2)",
+    "manufacturer": "BANU",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 400.0,
+      "regen_cooldown": 1.7300000190734863
+    }
+  },
+  {
+    "key": "BANU_TachyonCannon_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/banu_tachyoncannon_s1.xml",
+    "name": "Singe Cannon (S1)",
+    "manufacturer": "BANU",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 300.0,
+      "regen_cooldown": 1.649999976158142
+    }
+  },
+  {
+    "key": "BANU_TachyonCannon_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/banu_tachyoncannon_s3.xml",
+    "name": "Singe Cannon (S3)",
+    "manufacturer": "BANU",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 500.0,
+      "regen_cooldown": 1.8200000524520874
+    }
+  },
+  {
+    "key": "KLWE_MassDriver_S10",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_massdriver_s10.xml",
+    "name": "Destroyer Mass Driver Cannon",
+    "manufacturer": "KLWE",
+    "size": 10,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "KLWE_MassDriver_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_massdriver_s1.xml",
+    "name": "Sledge I Mass Driver Cannon",
+    "manufacturer": "KLWE",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "KLWE_MassDriver_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_massdriver_s3.xml",
+    "name": "Sledge III Mass Driver Cannon",
+    "manufacturer": "KLWE",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "KLWE_MassDriver_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_massdriver_s2.xml",
+    "name": "Sledge II Mass Driver Cannon",
+    "manufacturer": "KLWE",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_MassDriver_S12",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_massdriver_s12.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 12,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 10,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 200000.0,
+        "dps": 33333.33333333333,
+        "range_m": 12002.759788513184,
+        "projectile_speed": 924.0,
+        "damage_breakdown": {
+          "DamagePhysical": 200000.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "APAR_MassDriver_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_massdriver_s2.xml",
+    "name": "Strife Mass Driver Cannon",
+    "manufacturer": "APAR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "HRST_LaserBeam_Bespoke",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserbeam_bespoke.xml",
+    "name": "Exodus-10 Laser Beam",
+    "manufacturer": "HRST",
+    "size": 10,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 60.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 43.0,
+      "regen_cooldown": 5.0
+    }
+  },
+  {
+    "key": "HRST_LaserBeam_Tiburon",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserbeam_tiburon.xml",
+    "name": "Supremacy-10T Laser Beam",
+    "manufacturer": "HRST",
+    "size": 10,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 60.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 43.0,
+      "regen_cooldown": 5.0
+    }
+  },
+  {
+    "key": "Vanduul_LaserBeam_S12_TSG",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vanduul_laserbeam_s12_tsg.xml",
+    "name": "Exodus-10 Laser Beam",
+    "manufacturer": "HRST",
+    "size": 10,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 60.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 43.0,
+      "regen_cooldown": 5.0
+    }
+  },
+  {
+    "key": "VNCL_Gen2_LaserBeam_S9",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/vncl_gen2_laserbeam_s9.xml",
+    "name": "Vanduul Mauler 'IGNITER' Beam",
+    "manufacturer": null,
+    "size": 9,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 225.0,
+      "max_regen_per_sec": 45.0,
+      "regen_cost_per_bullet": 1.0,
+      "regen_cooldown": 3.0
+    }
+  },
+  {
+    "key": "TOAG_LaserGatling_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/toag_lasergatling_s2.xml",
+    "name": "Thlilye Laser Gatling",
+    "manufacturer": "XIAN",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 19.0,
+      "regen_cooldown": 0.9520000219345093
+    }
+  },
+  {
+    "key": "BEHR_BallisticGatling_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticgatling_s5.xml",
+    "name": "AD5B Ballistic Gatling",
+    "manufacturer": "BEHR",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticGatling_Hornet_Bespoke",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticgatling_hornet_bespoke.xml",
+    "name": "TMSB-5 Gatling",
+    "manufacturer": "BEHR",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GLSN_BallisticGatling_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/glsn_ballisticgatling_s4.xml",
+    "name": "Breakneck S4 Gatling",
+    "manufacturer": "GREY",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticGatling_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticgatling_s6.xml",
+    "name": "AD6B Ballistic Gatling",
+    "manufacturer": "BEHR",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "APAR_BallisticGatling_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticgatling_s6.xml",
+    "name": "Draugar Gatling",
+    "manufacturer": "APAR",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "ANVL_BallisticGatling_Bespoke",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/anvl_ballisticgatling_bespoke.xml",
+    "name": "Revenant Gatling",
+    "manufacturer": "ANVL",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "KRIG_BallisticGatling_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/krig_ballisticgatling_s2.xml",
+    "name": "Tigerstrike T-19P",
+    "manufacturer": "KRIG",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "NoseMounted",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_Nova_BallisticGatling_S5",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_nova_ballisticgatling_s5.xml",
+    "name": "NV57 Ballistic Gatling",
+    "manufacturer": "BEHR",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "APAR_BallisticGatling_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticgatling_s4.xml",
+    "name": "Revenant Gatling",
+    "manufacturer": "APAR",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticGatling_PDC_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticgatling_pdc_s1.xml",
+    "name": "MRX \"Torrent\"",
+    "manufacturer": "BEHR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GATS_BallisticGatling_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/gats_ballisticgatling_s2.xml",
+    "name": "Scorpion GT-215 Gatling",
+    "manufacturer": "GATS",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "Bengal_BallisticGatling_S6",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/bengal_ballisticgatling_s6.xml",
+    "name": "Revenant Gatling",
+    "manufacturer": "BEHR",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GLSN_BallisticGatling_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/glsn_ballisticgatling_s2.xml",
+    "name": "Deathroll S2 Gatling",
+    "manufacturer": "GREY",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticGatling_S7",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticgatling_s7.xml",
+    "name": "SF7B Gatling",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GATS_BallisticGatling_S1",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/gats_ballisticgatling_s1.xml",
+    "name": "YellowJacket GT-210 Gatling",
+    "manufacturer": "GATS",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "Krig_BallisticGatling_Bespoke_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/krig_ballisticgatling_bespoke_s4.xml",
+    "name": "Relentless L-21 Gatling",
+    "manufacturer": "KRIG",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GATS_BallisticGatling_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/gats_ballisticgatling_s3.xml",
+    "name": "Mantis GT-220 Gatling",
+    "manufacturer": "GATS",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticGatling_S4",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticgatling_s4.xml",
+    "name": "AD4B Ballistic Gatling",
+    "manufacturer": "BEHR",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S5_Turret",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s5_turret.xml",
+    "name": "CF-557 Galdereen Repeater",
+    "manufacturer": "KLWE",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 98.19000244140625,
+        "dps": 1227.3750305175781,
+        "range_m": 3196.999933719635,
+        "projectile_speed": 1390.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 98.19000244140625,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 109.0999984741211,
+      "regen_cooldown": 0.8820000290870667
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S5_Idris_M",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s5_idris_m.xml",
+    "name": "CF-557 Galdereen Repeater",
+    "manufacturer": "KLWE",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 750.0,
+        "dps": 9375.0,
+        "range_m": 3196.999933719635,
+        "projectile_speed": 1390.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 750.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 109.0999984741211,
+      "regen_cooldown": 0.8820000290870667
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S5_LowPoly",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s5_lowpoly.xml",
+    "name": "CF-557 Galdereen Repeater",
+    "manufacturer": "KLWE",
+    "size": 5,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 98.19000244140625,
+        "dps": 1227.3750305175781,
+        "range_m": 3196.999933719635,
+        "projectile_speed": 1390.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 98.19000244140625,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 109.0999984741211,
+      "regen_cooldown": 0.8820000290870667
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S6_LowPoly",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s6_lowpoly.xml",
+    "name": "CF-667 Mammoth Repeater",
+    "manufacturer": "KLWE",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 147.3300018310547,
+        "dps": 1841.6250228881836,
+        "range_m": 4805.99992275238,
+        "projectile_speed": 1350.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 147.3300018310547,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 163.6999969482422,
+      "regen_cooldown": 0.9259999990463257
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_PDC_S2",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_pdc_s2.xml",
+    "name": "CF-227 Badger Repeater",
+    "manufacturer": "KLWE",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 26.243999481201172,
+        "dps": 328.04999351501465,
+        "range_m": 1734.1999500989914,
+        "projectile_speed": 1495.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 26.243999481201172,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 32.400001525878906,
+      "regen_cooldown": 0.6930000185966492
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S2_mr01",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s2_mr01.xml",
+    "name": "CF-227 Badger \"Hazard-Zone\" Repeater",
+    "manufacturer": "KLWE",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 26.243999481201172,
+        "dps": 328.04999351501465,
+        "range_m": 1734.1999500989914,
+        "projectile_speed": 1495.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 26.243999481201172,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 32.400001525878906,
+      "regen_cooldown": 0.7620000243186951
+    }
+  },
+  {
+    "key": "BEHR_LaserRepeater_S10_SecurityNetwork",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_laserrepeater_s10_securitynetwork.xml",
+    "name": "GVSR Repeater",
+    "manufacturer": "BEHR",
+    "size": 10,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 25000.0,
+        "dps": 145833.3333333333,
+        "range_m": 6405.0,
+        "projectile_speed": 1220.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 25000.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 947.5,
+      "regen_cooldown": 1.2400000095367432
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S3_mr01",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s3_mr01.xml",
+    "name": "CF-337 Panther \"Hazard-Zone\" Repeater",
+    "manufacturer": "KLWE",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 43.650001525878906,
+        "dps": 545.6250190734863,
+        "range_m": 1923.9999294281006,
+        "projectile_speed": 1480.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 43.650001525878906,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 48.5,
+      "regen_cooldown": 0.7400000095367432
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S1_ATLS",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s1_atls.xml",
+    "name": "CF-117 Bulldog Repeater",
+    "manufacturer": "KLWE",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 11.300000190734863,
+        "dps": 141.2500023841858,
+        "range_m": 1605.000078678131,
+        "projectile_speed": 1500.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 11.300000190734863,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 70.0,
+      "max_regen_per_sec": 7.429999828338623,
+      "regen_cost_per_bullet": 21.600000381469727,
+      "regen_cooldown": 0.7260000109672546
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S1_mr01",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s1_mr01.xml",
+    "name": "CF-117 Bulldog \"Hazard-Zone\" Repeater",
+    "manufacturer": "KLWE",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 17.496000289916992,
+        "dps": 218.7000036239624,
+        "range_m": 1605.000078678131,
+        "projectile_speed": 1500.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 17.496000289916992,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 21.600000381469727,
+      "regen_cooldown": 0.7260000109672546
+    }
+  },
+  {
+    "key": "HRST_LaserRepeater_S4_Turret",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_laserrepeater_s4_turret.xml",
+    "name": "Attrition-4 Repeater",
+    "manufacturer": "HRST",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 150.0,
+        "dps": 875.0,
+        "range_m": 2246.399917602539,
+        "projectile_speed": 1440.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 150.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 125.0,
+      "regen_cooldown": 0.7639999985694885
+    }
+  },
+  {
+    "key": "KLWE_LaserRepeater_S4_LowPoly",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_laserrepeater_s4_lowpoly.xml",
+    "name": "CF-447 Rhino Repeater",
+    "manufacturer": "KLWE",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 750,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 3,
+        "damage_per_shot": 65.43000030517578,
+        "dps": 817.8750038146973,
+        "range_m": 2246.399917602539,
+        "projectile_speed": 1440.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 65.43000030517578,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 72.69999694824219,
+      "regen_cooldown": 0.8399999737739563
+    }
+  },
+  {
+    "key": "HRST_Storm_LaserRepeater_S3",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/hrst_storm_laserrepeater_s3.xml",
+    "name": "Reign-3 Repeater",
+    "manufacturer": "HRST",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 350.0,
+        "dps": 2041.6666666666665,
+        "range_m": 1923.9999294281006,
+        "projectile_speed": 1480.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 350.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 84.0,
+      "regen_cooldown": 0.800000011920929
+    }
+  },
+  {
+    "key": "BEHR_JavelinBallisticCannon_S7_LowPoly",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_javelinballisticcannon_s7_lowpoly.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": null,
+        "dps": null,
+        "range_m": null,
+        "projectile_speed": null,
+        "damage_breakdown": null
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_JavelinBallisticCannon_S7_Dummy",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_javelinballisticcannon_s7_dummy.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 90,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": null,
+        "dps": null,
+        "range_m": null,
+        "projectile_speed": null,
+        "damage_breakdown": null
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S2_CleanAir",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s2_cleanair.xml",
+    "name": "M4A Cannon Defense Division",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 273.375,
+        "dps": 455.625,
+        "range_m": 2164.759931564331,
+        "projectile_speed": 1196.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 273.375,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 168.0,
+      "regen_cooldown": 0.75
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S3_CleanAir",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s3_cleanair.xml",
+    "name": "M5A Cannon Defense Division",
+    "manufacturer": "BEHR",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 410.1839904785156,
+        "dps": 683.6399841308594,
+        "range_m": 2403.5199661254883,
+        "projectile_speed": 1184.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 410.1839904785156,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 253.0,
+      "regen_cooldown": 1.3300000429153442
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_SF7E_S7",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_sf7e_s7.xml",
+    "name": "SF7E Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 55,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 5150.0,
+        "dps": 4720.833333333333,
+        "range_m": 7283.599800109863,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 5150.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 1200.0,
+      "regen_cooldown": 1.940000057220459
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S7_Turret",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s7_turret.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 14040.0,
+        "dps": 14040.0,
+        "range_m": 7283.599800109863,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 14040.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 1281.0,
+      "regen_cooldown": 1.6200000047683716
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S7_Idris_M",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s7_idris_m.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 6750.0,
+        "dps": 11250.0,
+        "range_m": 7283.599800109863,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 6750.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 1281.0,
+      "regen_cooldown": 1.6200000047683716
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S7_LowPoly",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s7_lowpoly.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 2075.7060546875,
+        "dps": 2075.7060546875,
+        "range_m": 7283.599800109863,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 2075.7060546875,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 1281.0,
+      "regen_cooldown": 1.6200000047683716
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S1_CleanAir",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s1_cleanair.xml",
+    "name": "M3A Cannon Defense Division",
+    "manufacturer": "BEHR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 182.25,
+        "dps": 303.75,
+        "range_m": 2003.999948501587,
+        "projectile_speed": 1200.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 182.25,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 112.0,
+      "regen_cooldown": 0.75
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S9_LowPoly",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s9_lowpoly.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 9,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 60,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 4670.4599609375,
+        "dps": 4670.4599609375,
+        "range_m": 7916.160018920898,
+        "projectile_speed": 992.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 4670.4599609375,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 2883.0,
+      "regen_cooldown": 1.7899999618530273
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S6_Turret",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s6_turret.xml",
+    "name": "M8A Cannon",
+    "manufacturer": "BEHR",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 120,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 900.0,
+        "dps": 1800.0,
+        "range_m": 6004.799938201904,
+        "projectile_speed": 1080.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 900.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 854.0,
+      "regen_cooldown": 1.5399999618530273
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S6_SecurityNetwork",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s6_securitynetwork.xml",
+    "name": "M8A Cannon",
+    "manufacturer": "BEHR",
+    "size": 6,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 1383.47998046875,
+        "dps": 2305.799967447917,
+        "range_m": 6004.799938201904,
+        "projectile_speed": 1080.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 1383.47998046875,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 854.0,
+      "regen_cooldown": 1.5399999618530273
+    }
+  },
+  {
+    "key": "APAR_BallisticScatterGun_S3_Shark",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticscattergun_s3_shark.xml",
+    "name": "Predator Scattergun Sharkmouth Edition",
+    "manufacturer": "APAR",
+    "size": 3,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "APAR_BallisticScatterGun_S1_Shark",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticscattergun_s1_shark.xml",
+    "name": "Havoc Scattergun Sharkmouth Edition",
+    "manufacturer": "APAR",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "APAR_BallisticScatterGun_S2_Shark",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticscattergun_s2_shark.xml",
+    "name": "Hellion Scattergun Sharkmouth Edition",
+    "manufacturer": "APAR",
+    "size": 2,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "KLWE_MassDriver_S10_LowPoly",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/klwe_massdriver_s10_lowpoly.xml",
+    "name": "Destroyer Mass Driver Cannon",
+    "manufacturer": "KLWE",
+    "size": 10,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "APAR_BallisticGatling_S4_LowPoly",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/apar_ballisticgatling_s4_lowpoly.xml",
+    "name": "Revenant Gatling",
+    "manufacturer": "APAR",
+    "size": 4,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_BallisticGatling_S7_Collector",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_ballisticgatling_s7_collector.xml",
+    "name": "SF7B Gatling",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GATS_BallisticGatling_Mounted_S1",
+    "path": "libs/foundry/records/entities/scitem/weapons/weapon_mounted/gats_ballisticgatling_mounted_s1.xml",
+    "name": "YellowJacket GT-210 Gatling",
+    "manufacturer": "GATS",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "BEHR_LaserRepeater_S10_SecurityNetwork_Weak",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_laserrepeater_s10_securitynetwork_weak.xml",
+    "name": "GVSR Repeater",
+    "manufacturer": "BEHR",
+    "size": 10,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "",
+        "fire_rate_rpm": 350,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 2,
+        "damage_per_shot": 1705.5,
+        "dps": 9948.75,
+        "range_m": 6405.0,
+        "projectile_speed": 1220.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 1705.5,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 75.0,
+      "max_regen_per_sec": 15.0,
+      "regen_cost_per_bullet": 947.5,
+      "regen_cooldown": 1.2400000095367432
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_SF7E_S7_Collector",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_sf7e_s7_collector.xml",
+    "name": "SF7E Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 55,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 5150.0,
+        "dps": 4720.833333333333,
+        "range_m": 7283.599800109863,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 5150.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 1200.0,
+      "regen_cooldown": 1.940000057220459
+    }
+  },
+  {
+    "key": "BEHR_LaserCannon_S7_Idris_M_Dummy",
+    "path": "libs/foundry/records/entities/scitem/ships/weapons/behr_lasercannon_s7_idris_m_dummy.xml",
+    "name": "M9A Cannon",
+    "manufacturer": "BEHR",
+    "size": 7,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [
+      {
+        "mode_name": "Single",
+        "fire_rate_rpm": 100,
+        "pellet_count": 1,
+        "ammo_cost": 1,
+        "damage_multiplier": 1.0,
+        "projectile_type": "Primary",
+        "repeat_count": 1,
+        "damage_per_shot": 0.0,
+        "dps": 0.0,
+        "range_m": 7283.599800109863,
+        "projectile_speed": 1048.0,
+        "damage_breakdown": {
+          "DamagePhysical": 0.0,
+          "DamageEnergy": 0.0,
+          "DamageDistortion": 0.0,
+          "DamageThermal": 0.0,
+          "DamageBiochemical": 0.0,
+          "DamageStun": 0.0
+        }
+      }
+    ],
+    "capacitor": {
+      "max_ammo_load": 25.0,
+      "max_regen_per_sec": 3.0,
+      "regen_cost_per_bullet": 1281.0,
+      "regen_cooldown": 1.6200000047683716
+    }
+  },
+  {
+    "key": "GATS_BallisticGatling_Mounted_S1_DRAK_Cutlass_Steel",
+    "path": "libs/foundry/records/entities/scitem/weapons/weapon_mounted/gats_ballisticgatling_mounted_s1_drak_cutlass_steel.xml",
+    "name": "YellowJacket GT-210 Gatling",
+    "manufacturer": "GATS",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GATS_BallisticGatling_Mounted_S1_fps_balance",
+    "path": "libs/foundry/records/entities/scitem/weapons/weapon_mounted/gats_ballisticgatling_mounted_s1_fps_balance.xml",
+    "name": "YellowJacket GT-210 Gatling",
+    "manufacturer": "GATS",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  },
+  {
+    "key": "GATS_BallisticGatling_Mounted_S1_FakeHologram",
+    "path": "libs/foundry/records/entities/scitem/weapons/weapon_mounted/gats_ballisticgatling_mounted_s1_fakehologram.xml",
+    "name": "YellowJacket GT-210 Gatling",
+    "manufacturer": "GATS",
+    "size": 1,
+    "type": "WeaponGun",
+    "subtype": "Gun",
+    "fire_modes": [],
+    "capacitor": {
+      "max_ammo_load": null,
+      "max_regen_per_sec": null,
+      "regen_cost_per_bullet": null,
+      "regen_cooldown": null
+    }
+  }
+]

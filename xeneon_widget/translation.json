@@ -1,0 +1,30 @@
+{
+  "en": {
+    "translation": {
+      "ARIA Dashboard": "ARIA Dashboard",
+      "Connexion": "Connexion",
+      "Adresse du pont (port)": "Adresse du pont (port)",
+      "Intervalle de rafraichissement": "Intervalle de rafraichissement",
+      "Personnalisation": "Personnalisation",
+      "Couleur du texte": "Couleur du texte",
+      "Couleur accent": "Couleur accent",
+      "Couleur de fond": "Couleur de fond",
+      "Transparence du fond": "Transparence du fond",
+      "Jeton du pont": "Jeton du pont"
+    }
+  },
+  "fr": {
+    "translation": {
+      "ARIA Dashboard": "ARIA Dashboard",
+      "Connexion": "Connexion",
+      "Adresse du pont (port)": "Adresse du pont (port)",
+      "Intervalle de rafraichissement": "Intervalle de rafraichissement",
+      "Personnalisation": "Personnalisation",
+      "Couleur du texte": "Couleur du texte",
+      "Couleur accent": "Couleur accent",
+      "Couleur de fond": "Couleur de fond",
+      "Transparence du fond": "Transparence du fond",
+      "Jeton du pont": "Jeton du pont"
+    }
+  }
+}

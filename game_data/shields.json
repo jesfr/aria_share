@@ -1,0 +1,4556 @@
+[
+  {
+    "key": "SHLD_GODI_S02_CoverAll_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s02_coverall_scitem.xml",
+    "name": "CoverAll",
+    "manufacturer": "GODI",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 10560.0,
+    "max_shield_regen": 2112.0,
+    "downed_regen_delay": 11.5,
+    "damaged_regen_delay": 5.75,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_YORM_S02_Haltur_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_yorm_s02_haltur_scitem.xml",
+    "name": "Haltur",
+    "manufacturer": "YORM",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 6400.0,
+    "max_shield_regen": 1280.0,
+    "downed_regen_delay": 8.5,
+    "damaged_regen_delay": 4.25,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_ASAS_S02_Shroud_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_asas_s02_shroud_scitem.xml",
+    "name": "Shroud",
+    "manufacturer": "ASAS",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 7480.0,
+    "max_shield_regen": 1346.0,
+    "downed_regen_delay": 8.470000267028809,
+    "damaged_regen_delay": 4.239999771118164,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S02_Aspis_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s02_aspis_scitem.xml",
+    "name": "Aspis",
+    "manufacturer": "BASL",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 7200.0,
+    "max_shield_regen": 1368.0,
+    "downed_regen_delay": 11.0,
+    "damaged_regen_delay": 5.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_YORM_S02_Trenta_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_yorm_s02_trenta_scitem.xml",
+    "name": "Trenta",
+    "manufacturer": "YORM",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 6400.0,
+    "max_shield_regen": 1216.0,
+    "downed_regen_delay": 9.350000381469727,
+    "damaged_regen_delay": 4.679999828338623,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S02_RPEL_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s02_rpel_scitem.xml",
+    "name": "RPEL",
+    "manufacturer": "SECO",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 7200.0,
+    "max_shield_regen": 1296.0,
+    "downed_regen_delay": 12.100000381469727,
+    "damaged_regen_delay": 6.050000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S02_Citadel_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s02_citadel_scitem.xml",
+    "name": "Citadel",
+    "manufacturer": "BASL",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 7200.0,
+    "max_shield_regen": 1440.0,
+    "downed_regen_delay": 10.0,
+    "damaged_regen_delay": 5.0,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S02_Rampart_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s02_rampart_scitem.xml",
+    "name": "Rampart",
+    "manufacturer": "BASL",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 7200.0,
+    "max_shield_regen": 1584.0,
+    "downed_regen_delay": 9.170000076293945,
+    "damaged_regen_delay": 4.579999923706055,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BANU_S02_Placeholder_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_banu_s02_placeholder_scitem.xml",
+    "name": "Sukoran",
+    "manufacturer": "BANU",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 7680.0,
+    "max_shield_regen": 1459.0,
+    "downed_regen_delay": 12.699999809265137,
+    "damaged_regen_delay": 6.329999923706055,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S02_FR76_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s02_fr76_scitem.xml",
+    "name": "FR-76",
+    "manufacturer": "GODI",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 10560.0,
+    "max_shield_regen": 2323.0,
+    "downed_regen_delay": 10.5,
+    "damaged_regen_delay": 5.269999980926514,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_ASAS_S02_Obscura_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_asas_s02_obscura_scitem.xml",
+    "name": "Obscura",
+    "manufacturer": "ASAS",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 7480.0,
+    "max_shield_regen": 1421.0,
+    "downed_regen_delay": 7.699999809265137,
+    "damaged_regen_delay": 3.8499999046325684,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BEHR_S02_5MA_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_behr_s02_5ma_scitem.xml",
+    "name": "5MA 'Chimalli'",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 10000.0,
+    "max_shield_regen": 1900.0,
+    "downed_regen_delay": 11.0,
+    "damaged_regen_delay": 5.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S02_STOP_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s02_stop_scitem.xml",
+    "name": "STOP",
+    "manufacturer": "SECO",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 7200.0,
+    "max_shield_regen": 1368.0,
+    "downed_regen_delay": 11.0,
+    "damaged_regen_delay": 5.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S02_SecureShield_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s02_secureshield_scitem.xml",
+    "name": "SecureShield",
+    "manufacturer": "GODI",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 10560.0,
+    "max_shield_regen": 1901.0,
+    "downed_regen_delay": 13.899999618530273,
+    "damaged_regen_delay": 6.960000038146973,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_YORM_S02_Bamoty_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_yorm_s02_bamoty_scitem.xml",
+    "name": "Bamoty",
+    "manufacturer": "YORM",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 6400.0,
+    "max_shield_regen": 1152.0,
+    "downed_regen_delay": 10.300000190734863,
+    "damaged_regen_delay": 5.139999866485596,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_ASAS_S02_Umbra_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_asas_s02_umbra_scitem.xml",
+    "name": "Umbra",
+    "manufacturer": "ASAS",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 7480.0,
+    "max_shield_regen": 1646.0,
+    "downed_regen_delay": 6.420000076293945,
+    "damaged_regen_delay": 3.2100000381469727,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S02_Armada_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s02_armada_scitem.xml",
+    "name": "Armada",
+    "manufacturer": "BASL",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 7200.0,
+    "max_shield_regen": 1296.0,
+    "downed_regen_delay": 12.100000381469727,
+    "damaged_regen_delay": 6.050000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BEHR_S02_7MA_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_behr_s02_7ma_scitem.xml",
+    "name": "7MA 'Lorica'",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 10000.0,
+    "max_shield_regen": 2200.0,
+    "downed_regen_delay": 9.170000076293945,
+    "damaged_regen_delay": 4.579999923706055,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S02_BLOC_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s02_bloc_scitem.xml",
+    "name": "BLOC",
+    "manufacturer": "SECO",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 7200.0,
+    "max_shield_regen": 1440.0,
+    "downed_regen_delay": 10.0,
+    "damaged_regen_delay": 5.0,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BEHR_S02_6MA_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_behr_s02_6ma_scitem.xml",
+    "name": "6MA 'Kozane'",
+    "manufacturer": "BEHR",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 10000.0,
+    "max_shield_regen": 2000.0,
+    "downed_regen_delay": 10.0,
+    "damaged_regen_delay": 5.0,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_ASAS_S02_Sheut_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_asas_s02_sheut_scitem.xml",
+    "name": "Sheut",
+    "manufacturer": "ASAS",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 7480.0,
+    "max_shield_regen": 1496.0,
+    "downed_regen_delay": 7.0,
+    "damaged_regen_delay": 3.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S02_FullStop_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s02_fullstop_scitem.xml",
+    "name": "FullStop",
+    "manufacturer": "GODI",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 10560.0,
+    "max_shield_regen": 2006.0,
+    "downed_regen_delay": 12.699999809265137,
+    "damaged_regen_delay": 6.329999923706055,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S04_Bengal_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s04_bengal_scitem.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": "GODI",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 3168000.0,
+    "max_shield_regen": 232320.0,
+    "downed_regen_delay": 18.700000762939453,
+    "damaged_regen_delay": 9.34000015258789,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S04_Idris_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s04_idris_scitem.xml",
+    "name": "Holdstrong",
+    "manufacturer": "GODI",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 1056000.0,
+    "max_shield_regen": 77440.0,
+    "downed_regen_delay": 15.399999618530273,
+    "damaged_regen_delay": 7.71999979019165,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_RSI_S04_Polaris_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_rsi_s04_polaris_scitem.xml",
+    "name": "Glacis",
+    "manufacturer": "RSI",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 648000.0,
+    "max_shield_regen": 47520.0,
+    "downed_regen_delay": 12.199999809265137,
+    "damaged_regen_delay": 6.099999904632568,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_ORIG_S04_890J_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_orig_s04_890j_scitem.xml",
+    "name": "Glacis",
+    "manufacturer": "ORIG",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 360000.0,
+    "max_shield_regen": 26400.0,
+    "downed_regen_delay": 12.199999809265137,
+    "damaged_regen_delay": 6.099999904632568,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S04_Javelin_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s04_javelin_scitem.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": "GODI",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 2112000.0,
+    "max_shield_regen": 154880.0,
+    "downed_regen_delay": 17.0,
+    "damaged_regen_delay": 8.489999771118164,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_VNCL_S04_Mauler",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_vncl_s04_mauler.xml",
+    "name": "item_NameSHLD_VNCL_S04_Mauler",
+    "manufacturer": "GODI",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 1056000.0,
+    "max_shield_regen": 77440.0,
+    "downed_regen_delay": 9.390000343322754,
+    "damaged_regen_delay": 4.699999809265137,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_AEGS_S04_Reclaimer_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_aegs_s04_reclaimer_scitem.xml",
+    "name": "RS-Barrier",
+    "manufacturer": null,
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 194400.0,
+    "max_shield_regen": 14256.0,
+    "downed_regen_delay": 11.100000381469727,
+    "damaged_regen_delay": 5.550000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_ASAS_S01_Veil_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_asas_s01_veil_scitem.xml",
+    "name": "Veil",
+    "manufacturer": "ASAS",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 2244.0,
+    "max_shield_regen": 449.0,
+    "downed_regen_delay": 6.360000133514404,
+    "damaged_regen_delay": 3.180000066757202,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S01_Bulwark_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s01_bulwark_scitem.xml",
+    "name": "Bulwark",
+    "manufacturer": "BASL",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 2160.0,
+    "max_shield_regen": 410.0,
+    "downed_regen_delay": 10.0,
+    "damaged_regen_delay": 5.0,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_ASAS_S01_Mirage_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_asas_s01_mirage_scitem.xml",
+    "name": "Mirage",
+    "manufacturer": "ASAS",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 2244.0,
+    "max_shield_regen": 494.0,
+    "downed_regen_delay": 5.829999923706055,
+    "damaged_regen_delay": 2.9200000762939453,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_YORM_S01_Jaghte_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_yorm_s01_jaghte_scitem.xml",
+    "name": "Jaghte",
+    "manufacturer": "YORM",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 1920.0,
+    "max_shield_regen": 384.0,
+    "downed_regen_delay": 7.730000019073486,
+    "damaged_regen_delay": 3.859999895095825,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S01_WEB_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s01_web_scitem.xml",
+    "name": "WEB",
+    "manufacturer": "SECO",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 2160.0,
+    "max_shield_regen": 410.0,
+    "downed_regen_delay": 10.0,
+    "damaged_regen_delay": 5.0,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BEHR_S01_5SA_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_behr_s01_5sa_scitem.xml",
+    "name": "5SA 'Rhada'",
+    "manufacturer": "BEHR",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 3000.0,
+    "max_shield_regen": 570.0,
+    "downed_regen_delay": 10.0,
+    "damaged_regen_delay": 5.0,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BEHR_S01_6SA_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_behr_s01_6sa_scitem.xml",
+    "name": "6SA 'Arbiter'",
+    "manufacturer": "BEHR",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 3000.0,
+    "max_shield_regen": 600.0,
+    "downed_regen_delay": 9.09000015258789,
+    "damaged_regen_delay": 4.550000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_ASAS_S01_Cloak_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_asas_s01_cloak_scitem.xml",
+    "name": "Cloak",
+    "manufacturer": "ASAS",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 2244.0,
+    "max_shield_regen": 404.0,
+    "downed_regen_delay": 7.699999809265137,
+    "damaged_regen_delay": 3.8499999046325684,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S01_Guardian_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s01_guardian_scitem.xml",
+    "name": "Guardian",
+    "manufacturer": "BASL",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 2160.0,
+    "max_shield_regen": 432.0,
+    "downed_regen_delay": 9.09000015258789,
+    "damaged_regen_delay": 4.550000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S01_FR66_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s01_fr66_scitem.xml",
+    "name": "FR-66",
+    "manufacturer": "GODI",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 3168.0,
+    "max_shield_regen": 697.0,
+    "downed_regen_delay": 9.579999923706055,
+    "damaged_regen_delay": 4.789999961853027,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BEHR_S01_7SA_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_behr_s01_7sa_scitem.xml",
+    "name": "7SA 'Concord'",
+    "manufacturer": "BEHR",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 3000.0,
+    "max_shield_regen": 660.0,
+    "downed_regen_delay": 8.329999923706055,
+    "damaged_regen_delay": 4.170000076293945,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S01_Steward_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s01_steward_scitem.xml",
+    "name": "Steward",
+    "manufacturer": "BASL",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 2160.0,
+    "max_shield_regen": 389.0,
+    "downed_regen_delay": 11.0,
+    "damaged_regen_delay": 5.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_YORM_S01_Falco_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_yorm_s01_falco_scitem.xml",
+    "name": "Falco",
+    "manufacturer": "YORM",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 1920.0,
+    "max_shield_regen": 346.0,
+    "downed_regen_delay": 9.350000381469727,
+    "damaged_regen_delay": 4.679999828338623,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S01_INK_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s01_ink_scitem.xml",
+    "name": "INK",
+    "manufacturer": "SECO",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 2160.0,
+    "max_shield_regen": 389.0,
+    "downed_regen_delay": 11.0,
+    "damaged_regen_delay": 5.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S01_Palisade_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s01_palisade_scitem.xml",
+    "name": "Palisade",
+    "manufacturer": "BASL",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 2160.0,
+    "max_shield_regen": 475.0,
+    "downed_regen_delay": 8.329999923706055,
+    "damaged_regen_delay": 4.170000076293945,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BANU_S01_Placeholder_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_banu_s01_placeholder_scitem.xml",
+    "name": "Suldrath",
+    "manufacturer": "BANU",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 2304.0,
+    "max_shield_regen": 438.0,
+    "downed_regen_delay": 11.5,
+    "damaged_regen_delay": 5.75,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S01_AllStop_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s01_allstop_scitem.xml",
+    "name": "AllStop",
+    "manufacturer": "GODI",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 3168.0,
+    "max_shield_regen": 602.0,
+    "downed_regen_delay": 11.5,
+    "damaged_regen_delay": 5.75,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S01_SecureHyde_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s01_securehyde_scitem.xml",
+    "name": "SecureHyde",
+    "manufacturer": "GODI",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 3168.0,
+    "max_shield_regen": 570.0,
+    "downed_regen_delay": 12.699999809265137,
+    "damaged_regen_delay": 6.329999923706055,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_YORM_S01_Targa_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_yorm_s01_targa_scitem.xml",
+    "name": "Targa",
+    "manufacturer": "YORM",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 1920.0,
+    "max_shield_regen": 365.0,
+    "downed_regen_delay": 8.5,
+    "damaged_regen_delay": 4.25,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_ASAS_S01_Shimmer_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_asas_s01_shimmer_scitem.xml",
+    "name": "Shimmer",
+    "manufacturer": "ASAS",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 2244.0,
+    "max_shield_regen": 426.0,
+    "downed_regen_delay": 7.0,
+    "damaged_regen_delay": 3.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S01_ForceWall_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s01_forcewall_scitem.xml",
+    "name": "ForceWall",
+    "manufacturer": "GODI",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 3168.0,
+    "max_shield_regen": 634.0,
+    "downed_regen_delay": 10.5,
+    "damaged_regen_delay": 5.230000019073486,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S01_HEX_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s01_hex_scitem.xml",
+    "name": "HEX",
+    "manufacturer": "SECO",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 2160.0,
+    "max_shield_regen": 432.0,
+    "downed_regen_delay": 9.09000015258789,
+    "damaged_regen_delay": 4.550000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S00_Castra_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s00_castra_scitem.xml",
+    "name": "Castra",
+    "manufacturer": "BASL",
+    "size": 0,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 720.0,
+    "max_shield_regen": 228.0,
+    "downed_regen_delay": 9.09000015258789,
+    "damaged_regen_delay": 4.550000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S00_PIN_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s00_pin_scitem.xml",
+    "name": "PIN",
+    "manufacturer": "SECO",
+    "size": 0,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 720.0,
+    "max_shield_regen": 228.0,
+    "downed_regen_delay": 9.09000015258789,
+    "damaged_regen_delay": 4.550000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S03_Parapet_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s03_parapet_scitem.xml",
+    "name": "Parapet",
+    "manufacturer": "BASL",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 72000.0,
+    "max_shield_regen": 15840.0,
+    "downed_regen_delay": 10.100000381469727,
+    "damaged_regen_delay": 5.039999961853027,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S03_FullBlock_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s03_fullblock_scitem.xml",
+    "name": "FullBlock",
+    "manufacturer": "GODI",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 105600.0,
+    "max_shield_regen": 21120.0,
+    "downed_regen_delay": 12.699999809265137,
+    "damaged_regen_delay": 6.329999923706055,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BEHR_S03_6CA_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_behr_s03_6ca_scitem.xml",
+    "name": "6CA 'Bila'",
+    "manufacturer": "BEHR",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 100000.0,
+    "max_shield_regen": 20000.0,
+    "downed_regen_delay": 11.0,
+    "damaged_regen_delay": 5.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BEHR_S03_7CA_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_behr_s03_7ca_scitem.xml",
+    "name": "7CA 'Nargun'",
+    "manufacturer": "BEHR",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 100000.0,
+    "max_shield_regen": 22000.0,
+    "downed_regen_delay": 10.100000381469727,
+    "damaged_regen_delay": 5.039999961853027,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S03_SureStop_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s03_surestop_scitem.xml",
+    "name": "SureStop",
+    "manufacturer": "GODI",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 105600.0,
+    "max_shield_regen": 20064.0,
+    "downed_regen_delay": 13.899999618530273,
+    "damaged_regen_delay": 6.960000038146973,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S03_ARMOR_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s03_armor_scitem.xml",
+    "name": "ARMOR",
+    "manufacturer": "SECO",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 72000.0,
+    "max_shield_regen": 14400.0,
+    "downed_regen_delay": 11.0,
+    "damaged_regen_delay": 5.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S03_SecureScreen_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s03_securescreen_scitem.xml",
+    "name": "SecureScreen",
+    "manufacturer": "GODI",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 105600.0,
+    "max_shield_regen": 19008.0,
+    "downed_regen_delay": 15.300000190734863,
+    "damaged_regen_delay": 7.650000095367432,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S03_Stronghold_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s03_stronghold_scitem.xml",
+    "name": "Stronghold",
+    "manufacturer": "BASL",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 72000.0,
+    "max_shield_regen": 13680.0,
+    "downed_regen_delay": 12.100000381469727,
+    "damaged_regen_delay": 6.050000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S03_Ward_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s03_ward_scitem.xml",
+    "name": "Ward",
+    "manufacturer": "BASL",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 72000.0,
+    "max_shield_regen": 12960.0,
+    "downed_regen_delay": 13.300000190734863,
+    "damaged_regen_delay": 6.659999847412109,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BASL_S03_Barbican_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_basl_s03_barbican_scitem.xml",
+    "name": "Barbican",
+    "manufacturer": "BASL",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "max_shield_health": 72000.0,
+    "max_shield_regen": 14400.0,
+    "downed_regen_delay": 11.0,
+    "damaged_regen_delay": 5.5,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S03_GUARD_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s03_guard_scitem.xml",
+    "name": "GUARD",
+    "manufacturer": "SECO",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 72000.0,
+    "max_shield_regen": 13680.0,
+    "downed_regen_delay": 12.100000381469727,
+    "damaged_regen_delay": 6.050000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S03_FR86_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s03_fr86_scitem.xml",
+    "name": "FR-86",
+    "manufacturer": "GODI",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 105600.0,
+    "max_shield_regen": 23232.0,
+    "downed_regen_delay": 11.600000381469727,
+    "damaged_regen_delay": 5.800000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_SECO_S03_HAVEN_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_seco_s03_haven_scitem.xml",
+    "name": "HAVEN",
+    "manufacturer": "SECO",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "max_shield_health": 72000.0,
+    "max_shield_regen": 12960.0,
+    "downed_regen_delay": 13.300000190734863,
+    "damaged_regen_delay": 6.659999847412109,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_BEHR_S03_5CA_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_behr_s03_5ca_scitem.xml",
+    "name": "5CA 'Akura'",
+    "manufacturer": "BEHR",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 100000.0,
+    "max_shield_regen": 19000.0,
+    "downed_regen_delay": 12.100000381469727,
+    "damaged_regen_delay": 6.050000190734863,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S04_Idris_Pirate_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s04_idris_pirate_scitem.xml",
+    "name": "Holdstrong",
+    "manufacturer": "GODI",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "max_shield_health": 1056000.0,
+    "max_shield_regen": 77440.0,
+    "downed_regen_delay": 15.399999618530273,
+    "damaged_regen_delay": 7.71999979019165,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "key": "SHLD_GODI_S01_AllStop_SCItem_ResistGasclouds",
+    "path": "libs/foundry/records/entities/scitem/ships/shieldgenerator/shld_godi_s01_allstop_scitem_resistgasclouds.xml",
+    "name": "AllStop",
+    "manufacturer": "GODI",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "max_shield_health": 3168.0,
+    "max_shield_regen": 602.0,
+    "downed_regen_delay": 11.5,
+    "damaged_regen_delay": 5.75,
+    "decay_ratio": 0.25,
+    "shield_absorption": [
+      {
+        "min": 0.0,
+        "max": 0.44999998807907104
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      },
+      {
+        "min": 1.0,
+        "max": 1.0
+      }
+    ],
+    "shield_resistance": [
+      {
+        "min": 0.0,
+        "max": 0.25
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.75,
+        "max": 0.949999988079071
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      },
+      {
+        "min": 0.0,
+        "max": 0.0
+      }
+    ]
+  }
+]

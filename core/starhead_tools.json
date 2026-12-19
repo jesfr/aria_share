@@ -1,0 +1,711 @@
+[
+  {
+    "name": "sc_search",
+    "description": "Star Citizen name lookup across StarHead's data: ships, ship components, commodities, locations, shops and FPS items. Tolerates speech-to-text typos and partial names.\n\nUSE FOR: A name another tool could not place, \"Is there a ship called Zeus?\", \"What is 'Tressler'?\", \"Which Hornet variants exist?\".\nNOT FOR: Details of the thing found (use the matching info tool). Other tools fuzzy-match names themselves; this is rarely needed first.",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "query": {
+          "description": "Name or part of a name as spoken.",
+          "type": "string",
+          "minLength": 1
+        },
+        "kinds": {
+          "description": "Limit the search. Default: everything except fps_item (a large list; ask for it explicitly).",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "ship",
+              "component",
+              "commodity",
+              "location",
+              "shop",
+              "fps_item"
+            ]
+          }
+        },
+        "limit": {
+          "description": "Maximum results (default: 6).",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 15
+        }
+      },
+      "required": [
+        "query"
+      ]
+    }
+  },
+  {
+    "name": "sc_ship_info",
+    "description": "Star Citizen ship specifications from StarHead's game-data export: role, size, crew, cargo SCU, dimensions, speeds, shields, hull, DPS, missiles, quantum range, signatures and in-game price. Ground vehicles (ROC, Cyclone, Ursa): maker, cargo and price.\n\nUSE FOR: \"Tell me about the Carrack\", \"How much cargo does a Caterpillar hold?\", \"How fast is the Gladius?\", \"What does a Cutlass Black cost?\", \"What is the ROC?\".\nNOT FOR: Fitted components (use sc_ship_loadout), ranking ships (use sc_find_ships), side-by-side (use sc_compare_ships).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "ship": {
+          "description": "Ship name as spoken, e.g. \"Gladius\", \"C2\", \"Connie Andromeda\".",
+          "type": "string",
+          "minLength": 1
+        },
+        "include_price": {
+          "description": "Look up in-game shop prices too (default: true). Set false to answer faster.",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "ship"
+      ]
+    }
+  },
+  {
+    "name": "sc_ship_loadout",
+    "description": "Star Citizen default ship loadout: which guns, turrets, missiles, shields, power plants, coolers, quantum drive, radar and mining or salvage gear a ship comes with, including sizes and each part's key figure.\n\nUSE FOR: \"What weapons does the Gladius have?\", \"Which quantum drive is in the Carrack?\", \"What size shields does a Cutlass use?\", \"What's on a stock Prospector?\".\nNOT FOR: Overall ship stats (use sc_ship_info), what else fits a slot (use sc_find_components with fits_ship).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "ship": {
+          "description": "Ship name as spoken, e.g. \"Gladius\", \"Vanguard Warden\".",
+          "type": "string",
+          "minLength": 1
+        },
+        "section": {
+          "description": "Only this part of the loadout. Omit for everything.",
+          "type": "string",
+          "enum": [
+            "weapons",
+            "turrets",
+            "missiles",
+            "shields",
+            "countermeasures",
+            "power_plants",
+            "coolers",
+            "quantum",
+            "radar",
+            "mining",
+            "salvage",
+            "cargo_pods",
+            "fuel_pods",
+            "armor"
+          ]
+        }
+      },
+      "required": [
+        "ship"
+      ]
+    }
+  },
+  {
+    "name": "sc_compare_ships",
+    "description": "Star Citizen ship comparison: puts 2-4 ships next to each other on cargo, speed, agility, shields, hull, firepower, missiles, quantum range and signatures, and names the winner per stat.\n\nUSE FOR: \"Gladius or Arrow?\", \"Compare the C2 and the Caterpillar\", \"Which is faster, the 325a or the Avenger Titan?\".\nNOT FOR: One ship's details (use sc_ship_info), finding the best ship of a kind (use sc_find_ships).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "ships": {
+          "description": "Two to four ship names as spoken, e.g. [\"Gladius\", \"Arrow\"].",
+          "minItems": 2,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "ships"
+      ]
+    }
+  },
+  {
+    "name": "sc_find_ships",
+    "description": "Star Citizen ship search and ranking over every flyable ship: filter by role, manufacturer, size, minimum cargo or maximum crew, then sort by any stat. Role \"ground vehicle\" lists rovers and buggies (ROC, Cyclone, Ursa) by cargo.\n\nUSE FOR: \"Which ship has the most cargo for a solo player?\", \"Fastest light fighter?\", \"Best shields among medium ships?\", \"List Drake's ships\", \"What mining ships are there?\", \"Which ground vehicles carry cargo?\".\nNOT FOR: A known ship's specs (use sc_ship_info), trade routes (use sc_trade_route).\n\nReturns the top matches only; ask for more with limit.",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "role": {
+          "description": "Part of a role or career: \"fighter\", \"freight\", \"mining\", \"exploration\", \"racing\", \"medical\", \"salvage\", \"bomber\" — or \"ground vehicle\".",
+          "type": "string"
+        },
+        "manufacturer": {
+          "description": "Manufacturer name or code: \"Drake\", \"RSI\", \"Aegis\", \"MISC\".",
+          "type": "string"
+        },
+        "size": {
+          "description": "Hull size class.",
+          "type": "string",
+          "enum": [
+            "snub",
+            "small",
+            "medium",
+            "large",
+            "capital"
+          ]
+        },
+        "min_cargo_scu": {
+          "description": "At least this much cargo grid capacity.",
+          "type": "number",
+          "minimum": 0
+        },
+        "max_crew": {
+          "description": "Only ships built for at most this many crew (seat count). Not for \"solo\": nearly every ship can be flown by one person.",
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        "sort_by": {
+          "description": "Stat to rank by (default: cargo_scu).",
+          "type": "string",
+          "enum": [
+            "cargo_scu",
+            "crew",
+            "scm_speed",
+            "nav_speed",
+            "boost_speed",
+            "pitch_rate",
+            "yaw_rate",
+            "roll_rate",
+            "shield_hp",
+            "shield_regen",
+            "hull_hp",
+            "burst_dps",
+            "sustained_dps",
+            "missile_damage",
+            "missile_count",
+            "qt_range_gm",
+            "qt_speed_m_s",
+            "hydrogen_fuel_scu",
+            "quantum_fuel_scu",
+            "mass_kg",
+            "length_m",
+            "em_signature",
+            "ir_signature"
+          ]
+        },
+        "order": {
+          "description": "best_first (default) puts the highest value first, or the lowest for crew, mass and signatures.",
+          "type": "string",
+          "enum": [
+            "best_first",
+            "worst_first"
+          ]
+        },
+        "limit": {
+          "description": "How many ships to return (default: 5).",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        }
+      }
+    }
+  },
+  {
+    "name": "sc_component_info",
+    "description": "Star Citizen ship component details from StarHead: a ship weapon, missile, shield, power plant, cooler, quantum drive, radar, mining laser or module — size, class, grade, full stats, where to buy.\n\nUSE FOR: \"DPS of a CF-337 Panther?\", \"Stats of the FR-76 shield\", \"How fast is the XL-1 quantum drive?\", \"What does the Helix II mining laser do?\".\nNOT FOR: FPS guns and armor (use sc_fps_item_info), the best part of a kind (use sc_find_components), a ship's fitted parts (use sc_ship_loadout).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "component": {
+          "description": "Component name as spoken, e.g. \"CF-337 Panther\", \"FR-76\", \"Atlas\".",
+          "type": "string",
+          "minLength": 1
+        },
+        "size": {
+          "description": "Size, when the same name exists in several sizes.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 12
+        }
+      },
+      "required": [
+        "component"
+      ]
+    }
+  },
+  {
+    "name": "sc_find_components",
+    "description": "Star Citizen ship component ranking: the best weapons, missiles, shields, power plants, coolers, quantum drives or mining gear of a size, class or grade — or every part of a kind that fits a given ship.\n\nUSE FOR: \"Best size 3 laser repeater\", \"Strongest S2 shield\", \"Fastest S1 quantum drive\", \"What guns fit a Gladius?\", \"Which mining lasers can a Prospector use?\".\nNOT FOR: One known part (use sc_component_info), FPS weapons (use sc_fps_item_info), a ship's stock parts (use sc_ship_loadout).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "kind": {
+          "description": "Kind of component.",
+          "type": "string",
+          "enum": [
+            "weapon",
+            "missile",
+            "bomb",
+            "turret",
+            "gimbal_mount",
+            "missile_rack",
+            "shield",
+            "power_plant",
+            "cooler",
+            "quantum_drive",
+            "jump_drive",
+            "radar",
+            "armor",
+            "countermeasure",
+            "mining_laser",
+            "mining_module",
+            "salvage_head",
+            "salvage_module",
+            "tractor_beam",
+            "emp",
+            "quantum_interdiction",
+            "fuel_pod",
+            "ore_pod",
+            "tool_arm",
+            "life_support"
+          ]
+        },
+        "size": {
+          "description": "Exact size, e.g. 3 for S3.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "item_class": {
+          "description": "Component class (shields, coolers, power plants, quantum drives).",
+          "type": "string",
+          "enum": [
+            "Military",
+            "Stealth",
+            "Competition",
+            "Industrial",
+            "Civilian"
+          ]
+        },
+        "grade": {
+          "description": "Letter grade, A is best.",
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "Bespoke"
+          ]
+        },
+        "name_contains": {
+          "description": "Word in the name or item type: \"repeater\", \"cannon\", \"scattergun\", \"ballistic\", \"laser\", \"Behring\".",
+          "type": "string"
+        },
+        "fits_ship": {
+          "description": "Only parts that fit this ship, e.g. \"Gladius\".",
+          "type": "string"
+        },
+        "sort_by": {
+          "description": "Stat to rank by. Default depends on the kind (weapons: dps).",
+          "type": "string",
+          "enum": [
+            "dps",
+            "sustained_dps",
+            "alpha",
+            "range_m",
+            "projectile_speed_m_s",
+            "missile_damage",
+            "missile_speed_m_s",
+            "lock_time_s",
+            "shield_hp",
+            "shield_regen",
+            "power_output",
+            "cooling_rate",
+            "qd_speed_m_s",
+            "qd_spool_s",
+            "qd_fuel_scu_per_gm",
+            "power_segments",
+            "em",
+            "ir",
+            "hp"
+          ]
+        },
+        "limit": {
+          "description": "How many to return (default: 5).",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 15
+        }
+      },
+      "required": [
+        "kind"
+      ]
+    }
+  },
+  {
+    "name": "sc_loadout_calc",
+    "description": "Star Citizen loadout theorycrafting on StarHead's game data: swap a ship's guns, missiles, shields, power plants, coolers or quantum drive and see how DPS, shields, power, cooling, signatures and quantum range change against the stock loadout. Checks that each part fits its slot.\n\nUSE FOR: \"What's my Gladius' DPS with three Attrition-3?\", \"Cutlass Black with FR-76 shields\", \"How far does an Aurora get with an Atlas drive?\".\nNOT FOR: The stock loadout (use sc_ship_loadout), finding parts that fit (use sc_find_components with fits_ship).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "ship": {
+          "description": "Ship name as spoken.",
+          "type": "string",
+          "minLength": 1
+        },
+        "swaps": {
+          "description": "Parts to change from the stock loadout.",
+          "minItems": 1,
+          "maxItems": 6,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "description": "Which kind of part to replace.",
+                "type": "string",
+                "enum": [
+                  "weapon",
+                  "missile",
+                  "shield",
+                  "power_plant",
+                  "cooler",
+                  "quantum_drive"
+                ]
+              },
+              "component": {
+                "description": "The part to fit instead, e.g. \"Attrition-3\".",
+                "type": "string",
+                "minLength": 1
+              },
+              "count": {
+                "description": "Replace only this many (default: every slot of that kind the part fits).",
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "kind",
+              "component"
+            ]
+          }
+        }
+      },
+      "required": [
+        "ship",
+        "swaps"
+      ]
+    }
+  },
+  {
+    "name": "sc_trade_route",
+    "description": "Star Citizen trade route calculator by StarHead: the most profitable cargo runs for a ship from where the player is, within budget, using the ship's real cargo grid and current player-reported prices.\n\nUSE FOR: \"What should I trade from Lorville with my Caterpillar and 500k?\", \"Best cargo run to Pyro with a C2\", \"Most profitable Laranite route\".\nNOT FOR: \"What is worth trading right now?\" with no ship, start or budget given — call sc_find_commodities instead of asking the user. One commodity's prices (use sc_commodity_prices), one shop's list (use sc_shop_inventory).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "ship": {
+          "description": "Ship name as spoken, e.g. \"Caterpillar\", \"C2\", \"Hull C\".",
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "description": "Where the player is: city, station, outpost, moon or planet, e.g. \"Lorville\", \"Port Tressler\", \"Hurston\".",
+          "type": "string",
+          "minLength": 1
+        },
+        "budget_auec": {
+          "description": "Money available for buying cargo, in aUEC.",
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "destination": {
+          "description": "Only routes that end here: a location, a planet or moon, or a star system like \"Pyro\".",
+          "type": "string"
+        },
+        "commodities": {
+          "description": "Only trade these commodities, e.g. [\"Laranite\", \"Gold\"].",
+          "maxItems": 10,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "include_illegal": {
+          "description": "Allow illegal goods such as drugs (default: false). Carrying them is a crime in monitored space.",
+          "type": "boolean"
+        },
+        "search_nearby": {
+          "description": "Also consider buying at other shops around the same planet or moon (default: false, routes start exactly at `start`).",
+          "type": "boolean"
+        },
+        "multi_stop": {
+          "description": "Plan chains of several buy-and-sell legs instead of one (default: false; slower).",
+          "type": "boolean"
+        },
+        "stay_in_system": {
+          "description": "Do not route through jump points (default: false).",
+          "type": "boolean"
+        },
+        "armistice_only": {
+          "description": "Only locations StarHead flags as armistice zones — the major cities and a few stations (default: false).",
+          "type": "boolean"
+        },
+        "cargo_scu": {
+          "description": "Use only this much of the cargo hold, in SCU.",
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "quantum_drive": {
+          "description": "Quantum drive fitted, if not the stock one, e.g. \"XL-1\". Affects travel time only.",
+          "type": "string"
+        },
+        "max_price_age_days": {
+          "description": "Ignore prices older than this many days (default: 30). Lower it for safer routes.",
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "sort_by": {
+          "description": "Ranking (default: profit).",
+          "type": "string",
+          "enum": [
+            "profit",
+            "profit_per_hour"
+          ]
+        },
+        "max_routes": {
+          "description": "How many routes to return (default: 3).",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        }
+      },
+      "required": [
+        "ship",
+        "start",
+        "budget_auec"
+      ]
+    }
+  },
+  {
+    "name": "sc_commodity_prices",
+    "description": "Star Citizen commodity prices from StarHead: where a trade good or mined material can be bought cheapest and sold highest, per SCU, with how much each shop can hold and how old each price is.\n\nUSE FOR: \"Where do I sell Laranite?\", \"Best price for Quantanium\", \"Where can I buy Agricium near Hurston?\", \"What is Gold worth?\".\nNOT FOR: Planning a full trade run (use sc_trade_route), ships or gear (use sc_where_to_buy), one shop's full list (use sc_shop_inventory).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "commodity": {
+          "description": "Commodity name as spoken, e.g. \"Laranite\", \"quant\", \"medical supplies\".",
+          "type": "string",
+          "minLength": 1
+        },
+        "action": {
+          "description": "\"sell\": where the player sells it. \"buy\": where the player buys it. Default: both.",
+          "type": "string",
+          "enum": [
+            "sell",
+            "buy",
+            "both"
+          ]
+        },
+        "near": {
+          "description": "Only shops at or around this planet, moon, station, city or star system, e.g. \"Hurston\", \"Pyro\".",
+          "type": "string"
+        },
+        "limit": {
+          "description": "Shops per list (default: 3).",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      },
+      "required": [
+        "commodity"
+      ]
+    }
+  },
+  {
+    "name": "sc_where_to_buy",
+    "description": "Star Citizen shop finder from StarHead: which in-game shops sell a ship, a ship component or an FPS item (weapon, armor, tool), and for how much aUEC.\n\nUSE FOR: \"Where can I buy a Cutlass Black?\", \"How much is an FR-76 shield?\", \"Who sells the P4-AR?\", \"Price of a Prospector in game\".\nNOT FOR: Commodities and ore (use sc_commodity_prices), real-money pledge prices (not available).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "item": {
+          "description": "Name of the ship, component or FPS item as spoken.",
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "description": "Narrow the search when the name is ambiguous. Omit to search everything.",
+          "type": "string",
+          "enum": [
+            "ship",
+            "component",
+            "fps_item"
+          ]
+        }
+      },
+      "required": [
+        "item"
+      ]
+    }
+  },
+  {
+    "name": "sc_shop_inventory",
+    "description": "Star Citizen shop inventory from StarHead: everything a trade terminal or shop buys and sells with prices, for one shop or for every shop at a city, station, outpost, moon or planet.\n\nUSE FOR: \"What does the Admin Office at Lorville sell?\", \"What can I sell at Port Tressler?\", \"Which commodities does HDMS-Lathan buy?\", \"Shops on Hurston\".\nNOT FOR: Finding the best price across the verse (use sc_commodity_prices), trade routes (use sc_trade_route).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "place": {
+          "description": "Shop, location or celestial body as spoken, e.g. \"Admin Office Lorville\", \"Port Tressler\", \"Daymar\".",
+          "type": "string",
+          "minLength": 1
+        },
+        "action": {
+          "description": "\"sell\": what the player can sell there. \"buy\": what the player can buy there. Default: both.",
+          "type": "string",
+          "enum": [
+            "sell",
+            "buy",
+            "both"
+          ]
+        }
+      },
+      "required": [
+        "place"
+      ]
+    }
+  },
+  {
+    "name": "sc_find_commodities",
+    "description": "Star Citizen commodity screener on StarHead's player-reported prices: every trade good ranked by the spread between its cheapest buy and best sell price, by return on the money, or by sell or buy price alone — filtered by kind (ore, gas, food, …) and area.\n\nUSE FOR: \"What is worth trading right now?\", \"Which ore sells for the most?\", \"Best margin in Pyro?\", \"What is cheapest to buy around Hurston?\".\nNOT FOR: One commodity's prices (use sc_commodity_prices), a run for your ship and budget (use sc_trade_route).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "sort_by": {
+          "description": "\"profit_per_scu\" (default): best sell minus cheapest buy. \"roi_pct\": that spread as a share of the buy price. \"sell_price\" or \"buy_price\": one side alone — sell_price is the one for ore you mine.",
+          "type": "string",
+          "enum": [
+            "profit_per_scu",
+            "roi_pct",
+            "sell_price",
+            "buy_price"
+          ]
+        },
+        "type": {
+          "description": "Kind of commodity as spoken: \"ore\" (minerals and metals), \"gas\", \"metal\", \"food\", \"medical\", \"vice\", \"scrap\".",
+          "type": "string"
+        },
+        "near": {
+          "description": "Only shops at or around this planet, moon, station, city or star system, e.g. \"Hurston\", \"Pyro\" — a run within that area.",
+          "type": "string"
+        },
+        "include_illegal": {
+          "description": "Include drugs and other illegal goods (default: false). Carrying them is a crime in monitored space.",
+          "type": "boolean"
+        },
+        "max_price_age_days": {
+          "description": "Ignore prices older than this many days (default: 30).",
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "limit": {
+          "description": "How many commodities to list (default: 5).",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 15
+        }
+      }
+    }
+  },
+  {
+    "name": "sc_mining",
+    "description": "Star Citizen mining guide from StarHead: the best moons, planets and asteroid fields for a material, or the rock types at one location — with spawn chance, radar signature, rarity and difficulty. Give a material, a location, or both.\n\nUSE FOR: \"Where do I find Quantanium?\", \"Best place to mine Gold with a ROC\", \"What can I mine on Daymar?\", \"What signature does Bexalite have?\".\nNOT FOR: Selling ore (use sc_commodity_prices), mining lasers (use sc_find_components).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "material": {
+          "description": "Mineable material as spoken, e.g. \"Quantanium\", \"gold\", \"hadanite\".",
+          "type": "string"
+        },
+        "location": {
+          "description": "Planet, moon or asteroid field, e.g. \"Daymar\", \"Aaron Halo\".",
+          "type": "string"
+        },
+        "method": {
+          "description": "\"ship\" (Prospector, MOLE), \"roc\" (ground vehicle) or \"hand\" (FPS multi-tool). Default: all.",
+          "type": "string",
+          "enum": [
+            "ship",
+            "roc",
+            "hand"
+          ]
+        },
+        "limit": {
+          "description": "How many locations or rock types to list (default: 5).",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      }
+    }
+  },
+  {
+    "name": "sc_crafting",
+    "description": "Star Citizen crafting guide from StarHead: the materials a blueprint needs, how material quality changes the crafted item's stats, what dismantling returns, and which contracts award the blueprint.\n\nUSE FOR: \"What do I need to craft a P4-AR?\", \"How do I get the Arclight blueprint?\", \"What does higher quality Hephaestanite do?\".\nNOT FOR: Where to mine the materials (use sc_mining), buying the finished item (use sc_where_to_buy).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "item": {
+          "description": "Item or blueprint name as spoken, e.g. \"P4-AR\", \"Arclight pistol\", \"Pembroke helmet\".",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "item"
+      ]
+    }
+  },
+  {
+    "name": "sc_fps_item_info",
+    "description": "Star Citizen FPS item details from StarHead: personal weapons, armor, helmets, backpacks, attachments and tools — type, magazine, fire rate, range, weight, damage reduction, temperature rating, price, craftable.\n\nUSE FOR: \"Stats of the P4-AR\", \"How well does Pembroke armor protect against heat?\", \"Where can I buy a Karna rifle?\".\nNOT FOR: Ship weapons and components (use sc_component_info), full crafting recipes (use sc_crafting).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "item": {
+          "description": "FPS item name as spoken, e.g. \"P4-AR\", \"Pembroke helmet\", \"Arclight pistol\".",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "item"
+      ]
+    }
+  },
+  {
+    "name": "sc_location_info",
+    "description": "Star Citizen location details from StarHead. City, station or outpost: planet and system, armistice zone, largest landing pad and hangar, cargo limits, shops. Planet or moon: system, moons, locations on it, what is mineable. Star system: planets, moons, jump points, locations.\n\nUSE FOR: \"Where is Port Tressler?\", \"Can I land a Caterpillar at HDMS-Edmond?\", \"Is Grim HEX an armistice zone?\", \"What's on Daymar?\", \"What is in Pyro?\".\nNOT FOR: Shop prices (use sc_shop_inventory), local time (use VerseTime), mining details (use sc_mining).",
+    "input_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "location": {
+          "description": "Location, celestial body or star system as spoken, e.g. \"Lorville\", \"Port Tressler\", \"Daymar\", \"Pyro\".",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "location"
+      ]
+    }
+  }
+]

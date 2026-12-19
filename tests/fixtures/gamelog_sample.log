@@ -1,0 +1,66 @@
+<2026-03-07T06:10:45.638Z> BackupNameAttachment=" Build(11377160) 07 Mar 26 (07 10 39)"  -- used by backup system
+<2026-03-07T06:10:45.638Z> Log started on Sat Mar  7 06:10:45 2026
+<2026-03-07T06:10:45.638Z> Built on Mar  4 2026 22:17:22
+<2026-03-07T06:10:45.638Z> Running 64 bit version
+<2026-03-07T06:10:45.638Z> Executable: C:\Program Files\Roberts Space Industries\StarCitizen\LIVE\Bin64\StarCitizen.exe
+<2026-03-07T06:10:45.638Z> FileVersion: 4.6.173.39432
+<2026-03-07T06:10:45.638Z> ProductVersion: 4.6.173.39432
+<2026-03-07T06:10:45.638Z> Using Microsoft (tm) C++ Standard Library implementation
+<2026-03-07T06:10:45.638Z> Host CPU: 13th Gen Intel(R) Core(TM) i9-13900K
+<2026-03-07T06:10:45.638Z> Logical CPU Count: 32
+<2026-03-07T06:10:45.638Z> [Trace] Environment:   PUB
+<2026-03-07T06:10:45.638Z> [Trace] Elastic:       https://cedar.rsi.global/app/discover
+<2026-03-07T06:10:45.638Z> [Trace] @session:      '11111111-1111-1111-1111-000000000001'
+<2026-03-07T06:10:45.638Z> [Trace] @env_session:  'pub-sc-alpha-460-11135423'
+<2026-03-07T06:10:45.638Z> [Trace] @host_session: 'local_shard'
+<2026-03-07T06:10:45.653Z> ===============================================================
+<2026-03-07T06:10:45.653Z>  Startup Arguments 
+<2026-03-07T06:10:45.653Z> ===============================================================
+<2026-03-07T06:10:45.653Z> [Notice] <Startup Settings> 6 settings set: [Team_OnlineTech][System][Initialization]
+<2026-03-07T06:10:45.653Z>    [Cmdline  ] --grpc-client-endpoint-override='https://pub-sc-alpha-460-11135423.test1.cloudimperiumgames.com:443'
+<2026-03-07T06:10:45.653Z>    [Cmdline  ] --system-trace-service-enabled=true
+<2026-03-07T06:10:45.653Z>    [Cmdline  ] --system-trace-env-id='pub-sc-alpha-460-11135423'
+<2026-03-07T06:10:45.653Z>    [Cmdline  ] --services-config-enabled=true
+<2026-03-07T06:10:45.653Z>    [Cmdline  ] --client-login-show-dialog=0
+<2026-03-07T06:10:45.653Z>    [Cmdline* ] --envtag='PUB'
+<2026-03-07T06:10:45.653Z> [Notice] <Legacy Arguments Used> 1 legacy commandline arguments used in user.cfg(): [Team_OnlineTech][System][Initialization]
+<2026-03-07T06:10:45.653Z>    -envtag (Please use '--system-startup-env-tag' instead)
+<2026-03-07T06:10:45.653Z> ===============================================================
+<2026-03-07T06:10:45.686Z> [Notice] <CreateChannel> Opening channel for 'sc.external.services.configuration.v1.ConfigService' to endpoint pub-sc-alpha-460-11135423.test1.cloudimperiumgames.com:443 (transport security: 1) [Team_OnlineTech][gRPC]
+<2026-03-07T06:10:45.686Z>    grpc.primary_user_agent=grpc-c++/1.49.2
+<2026-03-07T06:10:45.686Z>    grpc.http2.max_pings_without_data=0
+<2026-03-07T06:10:45.686Z>    grpc.max_receive_message_length=16777216
+<2026-03-07T06:10:45.686Z>    grpc.max_send_message_length=4194304
+<2026-03-07T06:10:45.686Z>    grpc.keepalive_permit_without_calls=1
+<2026-03-07T06:10:45.686Z>    grpc.keepalive_time_ms=120000
+<2026-03-07T06:10:45.686Z>    grpc.keepalive_timeout_ms=20000
+<2026-03-07T06:10:45.686Z>    grpc.http2.min_time_between_pings_ms=10000
+<2026-03-07T06:10:45.686Z>    grpc.http2.min_ping_interval_without_data_ms=5000
+<2026-03-07T06:10:46.243Z> [Notice] <CreateChannel> Opening channel for 'sc.external.services.analytics.v1.AnalyticsService' to endpoint pub-sc-alpha-460-11135423.test1.cloudimperiumgames.com:443 (transport security: 1) [Team_OnlineTech][gRPC]
+<2026-03-07T06:10:46.243Z>    grpc.primary_user_agent=grpc-c++/1.49.2
+<2026-03-07T06:11:02.496Z> [Notice] <Expect Incoming Connection> session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 [Team_Network][Network][Gateway]
+<2026-03-07T06:11:02.496Z> [Notice] <Channel Created> map="megamap" gamerules="SC_Frontend" hostType="Replicant" remoteAddr=<local>:12300 localAddr=<local>:16 connection={1, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=0.000009 [Team_Network][Network][Gateway]
+<2026-03-07T06:11:02.498Z> [Notice] <Channel Created> map="megamap" gamerules="SC_Frontend" hostType="GameClient" remoteAddr=<local>:16 localAddr=<local>:12300 connection={2, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=0.000011 [Team_Network][Network][Gateway]
+<2026-03-07T06:11:02.501Z> [Notice] <Channel Connection Complete> map="megamap" gamerules="SC_Frontend" hostType="GameClient" remoteAddr=<local>:16 localAddr=<local>:12300 connection={2, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=0.003157 [Team_Network][Network][Gateway]
+<2026-03-07T06:11:02.511Z> [Notice] <Channel Connection Complete> map="megamap" gamerules="SC_Frontend" hostType="Replicant" remoteAddr=<local>:12300 localAddr=<local>:16 connection={1, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=0.014602 [Team_Network][Network][Gateway]
+<2026-03-07T06:11:25.346Z> [Notice] <Channel Disconnected> cause=30010 reason="Nub destroyed" frame=1407 isRemote=0 map="megamap" gamerules="SC_Frontend" hostType="Replicant" remoteAddr=<local>:12300 localAddr=<local>:16 connection={1, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=22.849792 [Team_Network][Network][Gateway][Disconnection]
+<2026-03-07T06:11:25.346Z> [Notice] <Channel Disconnected> cause=30010 reason="Nub destroyed" frame=1407 isRemote=0 map="megamap" gamerules="SC_Frontend" hostType="GameClient" remoteAddr=<local>:16 localAddr=<local>:12300 connection={2, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=22.848457 [Team_Network][Network][Gateway][Disconnection]
+<2026-03-07T06:11:25.359Z> [Notice] <Channel Process Disconnection> cause=30010 reason="Nub destroyed" frame=1407 isRemote=0 map="megamap" gamerules="SC_Frontend" hostType="Replicant" remoteAddr=<local>:12300 localAddr=<local>:16 connection={1, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=22.863049 [Team_Network][Network][Gateway][Disconnection]
+<2026-03-07T06:11:25.359Z> [Notice] <Channel Process Disconnection> cause=30010 reason="Nub destroyed" frame=1407 isRemote=0 map="megamap" gamerules="SC_Frontend" hostType="GameClient" remoteAddr=<local>:16 localAddr=<local>:12300 connection={2, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=22.862053 [Team_Network][Network][Gateway][Disconnection]
+<2026-03-07T06:11:25.445Z> [Notice] <Channel Created> map="megamap" gamerules="SC_Frontend" hostType="Replicant" remoteAddr=0.0.0.0:64342 localAddr=0.0.0.0:64090 connection={3, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-000000000000 nickname="Pilote" playerGEID=100000000001 uptime_secs=0.000004 [Team_Network][Network][Gateway]
+<2026-03-07T06:11:25.457Z> [Notice] <Channel Destroyed> map="megamap" gamerules="SC_Frontend" hostType="Replicant" remoteAddr=<local>:12300 localAddr=<local>:16 connection={1, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=22.961365 [Team_Network][Network][Gateway]
+<2026-03-07T06:11:25.457Z> [Notice] <Channel Destroyed> map="megamap" gamerules="SC_Frontend" hostType="GameClient" remoteAddr=<local>:16 localAddr=<local>:12300 connection={2, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-0000000312d8 nickname="Pilote" playerGEID=100000000001 uptime_secs=22.959967 [Team_Network][Network][Gateway]
+<2026-03-07T06:11:25.495Z> [Notice] <Channel Connection Complete> map="megamap" gamerules="SC_Frontend" hostType="Replicant" remoteAddr=0.0.0.0:64342 localAddr=0.0.0.0:64090 connection={3, 0} session=00000000000000000000000000000000 node_id=00000000-0000-0000-0000-000000000000 nickname="Pilote" playerGEID=100000000001 uptime_secs=0.051183 [Team_Network][Network][Gateway]
+<2026-03-07T06:12:05.202Z> [Notice] <SHUDEvent_OnNotification> Added notification "Entering Armistice Zone - Combat Prohibited: " [1] to queue. New queue size: 2, MissionId: [00000000-0000-0000-0000-000000000000], ObjectiveId: [] [Team_CoreGameplayFeatures][Missions][Comms]
+<2026-03-07T06:12:05.202Z>    "Entering Armistice Zone - Combat Prohibited: " [1]
+<2026-03-07T06:12:06.037Z>    "Entering Armistice Zone - Combat Prohibited: " [1]
+<2026-03-07T06:12:10.663Z> [Notice] <UpdateNotificationItem> Notification "Entering Armistice Zone - Combat Prohibited: " [1], Action: Next [Team_CoreGameplayFeatures][Missions][Comms]
+<2026-03-07T06:12:15.673Z> [Notice] <UpdateNotificationItem> Notification "Entering Armistice Zone - Combat Prohibited: " [1], Action: StartFade [Team_CoreGameplayFeatures][Missions][Comms]
+<2026-03-07T06:12:15.673Z> [Notice] <UpdateNotificationItem> Notification "Entering Armistice Zone - Combat Prohibited: " [1], Action: Remove [Team_CoreGameplayFeatures][Missions][Comms]
+<2026-03-07T06:24:07.111Z> [Notice] <SHUDEvent_OnNotification> Added notification "Entering Armistice Zone - Combat Prohibited: " [11] to queue. New queue size: 2, MissionId: [00000000-0000-0000-0000-000000000000], ObjectiveId: [] [Team_CoreGameplayFeatures][Missions][Comms]
+<2026-03-07T06:24:07.111Z>    "Entering Armistice Zone - Combat Prohibited: " [11]
+<2026-03-07T06:24:30.128Z>    "Entering Armistice Zone - Combat Prohibited: " [11]
+<2026-03-07T06:24:31.441Z> [Notice] <UpdateNotificationItem> Notification "Entering Armistice Zone - Combat Prohibited: " [11], Action: Next [Team_CoreGameplayFeatures][Missions][Comms]
+<2026-03-07T06:24:32.011Z>    "Entering Armistice Zone - Combat Prohibited: " [11]
+<2026-03-07T06:24:36.444Z> [Notice] <UpdateNotificationItem> Notification "Entering Armistice Zone - Combat Prohibited: " [11], Action: StartFade [Team_CoreGameplayFeatures][Missions][Comms]
+<2026-03-07T06:24:36.444Z> [Notice] <UpdateNotificationItem> Notification "Entering Armistice Zone - Combat Prohibited: " [11], Action: Remove [Team_CoreGameplayFeatures][Missions][Comms]

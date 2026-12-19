@@ -1,0 +1,2174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tr('ARIA Dashboard')</title>
+  <link rel="icon" type="image/svg+xml" href="resources/icon.svg" />
+
+  <!-- Connexion au pont local (core/xeneon_bridge.py, ARIA doit tourner sur la meme machine) -->
+  <meta name="x-icue-property" content="bridgePort" data-label="tr('Adresse du pont (port)')"
+        data-type="textfield" data-default="'8765'" />
+  <meta name="x-icue-property" content="bridgeToken" data-label="tr('Jeton du pont')"
+        data-type="textfield" data-default="''" />
+  <meta name="x-icue-property" content="refreshMs" data-label="tr('Intervalle de rafraichissement')"
+        data-type="slider" data-default="1000" data-min="500" data-max="5000" data-step="250"
+        data-unit-label="'ms'" />
+
+  <!-- Personnalisation : ordre impose (session AP, cf. widget-meta-parameters.md) -->
+  <meta name="x-icue-property" content="textColor" data-label="tr('Couleur du texte')"
+        data-type="color" data-default="'#dce8f0'" />
+  <meta name="x-icue-property" content="accentColor" data-label="tr('Couleur accent')"
+        data-type="color" data-default="'#00c8ff'" />
+  <meta name="x-icue-property" content="backgroundColor" data-label="tr('Couleur de fond')"
+        data-type="color" data-default="'#08121f'" />
+  <meta name="x-icue-property" content="transparency" data-label="tr('Transparence du fond')"
+        data-type="slider" data-default="100" data-min="0" data-max="100" data-step="1" data-unit-label="'%'" />
+
+  <script type="application/json" id="x-icue-groups">
+  [
+    { "title": "tr('Connexion')", "properties": ["bridgePort", "bridgeToken", "refreshMs"] },
+    { "title": "tr('Personnalisation')", "properties": ["textColor", "accentColor", "backgroundColor", "transparency"] }
+  ]
+  </script>
+
+  <link rel="stylesheet" type="text/css" href="styles/style.css?v=2.0.0" />
+  <link rel="stylesheet" type="text/css" href="styles/settings.css?v=2.0.0" />
+</head>
+<body>
+  <div class="widget-root">
+    <div class="widget-background" aria-hidden="true">
+      <div class="main-glass"></div>
+    </div>
+
+    <div class="main-content">
+      <div class="loading-state">Connexion a ARIA...</div>
+
+      <div class="offline-state" style="display:none;">
+        <div class="offline-icon">&#9888;</div>
+        <div class="offline-text">ARIA hors ligne</div>
+        <div class="offline-hint">Verifie que l'app tourne et que le pont Xeneon Edge est active (menu barre des taches)</div>
+      </div>
+
+      <!-- Séquence de démarrage OS (Boot Animation) -->
+      <div class="boot-state" id="bootState" style="display:none;" role="region" aria-label="Démarrage du système ARIA OS">
+        <div class="boot-scanlines" aria-hidden="true"></div>
+        <div class="boot-header">
+          <div class="boot-brand">
+            <span class="boot-brand-sub">ANVIL / RSI COMPATIBLE AVIONICS BUS &bull; CAN-BUS 4.0</span>
+            <span class="boot-brand-title">ARIA // NEURAL OS <span class="boot-version">v4.19</span></span>
+          </div>
+          <div class="boot-cycle-box">
+            <span class="boot-cycle-dot"></span>
+            <span class="boot-cycle-text" id="bootCycleText">CYCLE 2954.270 &bull; BOOTLOADER ACTIVE</span>
+          </div>
+        </div>
+
+        <div class="boot-body">
+          <div class="boot-left">
+            <div class="boot-core-container">
+              <svg class="boot-core-svg" viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="88" class="boot-core-halo" />
+                <circle cx="100" cy="100" r="76" class="boot-ring-outer" stroke-dasharray="12 6" />
+                <circle cx="100" cy="100" r="60" class="boot-ring-mid" stroke-dasharray="8 8" />
+                <polygon points="100,56 138,78 138,122 100,144 62,122 62,78" class="boot-core-hex" />
+                <circle cx="100" cy="100" r="22" class="boot-core-reactor" />
+                <circle cx="100" cy="100" r="7" class="boot-core-point" />
+                <line x1="100" y1="12" x2="100" y2="28" class="boot-crosshair" />
+                <line x1="100" y1="172" x2="100" y2="188" class="boot-crosshair" />
+                <line x1="12" y1="100" x2="28" y2="100" class="boot-crosshair" />
+                <line x1="172" y1="100" x2="188" y2="100" class="boot-crosshair" />
+              </svg>
+              <div class="boot-core-status" id="bootCoreStatus">CHARGEMENT NOYAU...</div>
+            </div>
+
+            <div class="boot-progress-wrap">
+              <div class="boot-progress-labels">
+                <span class="boot-progress-title">INITIALISATION SYSTÈME</span>
+                <span class="boot-progress-pct" id="bootProgressPct">0%</span>
+              </div>
+              <div class="boot-progress-track">
+                <div class="boot-progress-fill" id="bootProgressFill"></div>
+              </div>
+              <div class="boot-progress-sub" id="bootProgressSub">Initialisation des bus neuronaux...</div>
+            </div>
+          </div>
+
+          <div class="boot-right">
+            <div class="boot-terminal" id="bootTerminal">
+              <div class="boot-terminal-header">
+                <span class="boot-term-dot red"></span>
+                <span class="boot-term-dot yellow"></span>
+                <span class="boot-term-dot green"></span>
+                <span class="boot-term-title">DIAGNOSTIC AVIONIQUE // PROTOCOLE DE DÉMARRAGE</span>
+              </div>
+              <div class="boot-terminal-logs" id="bootTerminalLogs"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="boot-footer">
+          <div class="boot-subsystem-tags">
+            <span class="boot-tag" id="tagAvionics">AVIONIQUE: <b class="tag-val" id="valAvionics">--</b></span>
+            <span class="boot-tag" id="tagSensors">CAPTEURS: <b class="tag-val" id="valSensors">--</b></span>
+            <span class="boot-tag" id="tagNeural">IA CORE: <b class="tag-val" id="valNeural">--</b></span>
+            <span class="boot-tag" id="tagHud">HUD MFD: <b class="tag-val" id="valHud">--</b></span>
+          </div>
+          <button class="boot-skip-btn" id="bootSkipBtn" type="button">Passer &#x23E9;</button>
+        </div>
+      </div>
+
+      <div class="content" style="display:none;">
+        <!-- Bannière d'urgence Auto-destruction (session AS) -->
+        <div class="sd-banner" id="sdBanner" style="display:none;">
+          <div class="sd-banner-left">
+            <span class="sd-siren">&#x1F6A8;</span>
+            <div class="sd-banner-titles">
+              <span class="sd-banner-title">AUTODESTRUCTION ACTIVÉE</span>
+              <span class="sd-banner-sub" id="sdShipSub">ÉVACUEZ LE VAISSEAU IMMÉDIATEMENT</span>
+            </div>
+          </div>
+          <div class="sd-banner-center">
+            <div class="sd-countdown" id="sdCountdown">T- 20.0s</div>
+            <div class="sd-bar-track">
+              <div class="sd-bar-fill" id="sdBarFill"></div>
+            </div>
+          </div>
+          <button class="sd-cancel-btn" id="btnCancelSd" type="button">ANNULER</button>
+        </div>
+
+        <!-- Etat de la telemetrie : affiche tant que le jeu n'envoie rien -->
+        <div class="tele-banner" id="teleBanner" role="status" style="display:none;">
+          <span class="tele-tag">TÉLÉMÉTRIE</span>
+          <span class="tele-msg" id="teleMsg"></span>
+        </div>
+        <div class="missile-banner" id="missileBanner" role="alert" style="display:none;">&#9888; ALERTE MISSILE &#9888;</div>
+
+        <div class="view-data" id="viewData">
+          <div class="status-line">
+            <span class="status-dot idle" id="statusDot"></span>
+            <div class="status-text" id="heroText">&mdash;</div>
+            <span class="badge" id="flightBadge" title="Mode de vol (donné par le jeu)">&mdash;</span>
+          </div>
+          <div class="alert-text" id="alertText"></div>
+
+          <div class="hud-groups" id="hudGroups"></div>
+        </div>
+
+        <div class="view-graphic" id="viewGraphic" style="display:none;">
+          <svg class="mfd-svg" viewBox="0 0 680 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mode interface : état du vaisseau">
+            <defs>
+              <pattern id="mfdGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M24 0 L0 0 0 24" fill="none" stroke="#0c1a26" stroke-width="1" />
+              </pattern>
+            </defs>
+            <rect width="680" height="300" fill="url(#mfdGrid)" />
+
+            <g id="mfdCorners" stroke="#00c8ff">
+              <path d="M14 30 L14 14 L30 14" fill="none" stroke="currentColor" stroke-width="2" />
+              <path d="M666 30 L666 14 L650 14" fill="none" stroke="currentColor" stroke-width="2" />
+              <path d="M14 270 L14 286 L30 286" fill="none" stroke="currentColor" stroke-width="2" />
+              <path d="M666 270 L666 286 L650 286" fill="none" stroke="currentColor" stroke-width="2" />
+            </g>
+
+            <path id="mfdModeShape" d="M0 44 L120 44 L136 60 L0 60 Z" fill="rgba(90,110,120,0.14)" stroke="#5a6e78" stroke-width="1" />
+            <text id="mfdModeText" x="30" y="56" font-size="13" fill="#9ab0ba" letter-spacing="2">INCONNU</text>
+
+            <g transform="translate(55,112)">
+              <circle r="28" fill="none" stroke="#123344" stroke-width="2" />
+              <circle id="mfdCoreRing" r="28" fill="none" stroke="#2fb86a" stroke-width="2.5" />
+              <circle r="18" fill="#050b13" stroke="#1c3a4a" stroke-width="1" />
+              <path d="M-6 -3 L6 -3 L6 5 Q0 9 -6 5 Z" fill="none" stroke="#00c8ff" stroke-width="1.6" />
+              <line x1="-6" y1="-3" x2="-6" y2="-9" stroke="#00c8ff" stroke-width="1.6" />
+              <line x1="6" y1="-3" x2="6" y2="-9" stroke="#00c8ff" stroke-width="1.6" />
+            </g>
+            <text id="mfdCoreLabel" x="55" y="154" font-size="9" fill="#4a6a7a" text-anchor="middle" letter-spacing="1">VEILLE</text>
+
+            <!-- Pilote : ses constantes, en jauges rondes, à part du vaisseau -->
+            <g id="mfdPilotGroup" text-anchor="middle" style="display:none;">
+              <text x="14" y="186" text-anchor="start" font-size="9" fill="#4a7082" letter-spacing="2" font-weight="bold">PILOTE</text>
+              <path d="M62 183 L180 183" stroke="#1c3a4a" stroke-width="1" />
+              <g id="mfdHpGroup" transform="translate(56,232)" style="display:none;">
+                <circle id="mfdHpBox" r="32" fill="#08141e" stroke="#123344" stroke-width="7" />
+                <circle id="mfdHpFill" r="32" fill="none" stroke="#2fb86a" stroke-width="7" stroke-dasharray="0 202" transform="rotate(-90)" />
+                <text id="mfdHpVal" y="6" font-size="17" font-weight="bold" fill="#e6f4ff" font-family="Consolas, monospace">—</text>
+                <text y="49" font-size="9" fill="#6fa8c0" letter-spacing="1.5">SANTÉ</text>
+              </g>
+              <g id="mfdO2Group" transform="translate(144,232)" style="display:none;">
+                <circle id="mfdO2Box" r="32" fill="#08141e" stroke="#123344" stroke-width="7" />
+                <circle id="mfdO2Fill" r="32" fill="none" stroke="#8fe0ff" stroke-width="7" stroke-dasharray="0 202" transform="rotate(-90)" />
+                <text id="mfdO2Val" y="6" font-size="17" font-weight="bold" fill="#e6f4ff" font-family="Consolas, monospace">—</text>
+                <text y="49" font-size="9" fill="#6fa8c0" letter-spacing="1.5">O2</text>
+              </g>
+            </g>
+
+            <!-- Carburant : deux arcs autour du vaisseau -->
+            <g id="mfdH2Group" style="display:none;">
+              <g transform="translate(340,155)">
+                <circle id="mfdH2Box" r="112" fill="none" stroke="#1c3442" stroke-width="8" stroke-dasharray="93.8 704" transform="rotate(118)" />
+                <circle id="mfdH2Fill" r="112" fill="none" stroke="#ffb35c" stroke-width="8" stroke-dasharray="0 704" transform="rotate(118)" />
+              </g>
+              <text id="mfdH2Label" x="274" y="268" text-anchor="end" font-size="10" fill="#c98b4a" letter-spacing="0.5">H2 —</text>
+            </g>
+            <g id="mfdQtGroup" style="display:none;">
+              <g transform="translate(340,155)">
+                <circle id="mfdQtBox" r="112" fill="none" stroke="#1c3442" stroke-width="8" stroke-dasharray="93.8 704" transform="scale(-1,1) rotate(118)" />
+                <circle id="mfdQtFill" r="112" fill="none" stroke="#00c8ff" stroke-width="8" stroke-dasharray="0 704" transform="scale(-1,1) rotate(118)" />
+              </g>
+              <text id="mfdQtLabel" x="406" y="268" text-anchor="start" font-size="10" fill="#4a90a8" letter-spacing="0.5">QT —</text>
+            </g>
+
+            <g transform="translate(340,155)">
+              <!-- Pistes de fond sombres pour les boucliers et la coque -->
+              <circle r="92" fill="none" stroke="#0c1e28" stroke-width="12" />
+              <circle r="68" fill="none" stroke="#132430" stroke-width="10" />
+
+              <!-- Anneau exterieur : boucliers (4 faces, 2 faces ou une bulle selon le vaisseau) -->
+              <circle id="shieldAv" r="92" fill="none" stroke="#00c8ff" stroke-width="12" stroke-dasharray="125.2 460" transform="rotate(231)" style="display:none;" />
+              <circle id="shieldDrt" r="92" fill="none" stroke="#00c8ff" stroke-width="12" stroke-dasharray="125.2 460" transform="rotate(-39)" style="display:none;" />
+              <circle id="shieldAr" r="92" fill="none" stroke="#00c8ff" stroke-width="12" stroke-dasharray="125.2 460" transform="rotate(51)" style="display:none;" />
+              <circle id="shieldGch" r="92" fill="none" stroke="#00c8ff" stroke-width="12" stroke-dasharray="125.2 460" transform="rotate(141)" style="display:none;" />
+              <circle id="shieldBulle" r="92" fill="none" stroke="#00c8ff" stroke-width="12" style="display:none;" />
+
+              <!-- Anneau interieur : coque (une seule valeur globale) -->
+              <circle id="hullRing" r="68" fill="none" stroke="#5c6f7a" stroke-width="10" style="display:none;" />
+
+              <!-- Silhouette vaisseau central (pointe vers l'avant / le haut) -->
+              <path id="shipSilhouetteDefault" d="M0 -34 L18 8 L10 26 L0 18 L-10 26 L-18 8 Z" fill="#0a1620" stroke="#3a6478" stroke-width="1.5" />
+              <image id="shipSilhouetteImg" x="-44" y="-44" width="88" height="88" preserveAspectRatio="xMidYMid meet" style="display:none;"><title id="shipSilhouetteTitle"></title></image>
+              <text id="mfdNoShip" y="50" font-size="10" fill="#4a7082" text-anchor="middle" letter-spacing="2"></text>
+            </g>
+
+            <text id="lblAv" x="340" y="42" text-anchor="middle" font-size="9" fill="#3a6478" letter-spacing="2" style="display:none;">AV</text>
+            <text id="lblDrt" x="452" y="159" font-size="9" fill="#3a6478" letter-spacing="2" style="display:none;">DRT</text>
+            <text id="lblGch" x="228" y="159" text-anchor="end" font-size="9" fill="#3a6478" letter-spacing="2" style="display:none;">GCH</text>
+            <text id="lblAr" x="340" y="272" text-anchor="middle" font-size="9" fill="#3a6478" letter-spacing="2" style="display:none;">AR</text>
+
+            <!-- Modules : contre-mesures, vitesse, arrivee, destination -->
+            <g id="mfdDecoyGroup" transform="translate(528,95)" text-anchor="middle">
+              <rect id="mfdDecoyBox" x="-40" y="-35" width="80" height="70" rx="6" fill="#08141e" stroke="#2a4a5c" stroke-width="1.2" />
+              <text y="-18" font-size="9" fill="#4a7082" letter-spacing="1.5" font-weight="bold">DECOY</text>
+              <text id="mfdDecoyVal" y="14" font-size="24" font-weight="bold" fill="#00c8ff" font-family="Consolas, monospace">—</text>
+              <circle cx="0" cy="24" r="2.5" fill="#00c8ff" opacity="0.6" />
+            </g>
+            <g id="mfdNoiseGroup" transform="translate(618,95)" text-anchor="middle">
+              <rect id="mfdNoiseBox" x="-40" y="-35" width="80" height="70" rx="6" fill="#08141e" stroke="#2a4a5c" stroke-width="1.2" />
+              <text y="-18" font-size="9" fill="#4a7082" letter-spacing="1.5" font-weight="bold">NOISE</text>
+              <text id="mfdNoiseVal" y="14" font-size="24" font-weight="bold" fill="#00c8ff" font-family="Consolas, monospace">—</text>
+              <circle cx="0" cy="24" r="2.5" fill="#00c8ff" opacity="0.6" />
+            </g>
+            <g id="mfdSpeedGroup" transform="translate(528,175)" text-anchor="middle">
+              <rect id="mfdSpeedBox" x="-40" y="-35" width="80" height="70" rx="6" fill="#08141e" stroke="#2a4a5c" stroke-width="1.2" />
+              <text y="-18" font-size="9" fill="#4a7082" letter-spacing="1.5" font-weight="bold">VITESSE</text>
+              <text id="mfdSpeedVal" y="11" font-size="24" font-weight="bold" fill="#00c8ff" font-family="Consolas, monospace">—</text>
+              <text y="27" font-size="8" fill="#4a7082" letter-spacing="1">m/s</text>
+            </g>
+            <g id="mfdAltGroup" transform="translate(618,175)" text-anchor="middle">
+              <rect id="mfdAltBox" x="-40" y="-35" width="80" height="70" rx="6" fill="#08141e" stroke="#2a4a5c" stroke-width="1.2" />
+              <text y="-18" font-size="9" fill="#4a7082" letter-spacing="1.5" font-weight="bold">ALTITUDE</text>
+              <text id="mfdAltVal" y="11" font-size="24" font-weight="bold" fill="#00c8ff" font-family="Consolas, monospace">—</text>
+              <text id="mfdAltSub" y="27" font-size="8" fill="#4a7082" letter-spacing="0.5"></text>
+            </g>
+            <g id="mfdEtaGroup" transform="translate(512,250)" text-anchor="middle">
+              <rect id="mfdEtaBox" x="-36" y="-29" width="72" height="58" rx="6" fill="#08141e" stroke="#2a4a5c" stroke-width="1.2" />
+              <text y="-14" font-size="9" fill="#4a7082" letter-spacing="1.5" font-weight="bold">ARRIVÉE</text>
+              <text id="mfdEtaVal" y="13" font-size="22" font-weight="bold" fill="#cba6ff" font-family="Consolas, monospace">—</text>
+            </g>
+            <g id="mfdDestGroup" transform="translate(606,250)" text-anchor="middle">
+              <rect id="mfdDestBox" x="-54" y="-29" width="108" height="58" rx="6" fill="#08141e" stroke="#2a4a5c" stroke-width="1.2" />
+              <text y="-14" font-size="9" fill="#4a7082" letter-spacing="1.5" font-weight="bold">DESTINATION</text>
+              <text id="mfdDestVal" y="6" font-size="13" font-weight="bold" fill="#cba6ff" font-family="Consolas, monospace">—</text>
+            </g>
+
+            <!-- Missile entrant : par-dessus le dessin du vaisseau -->
+            <g id="mfdMissile" transform="translate(340,155)" text-anchor="middle" style="display:none;">
+              <circle class="missile-ring" r="107" />
+              <path class="missile-tri" d="M0 -44 L46 34 L-46 34 Z" />
+              <text class="missile-mark" y="24">!</text>
+              <rect class="missile-plate" x="-66" y="40" width="132" height="26" rx="4" />
+              <text class="missile-text" y="58">MISSILE</text>
+            </g>
+          </svg>
+
+          <!-- Repartition de l'energie : chaque appui envoie la touche du jeu -->
+          <div class="energy" id="energyPanel">
+            <div class="energy-title">ÉNERGIE</div>
+            <div class="energy-row" data-system="weapons">
+              <span class="energy-name">ARMES</span>
+              <button class="energy-btn" type="button" data-op="min" aria-label="ARMES : minimum">MIN</button>
+              <button class="energy-btn" type="button" data-op="down" aria-label="ARMES : moins">&minus;</button>
+              <button class="energy-btn" type="button" data-op="up" aria-label="ARMES : plus">+</button>
+              <button class="energy-btn" type="button" data-op="max" aria-label="ARMES : maximum">MAX</button>
+            </div>
+            <div class="energy-row" data-system="shields">
+              <span class="energy-name">BOUCLIERS</span>
+              <button class="energy-btn" type="button" data-op="min" aria-label="BOUCLIERS : minimum">MIN</button>
+              <button class="energy-btn" type="button" data-op="down" aria-label="BOUCLIERS : moins">&minus;</button>
+              <button class="energy-btn" type="button" data-op="up" aria-label="BOUCLIERS : plus">+</button>
+              <button class="energy-btn" type="button" data-op="max" aria-label="BOUCLIERS : maximum">MAX</button>
+            </div>
+            <div class="energy-row" data-system="engines">
+              <span class="energy-name">MOTEURS</span>
+              <button class="energy-btn" type="button" data-op="min" aria-label="MOTEURS : minimum">MIN</button>
+              <button class="energy-btn" type="button" data-op="down" aria-label="MOTEURS : moins">&minus;</button>
+              <button class="energy-btn" type="button" data-op="up" aria-label="MOTEURS : plus">+</button>
+              <button class="energy-btn" type="button" data-op="max" aria-label="MOTEURS : maximum">MAX</button>
+            </div>
+            <button class="energy-btn energy-reset" type="button" data-system="all" data-op="reset">Répartition égale</button>
+            <div class="energy-msg" id="energyMsg" role="status"></div>
+          </div>
+        </div>
+
+        <div class="buttons-row">
+          <button class="action-btn" id="btnOverlay" type="button">Afficher / Masquer ARIA</button>
+          <button class="action-btn mode-btn" id="btnMode" type="button">Interface</button>
+          <button class="action-btn boot-btn" id="btnBoot" type="button" title="Relancer la séquence de démarrage de l'OS">&#x26A1; Boot OS</button>
+          <button class="action-btn mute-btn" id="btnMute" type="button">&#128266;</button>
+          <button class="action-btn settings-btn" id="btnSettings" type="button" aria-label="Paramètres">&#9881;</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Parametres d'ARIA (session AS) : meme contenu que la fenetre du PC -->
+    <div class="sv" id="sv" hidden>
+      <div class="sv-body">
+        <aside class="sv-side">
+          <div class="sv-brand">ARIA<small>Paramètres</small></div>
+          <div id="svNav"></div>
+        </aside>
+        <main class="sv-main" id="svMain"></main>
+      </div>
+      <div class="sv-foot">
+        <div class="sv-msg" id="svMsg"></div>
+        <button class="sv-btn ghost" id="svClose" type="button">Fermer</button>
+        <button class="sv-btn primary" id="svSave" type="button" disabled>Enregistrer</button>
+      </div>
+      <div class="sv-toosmall">
+        <div>Agrandis le widget ARIA (taille L ou XL) dans iCUE pour afficher les Paramètres.</div>
+        <button class="sv-btn" type="button" onclick="document.getElementById('sv').hidden = true;">Fermer</button>
+      </div>
+      <div class="sv-modal" id="svModal" hidden>
+        <div class="box">
+          <div class="sv-title" id="svModalTitle" style="font-size:20px"></div>
+          <p id="svModalText"></p>
+          <div class="actions">
+            <button class="sv-btn ghost" id="svModalCancel" type="button">Annuler</button>
+            <button class="sv-btn danger" id="svModalOk" type="button">OK</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // iCUE API binding -- affectation nue intentionnelle (voir references/lifecycle-and-plugins.md :
+    // un contexte sandboxe new Function() ne verrait pas window.icueEvents si on ecrit var/let/const ici).
+    icueEvents = {
+      onDataUpdated: onIcueDataUpdated,
+      onICUEInitialized: onIcueInitialized,
+    };
+
+    function getIcueProperty(name) {
+      if (typeof window !== 'undefined' && Object.prototype.hasOwnProperty.call(window, name)) {
+        const value = window[name];
+        if (value !== undefined && value !== null && value !== '') return value;
+      }
+      try {
+        const value = Function('return typeof ' + name + ' !== "undefined" ? ' + name + ' : undefined')();
+        if (value !== undefined && value !== null && value !== '') return value;
+      } catch (e) {}
+      return undefined;
+    }
+
+    function clampRange(v, min, max, d) {
+      v = Number(v);
+      if (!Number.isFinite(v)) return d;
+      return Math.max(min, Math.min(max, v));
+    }
+
+    // -- Etat local ---------------------------------------------------------
+    var statusTimer = null;
+    var currentPollMs = null;
+    var lastKnownMuted = false;
+    var lastKnownOverlayVisible = true;
+    var lastData = null;       // dernier /status recu (re-rendu au changement de vue)
+
+    var FLIGHT_LABELS = {
+      nav: 'NAV',
+      scm: 'SCM Combat',
+      furtif: 'Furtif',
+      quantum: 'Quantum',
+      vaisseau: 'Vaisseau',
+      sol: 'Au sol',
+      inconnu: 'Inconnu'
+    };
+    var MODE_BADGE_COLORS = {
+      nav:      ['rgba(0,200,255,0.14)', '#00c8ff', '#8fe0ff'],
+      scm:      ['rgba(255,80,80,0.14)', '#ff5050', '#ff9d9d'],
+      furtif:   ['rgba(0,230,180,0.14)', '#00e6b4', '#85ffe3'],
+      quantum:  ['rgba(180,120,255,0.14)', '#b478ff', '#cba6ff'],
+      vaisseau: ['rgba(0,200,255,0.14)', '#00c8ff', '#8fe0ff'],
+      sol:      ['rgba(80,180,120,0.16)', '#50b478', '#85e0a6'],
+      inconnu:  ['rgba(90,110,120,0.14)', '#5a6e78', '#9ab0ba']
+    };
+    var SHIELD_IDS = {
+      'Bouclier avant': 'shieldAv', 'Bouclier arrière': 'shieldAr',
+      'Bouclier gauche': 'shieldGch', 'Bouclier droit': 'shieldDrt',
+      'Boucliers': 'shieldBulle'
+    };
+    var SHIELD_LABEL_IDS = {
+      'Bouclier avant': 'lblAv', 'Bouclier arrière': 'lblAr',
+      'Bouclier gauche': 'lblGch', 'Bouclier droit': 'lblDrt'
+    };
+    // Arcs [dasharray, angle de depart] -- circonference a r=92 : 578.
+    var SHIELD_ARCS = {
+      four: { shieldAv: ['125.2 460', 231], shieldDrt: ['125.2 460', -39],
+              shieldAr: ['125.2 460', 51], shieldGch: ['125.2 460', 141] },
+      two:  { shieldAv: ['269.8 309', 186], shieldAr: ['269.8 309', 6] }
+    };
+    var SHIELD_COLOR = '#00c8ff';
+    var HULL_COLOR = '#5c6f7a';
+    var CRITICAL_COLOR = '#ff5050';
+    var FUEL_ARC = 93.8;      // arc de 48° sur un rayon de 112
+    var VITAL_RING = 201;     // tour d'un rayon de 32
+
+    // Regroupement des zones par categorie (mode donnees). Zone absente de la
+    // table -> "Contexte" : elle reste visible au lieu de disparaitre.
+    var ZONE_GROUPS = {
+      'Bouclier avant': 'Boucliers', 'Bouclier arrière': 'Boucliers',
+      'Bouclier gauche': 'Boucliers', 'Bouclier droit': 'Boucliers', 'Boucliers': 'Boucliers',
+      'Coque': 'Coque',
+      'H2 Fuel': 'Carburant', 'Quantum Fuel': 'Carburant',
+      'Decoy': 'Contremesures', 'Noise': 'Contremesures',
+      'Vitesse': 'Navigation', 'Altitude': 'Navigation', 'Altitude sol': 'Navigation', 'Destination': 'Navigation', 'Arrivée': 'Navigation',
+      'Santé': 'Pilote', 'Oxygène': 'Pilote', 'Position': 'Pilote', 'Contrat': 'Pilote'
+    };
+    var WIDE_ZONES = { 'Destination': true, 'Position': true, 'Contrat': true };
+    var MODE_GROUP_ORDERS = {
+      scm:     ['Boucliers', 'Coque', 'Contremesures', 'Carburant', 'Navigation', 'Pilote', 'Contexte'],
+      furtif:  ['Boucliers', 'Coque', 'Contremesures', 'Carburant', 'Navigation', 'Pilote', 'Contexte'],
+      nav:     ['Carburant', 'Navigation', 'Boucliers', 'Coque', 'Contremesures', 'Pilote', 'Contexte'],
+      quantum: ['Navigation', 'Carburant', 'Boucliers', 'Coque', 'Contremesures', 'Pilote', 'Contexte'],
+      sol:     ['Pilote', 'Contexte', 'Carburant', 'Boucliers', 'Coque', 'Contremesures', 'Navigation'],
+      default: ['Boucliers', 'Coque', 'Contremesures', 'Carburant', 'Navigation', 'Pilote', 'Contexte']
+    };
+    var DEFAULT_GROUP = 'Contexte';
+
+    // -- Catalogue des silhouettes de vaisseaux (rendu MFD holographique) ----
+    var SHIP_CATALOG = {
+      "890": "890.png",
+      "890_jump": "890.png",
+      "890jump": "890.png",
+      "apollo": "apollo.png",
+      "ares": "ares.png",
+      "arrastra": "arrastra.png",
+      "arrow": "arrow.png",
+      "asgard": "asgard.png",
+      "aurora": "aurora.png",
+      "avenger": "avenger.png",
+      "blade": "blade.png",
+      "buccaneer": "buccaneer.png",
+      "c8": "c8.png",
+      "pisces": "c8.png",
+      "c8x": "c8.png",
+      "c8r": "c8.png",
+      "carrack": "carrack.png",
+      "caterpillar": "caterpillar.png",
+      "clipper": "clipper.png",
+      "constellation": "constellation.png",
+      "connie": "constellation.png",
+      "andromeda": "constellation.png",
+      "taurus": "constellation.png",
+      "aquila": "constellation.png",
+      "phoenix": "constellation.png",
+      "corsair": "corsair.png",
+      "crucible": "crucible.png",
+      "cutlass": "cutlass.png",
+      "cutlass_black": "cutlass.png",
+      "cutlass_red": "cutlass.png",
+      "cutlass_blue": "cutlass.png",
+      "cutter": "cutter.png",
+      "defender": "defender.png",
+      "eclipse": "eclipse.png",
+      "endeavor": "endeavor.png",
+      "f8": "f8.png",
+      "f8c": "f8.png",
+      "lightning": "f8.png",
+      "fortune": "fortune.png",
+      "freelancer": "freelancer.png",
+      "fury": "fury.png",
+      "galaxy": "galaxy.png",
+      "gladiator": "gladiator.png",
+      "gladius": "gladius.png",
+      "glaive": "glaive.png",
+      "golem": "golem.png",
+      "guardian": "guardian.png",
+      "hammerhead": "hammerhead.png",
+      "hawk": "hawk.png",
+      "hercules": "hercules.png",
+      "hercule": "hercules.png",
+      "c2": "hercules.png",
+      "m2": "hercules.png",
+      "a2": "hercules.png",
+      "hornet": "hornet.png",
+      "hull_a": "hull_a.png",
+      "hull_b": "hull_b.png",
+      "hull_c": "hull_c.png",
+      "hull_d": "hull_d.png",
+      "hull_e": "hull_e.png",
+      "hurricane": "hurricane.png",
+      "idris": "idris.png",
+      "ironclad": "ironclad.png",
+      "javelin": "javelin.png",
+      "khartu_al": "khartu_al.png",
+      "kraken": "kraken.png",
+      "l21": "l21.png",
+      "legionnaire": "legionnaire.png",
+      "liberator": "liberator.png",
+      "m50": "m50.png",
+      "mpuv": "mpuv.png",
+      "mantis": "mantis.png",
+      "merchantman": "merchantman.png",
+      "mercury": "mercury.png",
+      "msr": "mercury.png",
+      "meteor": "meteor.png",
+      "mole": "mole.png",
+      "mustang": "mustang.png",
+      "nautilus": "nautilus.png",
+      "nomad": "nomad.png",
+      "odyssey": "odyssey.png",
+      "orion": "orion.png",
+      "p52": "p52.png",
+      "paladin": "paladin.png",
+      "perseus": "perseus.png",
+      "pioneer": "pioneer.png",
+      "polaris": "polaris.png",
+      "prowler": "prowler.png",
+      "raft": "raft.png",
+      "railen": "railen.png",
+      "reclaimer": "reclaimer.png",
+      "redeemer": "redeemer.png",
+      "reliant": "reliant.png",
+      "retaliator": "retaliator.png",
+      "srv": "srv.png",
+      "sabre_firebird": "sabre_firebird.png",
+      "firebird": "sabre_firebird.png",
+      "sabre_raven": "sabre_raven.png",
+      "raven": "sabre_raven.png",
+      "raven_ex": "sabre_raven.png",
+      "sabre": "sabre.png",
+      "salvation": "salvation.png",
+      "santokai": "santokai.png",
+      "stardust": "stardust.png",
+      "starfarer": "starfarer.png",
+      "starliner": "starliner.png",
+      "stinger": "stinger.png",
+      "syulen": "syulen.png",
+      "talon": "talon.png",
+      "terrapin": "terrapin.png",
+      "valkyrie": "valkyrie.png",
+      "vanguard": "vanguard.png",
+      "warden": "vanguard.png",
+      "sentinel": "vanguard.png",
+      "harbinger": "vanguard.png",
+      "hoplite": "vanguard.png",
+      "vulcan": "vulcan.png",
+      "vulture": "vulture.png",
+      "zeus": "zeus.png"
+    };
+
+    var SHIP_KEYS = Object.keys(SHIP_CATALOG).sort(function (a, b) {
+      return b.length - a.length;
+    });
+
+    function normalizeShipStr(str) {
+      if (!str) return '';
+      return '_' + String(str).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '') + '_';
+    }
+
+    function matchShipKey(normStr) {
+      if (!normStr || normStr === '__') return null;
+      for (var i = 0; i < SHIP_KEYS.length; i++) {
+        var k = SHIP_KEYS[i];
+        if (normStr.indexOf('_' + k + '_') !== -1) {
+          return SHIP_CATALOG[k];
+        }
+      }
+      for (var j = 0; j < SHIP_KEYS.length; j++) {
+        var k2 = SHIP_KEYS[j];
+        if (k2.length >= 4 && normStr.indexOf(k2) !== -1) {
+          return SHIP_CATALOG[k2];
+        }
+      }
+      return null;
+    }
+
+    function resolveShipImage(shipName) {
+      return matchShipKey(normalizeShipStr(shipName));
+    }
+
+    // -- Mode d'affichage (donnees brutes / interface graphique) ------------
+    // localStorage = simple confort par appareil, pas une donnee partagee --
+    // si indisponible (webview restreinte), on retombe silencieusement sur "data".
+    function loadModePref() {
+      try { return localStorage.getItem('ariaXeneonMode') || 'data'; } catch (e) { return 'data'; }
+    }
+    function saveModePref(m) {
+      try { localStorage.setItem('ariaXeneonMode', m); } catch (e) {}
+    }
+    var currentMode = loadModePref();
+
+    function applyMode() {
+      var isGraphic = currentMode === 'graphic';
+      document.getElementById('viewData').style.display = isGraphic ? 'none' : '';
+      document.getElementById('viewGraphic').style.display = isGraphic ? '' : 'none';
+      document.getElementById('btnMode').textContent = isGraphic ? 'Données' : 'Interface';
+    }
+
+    // Previsualisation de developpement (tools/xeneon_preview.py) : page servie
+    // par le pont lui-meme sur http://127.0.0.1 -> meme origine, jeton en
+    // parametre d'URL. Jamais le cas dans iCUE (autre protocole).
+    function devParam(name) {
+      try { return new URLSearchParams(location.search).get(name); } catch (e) { return null; }
+    }
+    function isDevPreview() {
+      return /^https?:$/.test(location.protocol) && /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
+    }
+    function bridgeBase() {
+      if (isDevPreview()) return location.origin;
+      var port = getIcueProperty('bridgePort') || '8765';
+      return 'http://127.0.0.1:' + port;
+    }
+    // Attention : ne JAMAIS nommer une fonction comme une propriete iCUE
+    // (getIcueProperty lit window[nom]) -- "bridgeToken" renvoyait cette
+    // fonction elle-meme au lieu du jeton (en-tete HTTP invalide).
+    function getBridgeToken() {
+      return String(getIcueProperty('bridgeToken') || (isDevPreview() ? devParam('token') : '') || '');
+    }
+
+    function fetchJson(path, opts, timeoutMs) {
+      var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+      var options = Object.assign({}, opts || {}, controller ? { signal: controller.signal } : {});
+      options.headers = Object.assign({}, options.headers || {}, { 'X-ARIA-Token': getBridgeToken() });
+      var timeoutId = controller ? setTimeout(function () { controller.abort(); }, timeoutMs || 1500) : null;
+      return fetch(bridgeBase() + path, options)
+        .then(function (r) {
+          if (timeoutId) clearTimeout(timeoutId);
+          if (!r.ok) { var err = new Error('HTTP ' + r.status); err.status = r.status; throw err; }
+          return r.json();
+        })
+        .catch(function (err) {
+          if (timeoutId) clearTimeout(timeoutId);
+          throw err;
+        });
+    }
+
+    // -- Rendu ----------------------------------------------------------------
+    function showState(state) {
+      ['loading-state', 'offline-state', 'content', 'boot-state'].forEach(function (s) {
+        var el = document.querySelector('.' + s);
+        if (el) el.style.display = (s === state) ? '' : 'none';
+      });
+      var contentEl = document.querySelector('.content');
+      if (contentEl) contentEl.classList.toggle('is-offline', state === 'offline-state');
+      var dot = document.getElementById('statusDot');
+      if (dot && state === 'offline-state') dot.className = 'status-dot offline';
+    }
+
+    function escapeHtml(s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+
+    function renderSelfDestruct(data) {
+      var sdBanner = document.getElementById('sdBanner');
+      if (!sdBanner) return;
+      var sd = data.self_destruct;
+      var rootEl = document.querySelector('.widget-root');
+
+      if (sd && sd.active) {
+        sdBanner.style.display = 'flex';
+        if (rootEl) rootEl.classList.add('is-self-destruct');
+
+        var titleEl = sdBanner.querySelector('.sd-banner-title');
+        var countEl = document.getElementById('sdCountdown');
+        var fillEl = document.getElementById('sdBarFill');
+        var shipSubEl = document.getElementById('sdShipSub');
+        var cancelBtn = document.getElementById('btnCancelSd');
+
+        if (sd.detonated) {
+          if (titleEl) titleEl.textContent = '💥 DÉTONATION 💥';
+          if (shipSubEl) shipSubEl.textContent = 'SIGNAL DU VAISSEAU PERDU';
+          if (countEl) {
+            countEl.textContent = 'BOOM !';
+            countEl.classList.add('critical');
+          }
+          if (fillEl) fillEl.style.width = '100%';
+          if (cancelBtn) cancelBtn.style.display = 'none';
+        } else {
+          if (titleEl) titleEl.textContent = 'AUTODESTRUCTION ACTIVÉE';
+          if (cancelBtn) cancelBtn.style.display = '';
+
+          var rem = Number(sd.remaining) || 0;
+          var dur = Number(sd.duration) || 1;
+          var pct = Math.min(100, Math.max(0, (rem / dur) * 100));
+
+          if (countEl) {
+            countEl.textContent = 'T- ' + rem.toFixed(1) + 's';
+            if (rem <= 5.0) {
+              countEl.classList.add('critical');
+            } else {
+              countEl.classList.remove('critical');
+            }
+          }
+          if (fillEl) {
+            fillEl.style.width = pct.toFixed(1) + '%';
+          }
+          if (shipSubEl) {
+            var sName = sd.ship || data.ship || 'VAISSEAU';
+            shipSubEl.textContent = 'ÉVACUEZ ' + sName.toUpperCase() + ' IMMÉDIATEMENT';
+          }
+        }
+      } else {
+        sdBanner.style.display = 'none';
+        if (rootEl) rootEl.classList.remove('is-self-destruct');
+      }
+    }
+
+    // -- Lecture de /status ---------------------------------------------------
+    // Telemetrie non connectee = aucune valeur a l'ecran : on ignore tout ce
+    // qui pourrait encore trainer dans la reponse.
+    function isTelemetryDown(data) {
+      var state = data.telemetry && data.telemetry.state;
+      return !!state && state !== 'connected';
+    }
+    function liveZones(data) { return isTelemetryDown(data) ? [] : (data.hud_zones || []); }
+    function liveAlerts(data) { return isTelemetryDown(data) ? {} : (data.active_alert_zones || {}); }
+    function has(obj, key) { return Object.prototype.hasOwnProperty.call(obj, key); }
+    function zoneMap(zones) {
+      var map = {};
+      zones.forEach(function (z) {
+        if (z.value !== undefined && z.value !== null && z.value !== '' && z.value !== '—') map[z.name] = String(z.value);
+      });
+      return map;
+    }
+
+    function renderBanners(data) {
+      var tele = data.telemetry || {};
+      var banner = document.getElementById('teleBanner');
+      var down = isTelemetryDown(data);
+      banner.style.display = down ? '' : 'none';
+      banner.className = 'tele-banner state-' + (tele.state || '');
+      document.getElementById('teleMsg').textContent = down ? (tele.message || tele.state) : '';
+
+      var missile = has(liveAlerts(data), 'Missile');
+      document.getElementById('missileBanner').style.display = (missile && currentMode !== 'graphic') ? '' : 'none';
+      var root = document.querySelector('.widget-root');
+      root.classList.toggle('is-missile', missile);
+    }
+
+    function renderStatus(data) {
+      if (!isBooting) {
+        showState('content');
+      }
+
+      renderSelfDestruct(data);
+      renderBanners(data);
+
+      var aria = data.aria || {};
+      var dot = document.getElementById('statusDot');
+      var hero = document.getElementById('heroText');
+
+      if (aria.listening) {
+        dot.className = 'status-dot listening';
+        hero.textContent = 'Écoute...';
+      } else if (aria.speaking) {
+        dot.className = 'status-dot speaking';
+        hero.textContent = aria.last_response || 'ARIA parle...';
+      } else {
+        dot.className = 'status-dot idle';
+        hero.textContent = aria.last_response || 'En veille';
+      }
+
+      var badge = document.getElementById('flightBadge');
+      var mode = data.flight_mode || 'inconnu';
+      badge.textContent = FLIGHT_LABELS[mode] || mode;
+      badge.className = 'badge mode-' + mode;
+
+      var alertEl = document.getElementById('alertText');
+      var alert = data.last_alert;
+      var now = Date.now() / 1000;
+      if (alert && alert.phrase && (now - (alert.ts || 0)) < 30) {
+        alertEl.textContent = alert.phrase;
+        alertEl.className = 'alert-text ' + (alert.gravite === 'critical' ? 'critical' : (alert.gravite === 'warning' ? 'warning' : ''));
+      } else {
+        alertEl.textContent = '';
+        alertEl.className = 'alert-text';
+      }
+
+      renderGroups(data, mode);
+
+      lastKnownMuted = !!aria.muted;
+      lastKnownOverlayVisible = !!aria.overlay_visible;
+      document.getElementById('btnMute').textContent = lastKnownMuted ? '🔇' : '🔊';
+    }
+
+    // Reconstruit a chaque appel : une zone absente disparait, rien n'est memorise.
+    function renderGroups(data, mode) {
+      var groupsEl = document.getElementById('hudGroups');
+      var alerts = liveAlerts(data);
+      var zones = liveZones(data);
+      groupsEl.innerHTML = '';
+      if (!zones.length) {
+        if (!isTelemetryDown(data)) {
+          groupsEl.appendChild(el('div', 'hud-empty', 'Aucune donnée du jeu pour le moment.'));
+        }
+        return;
+      }
+      var buckets = {};
+      zones.forEach(function (z) {
+        var g = ZONE_GROUPS[z.name] || DEFAULT_GROUP;
+        (buckets[g] || (buckets[g] = [])).push(z);
+      });
+      (MODE_GROUP_ORDERS[mode] || MODE_GROUP_ORDERS.default).forEach(function (g) {
+        var list = buckets[g];
+        if (!list) return;
+        var cls = 'hud-group';
+        if ((mode === 'scm' || mode === 'furtif') && g === 'Contremesures') cls += ' active-group-combat';
+        else if (mode === 'quantum' && (g === 'Navigation' || g === 'Carburant')) cls += ' active-group-nav-qt';
+        else if (mode === 'nav' && (g === 'Navigation' || g === 'Carburant')) cls += ' active-group-nav';
+        var groupEl = el('div', cls);
+        var tilesEl = el('div', 'hud-group-tiles');
+        list.forEach(function (z) {
+          var empty = !z.value || z.value === '—';
+          var tileCls = 'hud-tile' + (empty ? ' empty' : '') + (WIDE_ZONES[z.name] ? ' wide' : '');
+          if (has(alerts, z.name)) tileCls += (alerts[z.name] === 'critical') ? ' tile-critical' : ' tile-warning';
+          var tile = el('div', tileCls);
+          tile.appendChild(el('div', 'tile-label', z.name));
+          tile.appendChild(el('div', 'tile-value', empty ? '—' : z.value));
+          tilesEl.appendChild(tile);
+        });
+        groupEl.appendChild(el('div', 'hud-group-label', g));
+        groupEl.appendChild(tilesEl);
+        groupsEl.appendChild(groupEl);
+      });
+    }
+
+    function firstNumber(text) {
+      var m = /\d+(\.\d+)?/.exec(text || '');
+      return m ? parseFloat(m[0]) : null;
+    }
+
+    function svgShow(id, on) {
+      var e = document.getElementById(id);
+      if (e) e.style.display = on ? 'inline' : 'none';
+    }
+
+    // Jauges du mode interface. Valeur absente : jauge vide et "—".
+    function fillGauge(prefix, value, inAlert, color, length, round) {
+      var pct = firstNumber(value);
+      var shown = (pct === null) ? 0 : Math.max(0, Math.min(100, pct)) / 100 * length;
+      var fill = document.getElementById(prefix + 'Fill');
+      fill.setAttribute('stroke-dasharray', shown.toFixed(1) + ' ' + round);
+      fill.setAttribute('stroke', inAlert ? CRITICAL_COLOR : color);
+      // Une jauge vide reste signalee : la piste devient rouge en alerte
+      document.getElementById(prefix + 'Box').setAttribute('stroke', inAlert ? '#6a2020' : '#163040');
+      return pct === null ? null : Math.round(pct);
+    }
+
+    function setFuelArc(prefix, value, label, inAlert, color) {
+      var pct = fillGauge(prefix, value, inAlert, color, FUEL_ARC, 704);
+      document.getElementById(prefix + 'Label').textContent = label + ' ' + (pct === null ? '—' : pct);
+    }
+
+    function setVital(prefix, value, inAlert, color) {
+      var pct = fillGauge(prefix, value, inAlert, color, VITAL_RING, 202);
+      var text = document.getElementById(prefix + 'Val');
+      text.textContent = pct === null ? '—' : pct + '%';
+      text.setAttribute('fill', inAlert ? '#ff6a6a' : '#e6f4ff');
+    }
+
+    // Reduit le texte puis le tronque pour tenir dans `maxWidth` (unites SVG).
+    function fitText(node, text, size, minSize, maxWidth) {
+      node.textContent = text;
+      node.setAttribute('font-size', size);
+      while (size > minSize && node.getComputedTextLength() > maxWidth) {
+        size -= 1;
+        node.setAttribute('font-size', size);
+      }
+      var cut = text;
+      while (cut.length > 1 && node.getComputedTextLength() > maxWidth) {
+        cut = cut.slice(0, -1);
+        node.textContent = cut + '…';
+      }
+    }
+
+    // Texte sur une ligne, ou sur deux quand il est trop long (destination)
+    function fitTwoLines(node, text, size, maxWidth) {
+      node.textContent = text;
+      node.setAttribute('font-size', size);
+      node.setAttribute('y', 14);
+      var words = text.split(' ');
+      if (node.getComputedTextLength() <= maxWidth || words.length < 2) {
+        fitText(node, text, size, 9, maxWidth);
+        return;
+      }
+      var cut = 1, best = Infinity;
+      for (var i = 1; i < words.length; i++) {
+        var longest = Math.max(words.slice(0, i).join(' ').length, words.slice(i).join(' ').length);
+        if (longest < best) { best = longest; cut = i; }
+      }
+      node.textContent = '';
+      node.setAttribute('y', 4);
+      [words.slice(0, cut).join(' '), words.slice(cut).join(' ')].forEach(function (line, index) {
+        var span = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+        span.setAttribute('x', 0);
+        if (index) span.setAttribute('dy', 16);
+        node.appendChild(span);
+        fitText(span, line, 12, 8, maxWidth);
+      });
+    }
+
+    function setModule(name, value, inAlert, color, highlight, size) {
+      var val = document.getElementById('mfd' + name + 'Val');
+      var box = document.getElementById('mfd' + name + 'Box');
+      if (name === 'Dest') fitTwoLines(val, value || '—', size || 13, 100);
+      else fitText(val, value || '—', size || 24, 9, name === 'Eta' ? 64 : 72);
+      val.setAttribute('fill', inAlert ? '#ff6a6a' : (value ? color : '#445566'));
+      box.setAttribute('stroke', inAlert ? '#ff4444' : (highlight || '#2a4a5c'));
+      box.setAttribute('stroke-width', inAlert ? '2' : (highlight ? '1.6' : '1.2'));
+    }
+
+    function renderShields(zones, alerts) {
+      var faces = Object.keys(SHIELD_IDS).filter(function (n) { return has(zones, n); });
+      var bubble = faces.length === 1 && faces[0] === 'Boucliers';
+      var arcs = (has(zones, 'Bouclier gauche') || has(zones, 'Bouclier droit')) ? SHIELD_ARCS.four : SHIELD_ARCS.two;
+      Object.keys(SHIELD_IDS).forEach(function (name) {
+        var id = SHIELD_IDS[name];
+        var node = document.getElementById(id);
+        var present = has(zones, name) && (name !== 'Boucliers' || bubble);
+        svgShow(id, present);
+        if (arcs[id]) {
+          node.setAttribute('stroke-dasharray', arcs[id][0]);
+          node.setAttribute('transform', 'rotate(' + arcs[id][1] + ')');
+        }
+        node.setAttribute('stroke', has(alerts, name) ? CRITICAL_COLOR : SHIELD_COLOR);
+        if (SHIELD_LABEL_IDS[name]) svgShow(SHIELD_LABEL_IDS[name], present);
+      });
+    }
+
+    function renderShipDrawing(data, zones, alerts, mode) {
+      renderShields(zones, alerts);
+      var hull = document.getElementById('hullRing');
+      svgShow('hullRing', has(zones, 'Coque'));
+      hull.setAttribute('stroke', has(alerts, 'Coque') ? CRITICAL_COLOR : HULL_COLOR);
+
+      // Un vaisseau n'est dessine que si le jeu en envoie les valeurs
+      var hasShip = Object.keys(zones).some(function (n) {
+        return has(SHIELD_IDS, n) || n === 'Coque' || n === 'H2 Fuel' || n === 'Quantum Fuel' || n === 'Vitesse';
+      });
+      var file = hasShip ? resolveShipImage(data.ship) : null;
+      var img = document.getElementById('shipSilhouetteImg');
+      var fallback = document.getElementById('shipSilhouetteDefault');
+      if (file) {
+        var url = 'images/ships/' + file;
+        if (img.getAttribute('href') !== url) {
+          img.setAttribute('href', url);
+          img.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', url);
+        }
+        document.getElementById('shipSilhouetteTitle').textContent = data.ship;
+      }
+      img.style.display = file ? 'inline' : 'none';
+      fallback.style.display = file ? 'none' : 'inline';
+      fallback.setAttribute('opacity', hasShip ? '1' : '0.3');
+      document.getElementById('mfdNoShip').textContent = (!hasShip && mode === 'sol') ? 'À PIED' : '';
+    }
+
+    function renderGraphic(data) {
+      var aria = data.aria || {};
+      var zones = zoneMap(liveZones(data));
+      var alerts = liveAlerts(data);
+
+      var coreRing = document.getElementById('mfdCoreRing');
+      var coreLabel = document.getElementById('mfdCoreLabel');
+      var core = ['#2fb86a', 'VEILLE', '#4a6a7a'];
+      if (data.self_destruct && data.self_destruct.active) core = ['#ff0033', 'DÉTONATION', '#ff4444'];
+      else if (aria.listening) core = ['#ff4444', 'ÉCOUTE', '#4a6a7a'];
+      else if (aria.speaking) core = [getComputedStyle(document.documentElement).getPropertyValue('--accent-color') || '#00c8ff', 'PARLE', '#4a6a7a'];
+      coreRing.setAttribute('stroke', core[0]);
+      coreLabel.textContent = core[1];
+      coreLabel.setAttribute('fill', core[2]);
+
+      var mode = data.flight_mode || 'inconnu';
+      var mc = MODE_BADGE_COLORS[mode] || MODE_BADGE_COLORS.inconnu;
+      var modeShape = document.getElementById('mfdModeShape');
+      var modeText = document.getElementById('mfdModeText');
+      modeShape.setAttribute('fill', mc[0]);
+      modeShape.setAttribute('stroke', mc[1]);
+      modeText.setAttribute('fill', mc[2]);
+      modeText.textContent = (FLIGHT_LABELS[mode] || mode).toUpperCase();
+      document.getElementById('mfdCorners').setAttribute('stroke', mc[1]);
+
+      renderShipDrawing(data, zones, alerts, mode);
+
+      svgShow('mfdH2Group', has(zones, 'H2 Fuel'));
+      svgShow('mfdQtGroup', has(zones, 'Quantum Fuel'));
+      setFuelArc('mfdH2', zones['H2 Fuel'], 'H2', has(alerts, 'H2 Fuel'), '#ffb35c');
+      setFuelArc('mfdQt', zones['Quantum Fuel'], 'QT', has(alerts, 'Quantum Fuel'), '#00c8ff');
+      svgShow('mfdPilotGroup', has(zones, 'Santé') || has(zones, 'Oxygène'));
+      svgShow('mfdHpGroup', has(zones, 'Santé'));
+      svgShow('mfdO2Group', has(zones, 'Oxygène'));
+      setVital('mfdHp', zones['Santé'], has(alerts, 'Santé'), '#2fb86a');
+      setVital('mfdO2', zones['Oxygène'], has(alerts, 'Oxygène'), '#8fe0ff');
+
+      var combat = (mode === 'scm' || mode === 'furtif') ? '#ff7a1a' : null;
+      var travel = (mode === 'nav' || mode === 'quantum') ? '#b478ff' : null;
+      var speed = firstNumber(zones['Vitesse']);
+      setModule('Decoy', zones['Decoy'], has(alerts, 'Decoy'), '#00c8ff', combat);
+      setModule('Noise', zones['Noise'], has(alerts, 'Noise'), '#00c8ff', combat);
+      setModule('Speed', speed === null ? '' : String(speed), false, '#00c8ff', null);
+      setModule('Alt', zones['Altitude'], false, '#00c8ff', null);
+      var ground = zones['Altitude sol'];
+      document.getElementById('mfdAltSub').textContent = ground ? 'sol ' + ground : '';
+      setModule('Eta', zones['Arrivée'], false, '#cba6ff', travel, 22);
+      setModule('Dest', zones['Destination'], false, '#cba6ff', travel);
+
+      svgShow('mfdMissile', has(alerts, 'Missile'));
+
+      // Hors d'un vaisseau (et le jeu le dit), les touches d'energie n'ont pas lieu d'etre
+      var onFoot = !!(data.telemetry && data.telemetry.state === 'connected' && !data.in_ship);
+      Array.prototype.forEach.call(document.querySelectorAll('#energyPanel .energy-btn'), function (b) {
+        b.disabled = onFoot;
+      });
+    }
+
+    var isBooting = false;
+    var hasBooted = false;
+    var wasOffline = false;
+    var bootTimeoutIds = [];
+    var bootAudioCtx = null;
+
+    function getBootAudio() {
+      if (lastKnownMuted) return null;
+      try {
+        var AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return null;
+        if (!bootAudioCtx) bootAudioCtx = new AudioCtx();
+        if (bootAudioCtx.state === 'suspended') {
+          bootAudioCtx.resume().catch(function () {});
+        }
+        return bootAudioCtx;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function playBootTone(freq, type, duration, vol, delay) {
+      var ctx = getBootAudio();
+      if (!ctx) return;
+      var t = ctx.currentTime + (delay || 0);
+      try {
+        var osc = ctx.createOscillator();
+        var gain = ctx.createGain();
+        osc.type = type || 'sine';
+        osc.frequency.setValueAtTime(freq, t);
+        gain.gain.setValueAtTime(vol || 0.04, t);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(t);
+        osc.stop(t + duration + 0.05);
+      } catch (e) {}
+    }
+
+    function playBootHum() {
+      var ctx = getBootAudio();
+      if (!ctx) return;
+      var t = ctx.currentTime;
+      try {
+        var osc = ctx.createOscillator();
+        var gain = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(65, t);
+        osc.frequency.exponentialRampToValueAtTime(220, t + 4.0);
+        gain.gain.setValueAtTime(0.001, t);
+        gain.gain.linearRampToValueAtTime(0.035, t + 0.8);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + 4.8);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(t);
+        osc.stop(t + 4.9);
+      } catch (e) {}
+    }
+
+    function playBootChime() {
+      var notes = [523.25, 659.25, 783.99, 1046.50];
+      notes.forEach(function (f, i) {
+        playBootTone(f, 'sine', 0.8, 0.06, i * 0.09);
+      });
+    }
+
+    var BOOT_STEPS = [
+      {
+        time: 150,
+        pct: 12,
+        status: "CHARGEMENT NOYAU...",
+        sub: "Allocation registres neuronaux & bus matériel...",
+        tag: { id: "valAvionics", val: "INIT", cls: "val-warn" },
+        sound: function () { playBootHum(); playBootTone(880, 'sine', 0.06, 0.03); },
+        log: { time: "00:00.08", text: "BOOTLOADER : STAR-OS KERNEL v4.19.2 // ARM-QUANTUM-64" }
+      },
+      {
+        time: 900,
+        pct: 26,
+        status: "ALLOCATION MÉMOIRE...",
+        sub: "Chargement des tables de données de vol...",
+        tag: { id: "valAvionics", val: "CAN-BUS", cls: "val-warn" },
+        sound: function () { playBootTone(1200, 'triangle', 0.05, 0.03); },
+        log: { time: "00:00.82", text: "VRAM HEAP : 16384 MB ALLOUÉS [OK] — TABLES CHARGÉES" }
+      },
+      {
+        time: 1800,
+        pct: 42,
+        status: "LIAISON AVIONIQUE SC...",
+        sub: "Connexion au bus avionique Star Citizen...",
+        tag: { id: "valAvionics", val: "ACTIF", cls: "val-ok" },
+        tagNext: { id: "valSensors", val: "SCAN", cls: "val-warn" },
+        sound: function () { playBootTone(1450, 'sine', 0.07, 0.04); },
+        log: { time: "00:01.65", text: "CAN-BUS AVIONIQUE : BUS INITIALISÉ" }
+      },
+      {
+        time: 2800,
+        pct: 58,
+        status: "CAPTEURS DE BORD...",
+        sub: "Préparation du récepteur de télémétrie officielle...",
+        tag: { id: "valSensors", val: "ACTIF", cls: "val-ok" },
+        sound: function () { playBootTone(1650, 'sine', 0.06, 0.04); },
+        log: { time: "00:02.58", text: "TÉLÉMÉTRIE OFFICIELLE : RÉCEPTEUR [PRÊT]" }
+      },
+      {
+        time: 3800,
+        pct: 72,
+        status: "MATRICE TACTIQUE...",
+        sub: "Armement des moniteurs boucliers, coque, contre-mesures...",
+        tag: { id: "valNeural", val: "SYNAPSE", cls: "val-warn" },
+        sound: function () { playBootTone(980, 'square', 0.08, 0.025); },
+        log: { time: "00:03.52", text: "MONITEUR TACTIQUE : BOUCLIERS, COQUE, CONTRE-MESURES [ARMÉ]" }
+      },
+      {
+        time: 4800,
+        pct: 84,
+        status: "RÉSEAU SYNAPTIQUE VOCAL...",
+        sub: "Activation Groq Whisper & modèle cognitif Claude...",
+        tag: { id: "valNeural", val: "ACTIF", cls: "val-ok" },
+        tagNext: { id: "valHud", val: "CALIBRAGE", cls: "val-warn" },
+        sound: function () { playBootTone(1320, 'sine', 0.07, 0.04); },
+        log: { time: "00:04.60", text: "MATRICE COGNITIVE : GROQ LP-WHISPER & CLAUDE CORE [EN LIGNE]" }
+      },
+      {
+        time: 5800,
+        pct: 95,
+        status: "ÉCRAN COMPAGNON XENEON...",
+        sub: "Synchronisation holographique Corsair Xeneon Edge...",
+        tag: { id: "valHud", val: "PRÊT", cls: "val-ok" },
+        sound: function () { playBootTone(1760, 'sine', 0.08, 0.04); },
+        log: { time: "00:05.74", text: "INTERFACE MFD HOLOGRAPHIQUE : CORSAIR XENEON EDGE [CALIBRÉ]" }
+      },
+      {
+        time: 6600,
+        pct: 100,
+        status: "ARIA OPÉRATIONNELLE",
+        sub: "Tous les sous-systèmes sont nominaux. Prêt pour le vol.",
+        sound: function () { playBootChime(); },
+        log: { time: "00:06.52", text: ">> SYSTÈME OPÉRATIONNEL. ARIA CONNECTÉE. BIENVENUE, PILOTE.", highlight: true }
+      },
+      {
+        time: 7600,
+        finish: true
+      }
+    ];
+
+    function appendBootLog(timeStr, textStr, isHighlight) {
+      var logsEl = document.getElementById('bootTerminalLogs');
+      if (!logsEl) return;
+      var line = document.createElement('div');
+      line.className = 'boot-log-line';
+      var time = document.createElement('span');
+      time.className = 'boot-log-time';
+      time.textContent = '[' + timeStr + ']';
+      var text = document.createElement('span');
+      text.className = 'boot-log-text' + (isHighlight ? ' highlight' : '');
+      text.textContent = textStr;
+      line.appendChild(time);
+      line.appendChild(text);
+      logsEl.appendChild(line);
+      logsEl.scrollTop = logsEl.scrollHeight;
+    }
+
+    function setBootTag(id, val, cls) {
+      var el = document.getElementById(id);
+      if (el) {
+        el.textContent = val;
+        el.className = 'tag-val ' + (cls || '');
+      }
+    }
+
+    function startBootSequence(forced) {
+      if (isBooting && !forced) return;
+      isBooting = true;
+      showState('boot-state');
+
+      // Nettoyer les timeouts precedents
+      bootTimeoutIds.forEach(function (id) { clearTimeout(id); });
+      bootTimeoutIds = [];
+
+      // Reinitialiser les elements DOM
+      var fillEl = document.getElementById('bootProgressFill');
+      var pctEl = document.getElementById('bootProgressPct');
+      var statusEl = document.getElementById('bootCoreStatus');
+      var subEl = document.getElementById('bootProgressSub');
+      var logsEl = document.getElementById('bootTerminalLogs');
+
+      if (fillEl) fillEl.style.width = '0%';
+      if (pctEl) pctEl.textContent = '0%';
+      if (statusEl) statusEl.textContent = 'INITIALISATION...';
+      if (subEl) subEl.textContent = 'Connexion à ARIA...';
+      if (logsEl) logsEl.innerHTML = '';
+
+      ['valAvionics', 'valSensors', 'valNeural', 'valHud'].forEach(function (id) {
+        setBootTag(id, '--', '');
+      });
+
+      BOOT_STEPS.forEach(function (step) {
+        var tid = setTimeout(function () {
+          if (!isBooting) return;
+          if (step.finish) {
+            finishBootSequence();
+            return;
+          }
+          if (step.pct !== undefined) {
+            if (fillEl) fillEl.style.width = step.pct + '%';
+            if (pctEl) pctEl.textContent = step.pct + '%';
+          }
+          if (step.status && statusEl) statusEl.textContent = step.status;
+          if (step.sub && subEl) subEl.textContent = step.sub;
+          if (step.tag) setBootTag(step.tag.id, step.tag.val, step.tag.cls);
+          if (step.tagNext) setBootTag(step.tagNext.id, step.tagNext.val, step.tagNext.cls);
+          if (step.log) appendBootLog(step.log.time, step.log.text, step.log.highlight);
+          if (typeof step.sound === 'function') {
+            try { step.sound(); } catch (e) {}
+          }
+        }, step.time);
+        bootTimeoutIds.push(tid);
+      });
+    }
+
+    function finishBootSequence() {
+      bootTimeoutIds.forEach(function (id) { clearTimeout(id); });
+      bootTimeoutIds = [];
+      isBooting = false;
+      hasBooted = true;
+      showState('content');
+      applyMode();
+    }
+
+    function skipBootSequence() {
+      if (!isBooting) return;
+      playBootChime();
+      BOOT_STEPS.forEach(function (step) {
+        if (step.tag) setBootTag(step.tag.id, step.tag.val, 'val-ok');
+        if (step.tagNext) setBootTag(step.tagNext.id, step.tagNext.val, 'val-ok');
+        if (step.log && document.getElementById('bootTerminalLogs')) {
+          appendBootLog(step.log.time, step.log.text, step.log.highlight);
+        }
+      });
+      var fillEl = document.getElementById('bootProgressFill');
+      var pctEl = document.getElementById('bootProgressPct');
+      var statusEl = document.getElementById('bootCoreStatus');
+      if (fillEl) fillEl.style.width = '100%';
+      if (pctEl) pctEl.textContent = '100%';
+      if (statusEl) statusEl.textContent = 'ARIA EN LIGNE';
+      setTimeout(finishBootSequence, 350);
+    }
+
+    function renderAll(data) {
+      try {
+        renderStatus(data);
+        renderGraphic(data);
+        svUpdateTelemetry(data.telemetry);
+      } catch (renderErr) {
+        console.error('Erreur rendu status/graphic:', renderErr);
+      }
+    }
+
+    function pollStatus() {
+      fetchJson('/status', {}, 1500)
+        .then(function (data) {
+          lastData = data;
+          renderAll(data);
+          if (wasOffline) {
+            wasOffline = false;
+            if (!isBooting) {
+              startBootSequence(false);
+            }
+          } else if (!hasBooted && !isBooting) {
+            startBootSequence(false);
+          }
+          // Une urgence passe avant l'animation de demarrage
+          if (isBooting && (has(liveAlerts(data), 'Missile') || (data.self_destruct && data.self_destruct.active))) {
+            finishBootSequence();
+          }
+        })
+        .catch(function (err) {
+          wasOffline = true;
+          showOffline(err && err.status === 401);
+        });
+    }
+
+    // Hors ligne OU jeton refuse (401) : message different, la cause n'est pas la meme
+    function showOffline(badToken) {
+      if (isBooting) {
+        isBooting = false;
+        bootTimeoutIds.forEach(function (id) { clearTimeout(id); });
+        bootTimeoutIds = [];
+      }
+      showState('offline-state');
+      lastData = null;
+      document.querySelector('.widget-root').classList.remove('is-missile', 'is-self-destruct');
+      document.querySelector('.offline-text').textContent = badToken ? 'Jeton du widget refusé' : 'ARIA hors ligne';
+      document.querySelector('.offline-hint').textContent = badToken
+        ? "Copie le jeton depuis ARIA → Paramètres → Intégrations, puis colle-le dans la propriété « Jeton du pont » du widget dans iCUE."
+        : "Vérifie que l'app tourne et que le pont Xeneon Edge est activé (menu barre des tâches).";
+    }
+
+    function postAction(action) {
+      fetchJson('/action/' + action, { method: 'POST' }, 1500)
+        .then(function () { pollStatus(); })
+        .catch(function () { showState('offline-state'); });
+    }
+
+    // Energie : un appui du joueur = une touche envoyee au jeu par ARIA
+    var energyTimer = null;
+    function energyMessage(text) {
+      var msg = document.getElementById('energyMsg');
+      msg.textContent = text || '';
+      clearTimeout(energyTimer);
+      if (text) energyTimer = setTimeout(function () { msg.textContent = ''; }, 4000);
+    }
+
+    document.getElementById('energyPanel').addEventListener('click', function (event) {
+      var button = event.target.closest('.energy-btn');
+      if (!button || button.disabled) return;
+      var system = button.getAttribute('data-system') || button.parentNode.getAttribute('data-system');
+      button.classList.add('sent');
+      setTimeout(function () { button.classList.remove('sent'); }, 250);
+      fetchJson('/action/energy/' + system + '/' + button.getAttribute('data-op'), { method: 'POST' }, 4000)
+        .then(function (res) { energyMessage(res.ok ? '' : res.error); })
+        .catch(function () { energyMessage('ARIA n\u2019a pas répondu.'); });
+    });
+
+    function restartPolling() {
+      var ms = clampRange(getIcueProperty('refreshMs'), 500, 5000, 1000);
+      if (ms === currentPollMs) return;
+      currentPollMs = ms;
+      if (statusTimer) clearInterval(statusTimer);
+      pollStatus();
+      statusTimer = setInterval(pollStatus, ms);
+    }
+
+    // -- Styles / personnalisation -------------------------------------------
+    function applyStyles() {
+      var root = document.documentElement;
+      var bgTransparency = clampRange(getIcueProperty('transparency'), 0, 100, 100) / 100;
+      root.style.setProperty('--bg-opacity', bgTransparency);
+
+      var tc = getIcueProperty('textColor');
+      var ac = getIcueProperty('accentColor');
+      var bgc = getIcueProperty('backgroundColor');
+      root.style.setProperty('--text-color', (typeof tc === 'string' && tc) ? tc : '#dce8f0');
+      root.style.setProperty('--accent-color', (typeof ac === 'string' && ac) ? ac : '#00c8ff');
+      root.style.setProperty('--bg-color', (typeof bgc === 'string' && bgc) ? bgc : '#08121f');
+    }
+
+    // -- Boutons --------------------------------------------------------------
+    var btnCancelSd = document.getElementById('btnCancelSd');
+    if (btnCancelSd) {
+      btnCancelSd.addEventListener('click', function () {
+        postAction('cancel_self_destruct');
+      });
+    }
+    document.getElementById('btnOverlay').addEventListener('click', function () {
+      postAction('toggle_overlay');
+    });
+    document.getElementById('btnMute').addEventListener('click', function () {
+      postAction('toggle_mute');
+    });
+    document.getElementById('btnMode').addEventListener('click', function () {
+      currentMode = (currentMode === 'graphic') ? 'data' : 'graphic';
+      saveModePref(currentMode);
+      applyMode();
+      if (lastData) renderAll(lastData);   // bandeau missile + ajustement des textes SVG
+    });
+    var btnBoot = document.getElementById('btnBoot');
+    if (btnBoot) {
+      btnBoot.addEventListener('click', function () {
+        startBootSequence(true);
+      });
+    }
+    var bootSkipBtn = document.getElementById('bootSkipBtn');
+    if (bootSkipBtn) {
+      bootSkipBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        skipBootSequence();
+      });
+    }
+    var bootStateEl = document.getElementById('bootState');
+    if (bootStateEl) {
+      bootStateEl.addEventListener('click', function () {
+        skipBootSequence();
+      });
+    }
+    applyMode();
+
+    // =====================================================================
+    // Vue Parametres (session AS) -- meme contenu que la fenetre Parametres
+    // du PC, servie par core/settings_api.py via le pont (jeton obligatoire).
+    // Toutes les regles (validation, cles editables) sont cote ARIA : le
+    // widget affiche, collecte et envoie ; il ne decide rien.
+    // =====================================================================
+    var SV = { data: null, draft: null, checks: null, page: 'controls', sub: null,
+               validateTimer: null, capturePoll: null, busy: false };
+    var SV_PAGES = [
+      ['controls', 'Contrôles', ''], ['voice', 'Voix', ''], ['overlay', 'Overlay', ''],
+      ['telemetry', 'Télémétrie', ''], ['alerts', 'Alertes', ''],
+      ['commands', 'Commandes & profil', ''], ['game', 'Jeu', ''],
+      ['integrations', 'Intégrations', ''], ['cost', 'Coût API', ''],
+      ['advanced', 'Avancé', ''], ['notice', 'Notice', '']
+    ];
+    var SV_SUBTITLES = {
+      controls: "Touches et bouton joystick pour parler à ARIA et lire les prix.",
+      voice: 'Moteur de synthèse vocale, test du micro et reconnaissance vocale.',
+      overlay: "Apparence de la fenêtre de réponse au-dessus du jeu.",
+      telemetry: 'Les données officielles envoyées par Star Citizen (lecture seule).',
+      alerts: 'Seuils à partir desquels ARIA te prévient à voix haute.',
+      commands: 'Commandes vocales Star Citizen et profil pilote.',
+      game: 'Emplacements des fichiers Star Citizen.',
+      integrations: 'Services en ligne et écrans compagnons.',
+      cost: 'Ce que te coûtent Claude (IA) et Groq (transcription de ta voix).',
+      advanced: 'Clés API et dossier des données.',
+      notice: 'À quoi sert chaque réglage.'
+    };
+
+    // -- Petits constructeurs DOM (textContent partout : aucune valeur n'est interpretee comme HTML)
+    function el(tag, cls, text) {
+      var e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text !== undefined && text !== null) e.textContent = text;
+      return e;
+    }
+    function svApi(method, path, body, timeoutMs) {
+      var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+      var headers = { 'X-ARIA-Token': getBridgeToken() };
+      if (body !== undefined) headers['Content-Type'] = 'application/json';
+      var opts = { method: method, headers: headers };
+      if (body !== undefined) opts.body = JSON.stringify(body);
+      if (controller) opts.signal = controller.signal;
+      var tid = controller ? setTimeout(function () { controller.abort(); }, timeoutMs || 4000) : null;
+      return fetch(bridgeBase() + path, opts).then(function (r) {
+        if (tid) clearTimeout(tid);
+        return r.json().catch(function () { return {}; }).then(function (d) { return { status: r.status, data: d }; });
+      }, function (err) { if (tid) clearTimeout(tid); throw err; });
+    }
+    function clone(o) { return JSON.parse(JSON.stringify(o)); }
+    function prettyKey(k) {
+      var n = { page_up: 'Page ↑', page_down: 'Page ↓', space: 'Espace', esc: 'Échap', enter: 'Entrée',
+                backspace: 'Retour', 'delete': 'Suppr', insert: 'Inser', home: 'Début', end: 'Fin', tab: 'Tab',
+                up: '↑', down: '↓', left: '←', right: '→', caps_lock: 'Verr. Maj', pause: 'Pause' };
+      if (!k) return '—';
+      if (n[k]) return n[k];
+      if (k.length === 1 || /^f\d+$/.test(k)) return k.toUpperCase();
+      return k.replace('_r', ' droit').replace('_l', ' gauche').replace(/_/g, ' ');
+    }
+    function money(x) { return (x || 0).toFixed(2).replace('.', ',') + ' $'; }
+    function intFr(n) { return String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+
+    function svSection(text) { return el('div', 'sv-section', text); }
+    function svCard(rows) { var c = el('div', 'sv-card'); rows.forEach(function (r) { if (r) c.appendChild(r); }); return c; }
+    function svRow(title, desc, controls, opts) {
+      var r = el('div', 'sv-row' + (opts && opts.stack ? ' stack' : ''));
+      var t = el('div', 'txt');
+      t.appendChild(el('div', 't', title));
+      var d = el('div', 'd', desc || '');
+      if (!desc) d.style.display = 'none';
+      t.appendChild(d);
+      r.appendChild(t);
+      r.descEl = d;
+      if (controls && controls.length) {
+        var c = el('div', 'ctl');
+        controls.forEach(function (x) { if (x) c.appendChild(x); });
+        r.appendChild(c);
+      }
+      return r;
+    }
+    function setDesc(row, text) { row.descEl.textContent = text || ''; row.descEl.style.display = text ? '' : 'none'; }
+    function svChip(kind, text) { return el('span', 'sv-chip ' + kind, text); }
+    function svButton(label, cls, onClick) {
+      var b = el('button', 'sv-btn' + (cls ? ' ' + cls : ''), label);
+      b.type = 'button';
+      b.addEventListener('click', onClick);
+      return b;
+    }
+    function svToggle(on, onChange) {
+      var b = el('button', 'sv-toggle' + (on ? ' on' : ''));
+      b.type = 'button';
+      b.setAttribute('role', 'switch');
+      b.addEventListener('click', function () {
+        on = !on;
+        b.classList.toggle('on', on);
+        onChange(on);
+      });
+      return b;
+    }
+    function svDraftToggle(key) { return svToggle(!!SV.draft[key], function (v) { SV.draft[key] = v; svChanged(); }); }
+    function svSeg(options, current, onPick) {
+      var box = el('div', 'sv-seg');
+      options.forEach(function (o) {
+        var b = el('button', o.id === current ? 'on' : '', o.label);
+        b.type = 'button';
+        b.addEventListener('click', function () {
+          Array.prototype.forEach.call(box.children, function (c) { c.classList.remove('on'); });
+          b.classList.add('on');
+          onPick(o.id);
+        });
+        box.appendChild(b);
+      });
+      return box;
+    }
+    function svSlider(key, min, max, step, fmt) {
+      var box = el('div', 'sv-slider');
+      var input = el('input');
+      input.type = 'range'; input.min = min; input.max = max; input.step = step; input.value = SV.draft[key];
+      var val = el('span', 'val', fmt(SV.draft[key]));
+      input.addEventListener('input', function () {
+        SV.draft[key] = parseInt(input.value, 10);
+        val.textContent = fmt(SV.draft[key]);
+        svChanged();
+      });
+      box.appendChild(input); box.appendChild(val);
+      return box;
+    }
+    function svStepper(get, set, min, max, fmt) {
+      var box = el('div', 'sv-stepper');
+      var minus = el('button', '', '−'), plus = el('button', '', '+');
+      minus.type = plus.type = 'button';
+      var val = el('span', 'val', fmt ? fmt(get()) : String(get()));
+      function bump(d) {
+        var v = Math.max(min, Math.min(max, get() + d));
+        set(v);
+        val.textContent = fmt ? fmt(v) : String(v);
+        svChanged();
+      }
+      // Un toucher = 1 pas ; appui maintenu = defilement de plus en plus rapide
+      function wire(btn, sign) {
+        var timer = null, repeats = 0;
+        function stop() { if (timer) { clearTimeout(timer); timer = null; } }
+        function tick() {
+          if (!btn.isConnected) return;
+          repeats++;
+          var wide = (max - min) > 1000;
+          bump(sign * (wide ? (repeats > 30 ? 100 : (repeats > 12 ? 10 : 1)) : (repeats > 12 ? 5 : 1)));
+          timer = setTimeout(tick, 110);
+        }
+        btn.addEventListener('pointerdown', function () { stop(); repeats = 0; timer = setTimeout(tick, 450); });
+        ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (ev) { btn.addEventListener(ev, stop); });
+        btn.addEventListener('click', function () {
+          if (!repeats) bump(sign);
+          repeats = 0;
+        });
+      }
+      wire(minus, -1);
+      wire(plus, 1);
+      box.appendChild(minus); box.appendChild(val); box.appendChild(plus);
+      return box;
+    }
+    function svInput(key) {
+      var i = el('input', 'sv-input');
+      i.type = 'text';
+      i.value = SV.draft[key] || '';
+      i.spellcheck = false;
+      i.addEventListener('input', function () { SV.draft[key] = i.value; svChanged(); });
+      return i;
+    }
+
+    // -- Ouverture / fermeture -----------------------------------------------
+    function svOpen() {
+      document.getElementById('sv').hidden = false;
+      svMsg('Chargement…', '');
+      svApi('GET', '/settings', undefined, 5000).then(function (res) {
+        if (res.status === 401) { svMsg('Jeton du widget absent ou incorrect.', 'bad'); return; }
+        SV.data = res.data;
+        SV.draft = clone(res.data.values);
+        SV.checks = { problems: res.data.problems, warnings: res.data.warnings, paths: res.data.paths };
+        svRenderNav();
+        svShow(SV.page);
+        svUpdateFooter();
+      }).catch(function () { svMsg('ARIA ne répond pas.', 'bad'); });
+    }
+    function svIsDirty() { return SV.data && JSON.stringify(SV.draft) !== JSON.stringify(SV.data.values); }
+    function svClose(force) {
+      if (!force && svIsDirty()) {
+        svConfirm('Quitter sans enregistrer ?', 'Les modifications faites ici seront perdues.', 'Quitter',
+                  function () { svClose(true); });
+        return;
+      }
+      svStopCapture();
+      document.getElementById('sv').hidden = true;
+    }
+
+    function svRenderNav() {
+      var nav = document.getElementById('svNav');
+      nav.innerHTML = '';
+      SV_PAGES.forEach(function (p) {
+        var b = el('button', 'sv-nav' + (p[0] === SV.page ? ' active' : ''));
+        b.type = 'button';
+        b.appendChild(el('span', 'ico', p[2]));
+        b.appendChild(el('span', '', p[1]));
+        b.addEventListener('click', function () { SV.sub = null; svShow(p[0]); });
+        nav.appendChild(b);
+      });
+    }
+
+    function svShow(page) {
+      SV.page = page;
+      Array.prototype.forEach.call(document.querySelectorAll('.sv-nav'), function (b, i) {
+        b.classList.toggle('active', SV_PAGES[i][0] === page);
+      });
+      var main = document.getElementById('svMain');
+      main.innerHTML = '';
+      main.scrollTop = 0;
+      var meta = SV_PAGES.filter(function (p) { return p[0] === page; })[0];
+      main.appendChild(el('h1', 'sv-title', SV.sub === 'tools' ? 'Outils StarHead' : meta[1]));
+      main.appendChild(el('div', 'sv-sub', SV.sub === 'tools'
+        ? "Choisis les outils que l'IA peut utiliser. Les recommandés évitent les doublons."
+        : SV_SUBTITLES[page]));
+      var render = { controls: svPageControls, voice: svPageVoice, overlay: svPageOverlay, telemetry: svPageTelemetry,
+                     alerts: svPageAlerts,
+                     commands: svPageCommands, game: svPageGame, integrations: svPageIntegrations,
+                     cost: svPageCost, advanced: svPageAdvanced, notice: svPageNotice }[page];
+      if (SV.sub === 'tools') svPageTools(main); else render(main);
+    }
+
+    // -- Pages ---------------------------------------------------------------
+    function svPageControls(m) {
+      m.appendChild(svSection('Clavier'));
+      m.appendChild(svCard([
+        svRow('Parler à ARIA', 'Maintenir la touche pendant que tu parles. Touche la case puis appuie sur la nouvelle touche.',
+              [svKeycap('hotkey')]),
+        has(SV.draft, 'capture_hotkey')
+          ? svRow("Capture d'écran → prix", "Analyse de la capture pour relever les prix (magasins, terminaux).",
+                  [svKeycap('capture_hotkey')])
+          : null
+      ]));
+      var capNote = el('div', 'sv-note', ''); capNote.id = 'svCapNote';
+      m.appendChild(capNote);
+
+      m.appendChild(svSection('Joystick'));
+      var joys = SV.data.meta.joysticks.slice();
+      var jb = SV.draft.joystick_binding;
+      if (jb && !joys.some(function (j) { return j.index === jb.joy; })) joys.push({ index: jb.joy, name: '(non connecté)' });
+      var opts = [{ id: -1, label: 'Aucun' }].concat(joys.map(function (j) { return { id: j.index, label: j.index + ' : ' + j.name }; }));
+      var seg = svSeg(opts, jb ? jb.joy : -1, function (id) {
+        SV.draft.joystick_binding = (id < 0) ? null : { joy: id, button: (SV.draft.joystick_binding || {}).button || 0 };
+        svChanged();
+        svShow('controls');
+      });
+      var rows = [svRow('Périphérique', SV.data.meta.joysticks.length ? 'Joystick dont un bouton sert à parler.' : 'Aucun joystick détecté.', [seg], { stack: true })];
+      if (SV.draft.joystick_binding) {
+        var stepper = svStepper(function () { return SV.draft.joystick_binding.button; },
+                                function (v) { SV.draft.joystick_binding.button = v; }, 0, 127,
+                                function (v) { return 'Bouton ' + v; });
+        var detect = svButton('Détecter', '', function () { svStartCapture('button', 'joystick', detect); });
+        detect.id = 'svJoyDetect';
+        rows.push(svRow('Bouton pour parler', '« Détecter » puis appuie sur le bouton voulu.', [stepper, detect]));
+      }
+      m.appendChild(svCard(rows));
+      m.appendChild(el('div', 'sv-note', 'Pendant une détection, la touche ou le bouton pressé est seulement enregistré : il ne lance ni la voix ni la capture.'));
+    }
+
+    function svKeycap(target) {
+      var b = el('button', 'sv-keycap', prettyKey(SV.draft[target]));
+      b.type = 'button';
+      b.id = 'svKey_' + target;
+      b.addEventListener('click', function () { svStartCapture('key', target, b); });
+      return b;
+    }
+
+    function svStartCapture(kind, target, btn) {
+      svStopCapture();
+      var action = kind === 'key' ? 'capture_key' : 'capture_button';
+      svApi('POST', '/settings/action/' + action, { target: target }).then(function (res) {
+        var note = document.getElementById('svCapNote');
+        if (res.status !== 200) { if (note) note.textContent = res.data.error || 'Détection impossible.'; return; }
+        btn.classList.add('capturing');
+        btn.textContent = kind === 'key' ? 'Appuie sur une touche…' : 'Appuie…';
+        if (note) note.textContent = kind === 'key' ? 'Appuie sur la touche à utiliser — Échap ou 10 s pour annuler.' : 'Appuie sur le bouton du joystick.';
+        SV.capturePoll = setInterval(function () {
+          svApi('GET', '/settings/capture').then(function (r) {
+            var st = r.data.state;
+            if (st === 'waiting') return;
+            svStopCapture();
+            if (st === 'done') {
+              if (kind === 'key') SV.draft[target] = r.data.value;
+              else SV.draft.joystick_binding = { joy: r.data.value.joy, button: r.data.value.button };
+              svChanged();
+            }
+            svShow('controls');
+            var n = document.getElementById('svCapNote');
+            if (n && st !== 'done') n.textContent = st === 'timeout' ? 'Détection annulée (délai dépassé).' : 'Détection annulée.';
+          }).catch(function () { svStopCapture(); });
+        }, 300);
+      });
+    }
+    function svStopCapture() {
+      if (SV.capturePoll) {
+        clearInterval(SV.capturePoll);
+        SV.capturePoll = null;
+        svApi('POST', '/settings/action/capture_cancel', {}).catch(function () {});
+      }
+    }
+
+    function svActionRow(title, desc, label, action, bodyFn, timeoutMs, format) {
+      var row;
+      var btn = svButton(label, '', function () {
+        btn.disabled = true;
+        setDesc(row, 'En cours…');
+        svApi('POST', '/settings/action/' + action, bodyFn ? bodyFn() : {}, timeoutMs || 20000).then(function (r) {
+          setDesc(row, format ? format(r.data)
+                              : (r.data.message || r.data.error || (r.data.ok ? '✓ Fait.' : 'Erreur.')));
+        }).catch(function () { setDesc(row, 'ARIA ne répond pas.'); })
+          .then(function () { btn.disabled = false; });
+      });
+      row = svRow(title, desc, [btn]);
+      return row;
+    }
+
+    function svPageVoice(m) {
+      m.appendChild(svSection('Synthèse vocale'));
+      var engines = SV.data.meta.tts_engines.map(function (e) { return { id: e.id, label: e.label.split(' — ')[0] }; });
+      var label = SV.data.meta.tts_engines.filter(function (e) { return e.id === SV.draft.tts_engine; })[0];
+      var row = svRow('Moteur de voix', label ? label.label : '', [svSeg(engines, SV.draft.tts_engine, function (id) {
+        SV.draft.tts_engine = id;
+        var l = SV.data.meta.tts_engines.filter(function (e) { return e.id === id; })[0];
+        setDesc(row, (l ? l.label : '') + '. Kokoro sature le CPU en jeu : Auto bascule sur Edge quand Star Citizen tourne.');
+        svChanged();
+      })]);
+      setDesc(row, (label ? label.label : '') + '. Kokoro sature le CPU en jeu : Auto bascule sur Edge quand Star Citizen tourne.');
+      m.appendChild(svCard([row,
+        svActionRow('Tester la voix', 'Lit une phrase avec le moteur sélectionné.', '▶  Écouter', 'test_tts',
+                    function () { return { engine: SV.draft.tts_engine }; })]));
+      m.appendChild(svSection('Reconnaissance vocale'));
+      m.appendChild(svCard([
+        svActionRow('Tester le micro', 'Parle pendant 3 s : durée captée, niveau et transcription Groq.', '●  Enregistrer 3 s', 'test_mic'),
+        svRow('Pré-filtre local (expérimental)', 'faster-whisper en parallèle de Groq : réponse plus rapide aux commandes connues. Utilise le CPU.',
+              [svDraftToggle('local_whisper_prefilter')])
+      ]));
+    }
+
+    function svPageOverlay(m) {
+      m.appendChild(svSection('Affichage'));
+      m.appendChild(svCard([
+        svRow('Taille du texte', "Texte des réponses dans l'overlay.", [svSlider('font_size', 8, 14, 1, function (v) { return v + ' pt'; })]),
+        svRow('Effacement de la réponse', 'Délai avant que la réponse disparaisse.',
+              [svSlider('overlay_fade_seconds', 0, 300, 5, function (v) { return v === 0 ? 'Jamais' : v + ' s'; })])
+      ]));
+    }
+
+    var TELEMETRY_CHIPS = {
+      connected: ['ok', 'Connectée'], waiting: ['warn', 'En attente'], connecting: ['warn', 'Connexion…'],
+      unreachable: ['warn', 'Injoignable'], refused: ['bad', 'Refusée'], disabled: ['bad', 'Désactivée']
+    };
+    // Etat vivant : rafraichi par le sondage de /status tant que la page est ouverte
+    function svUpdateTelemetry(t) {
+      if (!t || !SV.data || !SV.data.meta.telemetry) return;
+      var meta = SV.data.meta.telemetry;
+      meta.state = t.state;
+      meta.message = t.message;
+      var chip = document.getElementById('svTeleChip');
+      if (!chip) return;
+      var c = TELEMETRY_CHIPS[t.state] || ['warn', t.state || '—'];
+      chip.className = 'sv-chip ' + c[0];
+      chip.textContent = c[1];
+      document.querySelector('#svTeleState .d').textContent = t.message || '';
+    }
+
+    function svPageTelemetry(m) {
+      var t = SV.data.meta.telemetry || {};
+      m.appendChild(svSection('Réception'));
+      m.appendChild(svCard([
+        svRow('Télémétrie du jeu', 'Reçoit les valeurs officielles de Star Citizen. Lecture seule, tout reste sur ce PC.',
+              [svDraftToggle('telemetry_enabled')]),
+        svRow('Port', 'Doit être identique au port de la télémétrie dans le jeu (2942 par défaut).',
+              [svStepper(function () { return SV.draft.telemetry_port; }, function (v) { SV.draft.telemetry_port = v; }, 1024, 65535)])
+      ]));
+
+      m.appendChild(svSection('Connexion'));
+      var chip = svChip('warn', '—');
+      chip.id = 'svTeleChip';
+      var stateRow = svRow('État', t.message || '—', [chip]);
+      stateRow.id = 'svTeleState';
+      var testRow = svActionRow('Tester', 'Essaie le réglage enregistré (enregistre d\'abord si tu viens de le changer).',
+                                'Tester', 'test_telemetry', null, 15000,
+                                function (d) { return (d.ok ? '✓  ' : '✕  ') + (d.message || d.error || ''); });
+      m.appendChild(svCard([
+        stateRow,
+        svRow('Phrase de passe', 'Elle se saisit uniquement sur le PC (Paramètres → Télémétrie), jamais depuis cet écran.',
+              [svChip(t.passphrase_set ? 'ok' : 'warn', t.passphrase_set ? '✓  renseignée' : '!  absente')]),
+        testRow
+      ]));
+      svUpdateTelemetry({ state: t.state, message: t.message });
+
+      m.appendChild(svSection('Outils'));
+      var panelRow = svRow('Panneau télémétrie', "Affiche tout de suite les valeurs reçues sur l'écran principal.",
+        [svToggle(t.panel_visible, function (on) {
+          svApi('POST', '/settings/action/telemetry_panel', { on: on }).then(function (r) {
+            if (r.status === 200) t.panel_visible = on;
+            else setDesc(panelRow, r.data.error || 'Refusé par ARIA.');
+          }).catch(function () { setDesc(panelRow, 'ARIA ne répond pas.'); });
+        })]);
+      var noticeRow = svRow('Notice', 'Ce que le jeu envoie à ARIA, et ce qu\'il ne donne pas.',
+        [svButton('Ouvrir', '', function () { SV.sub = null; svShow('notice'); svNoticeJump('telemetrie'); })]);
+      m.appendChild(svCard([panelRow, noticeRow]));
+    }
+
+    function svPageAlerts(m) {
+      function pct(v) { return v === 0 ? 'Jamais' : v + ' %'; }
+      function count(v) { return v === 0 ? 'Jamais' : String(v); }
+      function stepper(key, max, fmt, label) {
+        if (!has(SV.draft, key)) return null;
+        var box = el('div', 'sv-threshold');
+        if (label) box.appendChild(el('span', 'lbl', label));
+        box.appendChild(svStepper(function () { return SV.draft[key]; }, function (v) { SV.draft[key] = v; }, 0, max, fmt));
+        return box;
+      }
+      function pair(title, desc, base) {
+        return svRow(title, desc, [stepper('alert_' + base + '_warn', 100, pct, 'Alerte'),
+                                   stepper('alert_' + base + '_crit', 100, pct, 'Critique')]);
+      }
+      m.appendChild(svSection('Vaisseau'));
+      m.appendChild(svCard([
+        pair('Boucliers', 'Par face, sous ce niveau (hors mode NAV et saut quantique).', 'shields'),
+        pair('Coque', 'Sous ce niveau.', 'hull'),
+        pair('Carburant hydrogène', 'Sous ce niveau.', 'h2'),
+        pair('Carburant quantique', 'Sous ce niveau.', 'qt')
+      ]));
+      m.appendChild(svSection('Contre-mesures'));
+      m.appendChild(svCard([
+        svRow('Leurres (Decoy)', 'Quand il en reste au plus ce nombre.', [stepper('alert_decoy_warn', 500, count)]),
+        svRow('Brouillage (Noise)', 'Quand il en reste au plus ce nombre.', [stepper('alert_noise_warn', 500, count)])
+      ]));
+      m.appendChild(svSection('Pilote'));
+      m.appendChild(svCard([
+        svRow('Santé', 'Sous ce niveau.', [stepper('alert_health_warn', 100, pct)]),
+        svRow('Oxygène', 'Sous ce niveau.', [stepper('alert_oxygen_warn', 100, pct)])
+      ]));
+      m.appendChild(svSection('Menaces'));
+      m.appendChild(svCard([
+        svRow('Missile entrant', 'Annonce « Alerte missile ! » dès que le jeu signale un tir.', [svDraftToggle('alert_missile')])
+      ]));
+      m.appendChild(el('div', 'sv-note', '« Jamais » désactive l\'alerte. Maintiens − ou + pour défiler.'));
+    }
+
+    function svPageCommands(m) {
+      var b = SV.data.meta.bindings, p = SV.data.meta.profile;
+      m.appendChild(svSection('Configuration'));
+      m.appendChild(svCard([
+        svRow('Commandes vocales Star Citizen', b.actions ? b.actions + ' actions importées, ' + b.keywords + ' mots-clés configurés.' : 'Aucun fichier de bindings importé.'),
+        svRow('Profil pilote', 'Vaisseau : ' + (p.main_ship || '—') + ' · Base : ' + (p.home_base || '—') + ' · ' + p.notes + ' note(s)')
+      ]));
+      m.appendChild(el('div', 'sv-note', "Le profil pilote est envoyé à l'IA avec chaque question. Ces deux réglages se modifient pour l'instant sur le PC (import de fichiers, saisie de texte)."));
+    }
+
+    function svPathRow(key, title) {
+      var chip = el('span', 'sv-chip', '');
+      chip.id = 'svChip_' + key;
+      var r = el('div', 'sv-row stack');
+      var head = el('div', '');
+      head.style.display = 'flex'; head.style.alignItems = 'center'; head.style.justifyContent = 'space-between';
+      head.appendChild(el('div', 't', title));
+      head.appendChild(chip);
+      r.appendChild(head);
+      r.appendChild(svInput(key));
+      return r;
+    }
+    function svUpdatePathChips() {
+      var paths = (SV.checks && SV.checks.paths) || {};
+      [['screenshot_folder', 'Trouvé', 'Introuvable', 'bad'],
+       ['gamelog_path', 'Trouvé', "Introuvable — normal si le jeu n'a jamais été lancé", 'warn']].forEach(function (p) {
+        var c = document.getElementById('svChip_' + p[0]);
+        if (!c) return;
+        var ok = !!paths[p[0]];
+        c.className = 'sv-chip ' + (ok ? 'ok' : p[3]);
+        c.textContent = (ok ? '✓  ' : '!  ') + (ok ? p[1] : p[2]);
+      });
+    }
+    function svPageGame(m) {
+      m.appendChild(svSection('Fichiers Star Citizen'));
+      m.appendChild(svCard([
+        has(SV.draft, 'screenshot_folder') ? svPathRow('screenshot_folder', 'Dossier des captures (lecture des prix)') : null,
+        has(SV.draft, 'gamelog_path') ? svPathRow('gamelog_path', 'Game.log') : null
+      ]));
+      if (has(SV.draft, 'capture_monitor')) {
+        m.appendChild(svSection('Moniteur'));
+        m.appendChild(svCard([svRow('Moniteur de capture',
+          "Écran photographié par la touche de capture des prix.",
+          [svStepper(function () { return SV.draft.capture_monitor; }, function (v) { SV.draft.capture_monitor = v; }, 1, 8)])]));
+      }
+      svUpdatePathChips();
+    }
+
+    function svToolsSummary() {
+      var cat = SV.data.meta.starhead_catalog, on = SV.draft.starhead_tools;
+      var titles = cat.filter(function (t) { return on.indexOf(t.name) >= 0; }).map(function (t) { return t.title; });
+      return { n: on.length, total: cat.length, text: titles.length ? titles.join(', ') + '.' : 'Aucun outil : StarHead ne sera pas utilisé.' };
+    }
+    function svPageIntegrations(m) {
+      var s = svToolsSummary();
+      m.appendChild(svSection('StarHead — données Star Citizen en ligne'));
+      m.appendChild(svCard([
+        svRow('StarHead', "Données Star Citizen en ligne pour l'IA : vaisseaux, équipement, commerce, minage, crafting, lieux. Service gratuit de Wingman AI.",
+              [svDraftToggle('starhead_enabled')]),
+        svRow('Outils disponibles — ' + s.n + ' sur ' + s.total + ' activés', s.text,
+              [svButton('Choisir…', '', function () { SV.sub = 'tools'; svShow('integrations'); })]),
+        svActionRow('Tester la connexion', 'Demande la fiche du Carrack au serveur StarHead.', 'Tester', 'test_starhead')
+      ]));
+      m.appendChild(svSection('Corsair XENEON EDGE'));
+      var x = SV.data.meta.xeneon;
+      var warn = el('div', 'sv-warntxt', "Désactiver le pont ou changer de port coupe la connexion de cet écran (le port doit correspondre à la propriété du widget dans iCUE).");
+      var bridgeRow = svRow('Dashboard compagnon', 'Pont local (127.0.0.1 uniquement), protégé par le jeton du widget.' + (x.running ? ' En écoute sur le port ' + x.port + '.' : ''),
+                            [svDraftToggle('xeneon_bridge_enabled')]);
+      bridgeRow.querySelector('.txt').appendChild(warn);
+      m.appendChild(svCard([bridgeRow,
+        svRow('Port', 'Doit être identique à la propriété « bridgePort » du widget.',
+              [svStepper(function () { return SV.draft.xeneon_bridge_port; }, function (v) { SV.draft.xeneon_bridge_port = v; }, 1024, 65535)])]));
+    }
+
+    function svPageTools(m) {
+      var bar = el('div', '');
+      bar.style.display = 'flex'; bar.style.gap = '10px'; bar.style.alignItems = 'center'; bar.style.margin = '6px 0';
+      var count = el('div', 't', '');
+      count.style.flex = '1';
+      function upd() { count.textContent = SV.draft.starhead_tools.length + ' sur ' + SV.data.meta.starhead_catalog.length + ' outils activés'; }
+      bar.appendChild(svButton('←  Retour', '', function () { SV.sub = null; svShow('integrations'); }));
+      bar.appendChild(count);
+      bar.appendChild(svButton('Rétablir les recommandés', 'ghost', function () {
+        SV.draft.starhead_tools = SV.data.meta.starhead_catalog.filter(function (t) { return t.default; }).map(function (t) { return t.name; });
+        svChanged();
+        svShow('integrations');
+      }));
+      m.appendChild(bar);
+      upd();
+      var group = null, rows = [];
+      function flush() { if (rows.length) { m.appendChild(svCard(rows)); rows = []; } }
+      SV.data.meta.starhead_catalog.forEach(function (t) {
+        if (t.group !== group) { flush(); group = t.group; m.appendChild(svSection(group)); }
+        var on = SV.draft.starhead_tools.indexOf(t.name) >= 0;
+        var ctl = [];
+        if (t.default) ctl.push(svChip('ok', '✓  Recommandé'));
+        ctl.push(svToggle(on, function (v) {
+          var list = SV.draft.starhead_tools.filter(function (n) { return n !== t.name; });
+          if (v) list.push(t.name);
+          var order = SV.data.meta.starhead_catalog.map(function (c) { return c.name; });
+          SV.draft.starhead_tools = order.filter(function (n) { return list.indexOf(n) >= 0; });
+          upd();
+          svChanged();
+        }));
+        var r = svRow(t.title, t.desc, ctl);
+        if (t.note) r.querySelector('.txt').appendChild(el('div', 'sv-warntxt', '⚠  ' + t.note));
+        r.querySelector('.txt').appendChild(el('div', 'sv-tech', t.name));
+        rows.push(r);
+      });
+      flush();
+    }
+
+    function svPageCost(m) {
+      var wrap = el('div', '', 'Chargement…');
+      m.appendChild(wrap);
+      svApi('GET', '/settings/cost').then(function (r) {
+        var c = r.data;
+        wrap.textContent = '';
+        var kpis = el('div', 'sv-kpis');
+        var g = c.groq || {};
+        [[money(c.total_usd), 'Total estimé', '≈ ' + (c.total_usd * 0.92).toFixed(2).replace('.', ',') + ' € (indicatif)'],
+         [money(c.claude_usd), 'Claude (Anthropic)', c.sources.length ? '1er poste : ' + c.sources[0].label : 'Aucun appel'],
+         [money(g.cost_usd), 'Groq (transcription)', intFr(g.calls) + ' transcriptions']].forEach(function (k) {
+          var d = el('div', 'sv-kpi');
+          d.appendChild(el('div', 'v', k[0])); d.appendChild(el('div', 'l', k[1])); d.appendChild(el('div', 's', k[2]));
+          kpis.appendChild(d);
+        });
+        wrap.appendChild(kpis);
+        wrap.appendChild(svSection('Claude — répartition par usage'));
+        var rows = c.sources.map(function (s) {
+          var share = c.claude_usd ? s.cost_usd / c.claude_usd * 100 : 0;
+          var r = el('div', 'sv-row stack');
+          var head = el('div', '');
+          head.style.display = 'flex'; head.style.justifyContent = 'space-between';
+          head.appendChild(el('div', 't', s.label));
+          head.appendChild(el('div', 't', money(s.cost_usd) + '  ·  ' + Math.round(share) + ' %'));
+          r.appendChild(head);
+          var bar = el('div', 'sv-bar'), fill = el('div', '');
+          fill.style.width = Math.max(0.5, share) + '%';
+          bar.appendChild(fill); r.appendChild(bar);
+          var det = [];
+          if (s.calls !== undefined) det.push(intFr(s.calls) + ' appels');
+          det.push(intFr(s.input_tokens) + ' tokens en entrée', intFr(s.output_tokens) + ' en sortie');
+          if (s.cache_read_tokens || s.cache_write_tokens) det.push('cache ' + intFr(s.cache_read_tokens) + ' lus / ' + intFr(s.cache_write_tokens) + ' écrits');
+          r.appendChild(el('div', 'd', det.join(' · ')));
+          return r;
+        });
+        wrap.appendChild(svCard(rows.length ? rows : [svRow('Aucune consommation enregistrée.')]));
+        wrap.appendChild(svSection('Groq — transcription de ta voix'));
+        wrap.appendChild(svCard([
+          svRow('Transcriptions', 'Une par appui sur la touche ou le bouton pour parler.', [el('span', 't', intFr(g.calls))]),
+          svRow("Durée d'audio", 'Temps de parole réellement envoyé.', [el('span', 't', ((g.audio_seconds || 0) / 60).toFixed(1).replace('.', ',') + ' min')]),
+          svRow('Durée facturée', 'Groq facture au minimum ' + c.groq_min_billed_s + ' s par transcription.',
+                [el('span', 't', ((g.billed_seconds || 0) / 60).toFixed(1).replace('.', ',') + ' min · ' + money(g.cost_usd))])
+        ]));
+        wrap.appendChild(el('div', 'sv-note', (c.since ? 'Comptage depuis le ' + c.since + '. ' : '') +
+          'Estimations ARIA — factures réelles sur console.anthropic.com et console.groq.com.'));
+        var bar2 = el('div', '');
+        bar2.style.display = 'flex'; bar2.style.justifyContent = 'flex-end'; bar2.style.marginTop = '8px';
+        bar2.appendChild(svButton('Remettre à zéro…', 'danger', function () {
+          svConfirm('Remettre à zéro', "Effacer tout l'historique de coût (Claude et Groq) ? Cette action est irréversible.", 'Effacer', function () {
+            svApi('POST', '/settings/action/reset_cost', { confirm: true }).then(function () { svShow('cost'); });
+          });
+        }));
+        wrap.appendChild(bar2);
+      }).catch(function () { wrap.textContent = 'ARIA ne répond pas.'; });
+    }
+
+    function svPageAdvanced(m) {
+      var k = SV.data.meta.api_keys;
+      m.appendChild(svSection('Clés API (.env)'));
+      m.appendChild(svCard([
+        svRow('ANTHROPIC_API_KEY', 'Claude — IA, lecture des prix', [svChip(k.ANTHROPIC_API_KEY ? 'ok' : 'bad', k.ANTHROPIC_API_KEY ? '✓  présente' : '✕  absente')]),
+        svRow('GROQ_API_KEY', 'Groq — transcription Whisper', [svChip(k.GROQ_API_KEY ? 'ok' : 'bad', k.GROQ_API_KEY ? '✓  présente' : '✕  absente')])
+      ]));
+      m.appendChild(el('div', 'sv-note', 'Les clés ne sont jamais affichées.'));
+      m.appendChild(svSection('Données'));
+      m.appendChild(svCard([svRow('Dossier des données', SV.data.meta.data_dir)]));
+    }
+
+    function svPageNotice(m) {
+      var wrap = el('div', '', 'Chargement…');
+      m.appendChild(wrap);
+      svApi('GET', '/settings/notice').then(function (r) {
+        wrap.textContent = '';
+        var toc = el('div', 'sv-toc');
+        r.data.sections.forEach(function (s) {
+          var b = el('button', '', s.title);
+          b.type = 'button';
+          b.addEventListener('click', function () { svNoticeJump(s.anchor); });
+          toc.appendChild(b);
+        });
+        wrap.appendChild(toc);
+        r.data.sections.forEach(function (s) {
+          var head = svSection(s.title);
+          head.id = 'svNotice_' + s.anchor;
+          wrap.appendChild(head);
+          wrap.appendChild(el('div', 'sv-intro', s.intro));
+          wrap.appendChild(svCard(s.entries.map(function (e) { return svRow(e.title, e.text); })));
+        });
+        if (SV.pendingJump) { var a = SV.pendingJump; SV.pendingJump = null; svNoticeJump(a); }
+      }).catch(function () { wrap.textContent = 'ARIA ne répond pas.'; });
+    }
+    function svNoticeJump(anchor) {
+      var t = document.getElementById('svNotice_' + anchor);
+      if (!t) { SV.pendingJump = anchor; return; }
+      var main = document.getElementById('svMain');
+      main.scrollTop = t.offsetTop - main.offsetTop - 12;
+    }
+
+    // -- Validation / enregistrement -------------------------------------------
+    function svChanged() {
+      svUpdateFooter();
+      if (SV.validateTimer) clearTimeout(SV.validateTimer);
+      SV.validateTimer = setTimeout(function () {
+        svApi('POST', '/settings/validate', { values: SV.draft }).then(function (r) {
+          SV.checks = r.data;
+          svUpdatePathChips();
+          svUpdateFooter();
+        }).catch(function () {});
+      }, 250);
+    }
+    function svMsg(text, kind) {
+      var m = document.getElementById('svMsg');
+      m.textContent = text || '';
+      m.className = 'sv-msg' + (kind ? ' ' + kind : '');
+    }
+    function svUpdateFooter() {
+      var probs = (SV.checks && SV.checks.problems) || [];
+      var warns = (SV.checks && SV.checks.warnings) || [];
+      var dirty = svIsDirty();
+      if (probs.length) svMsg('✕  ' + probs.join(' '), 'bad');
+      else if (warns.length) svMsg('!  ' + warns.join(' '), 'warn');
+      else if (dirty) svMsg('Modifications non enregistrées', '');
+      else if (SV.data && SV.data.meta.pc_dialog_open) svMsg('Les Paramètres sont ouverts sur le PC : ferme-les pour enregistrer ici.', 'warn');
+      else svMsg('', '');
+      document.getElementById('svSave').disabled = !dirty || probs.length > 0 || SV.busy;
+    }
+    function svSave() {
+      SV.busy = true;
+      svUpdateFooter();
+      svApi('POST', '/settings', { values: SV.draft }, 6000).then(function (r) {
+        SV.busy = false;
+        if (r.status === 200 && r.data.ok) {
+          SV.data.values = clone(r.data.values);
+          SV.draft = clone(r.data.values);
+          svUpdateFooter();
+          svMsg('✓  Enregistré et appliqué.', 'ok');
+        } else {
+          svUpdateFooter();
+          svMsg('✕  ' + ((r.data.problems || [r.data.error || 'Refusé.']).join(' ')), 'bad');
+        }
+      }).catch(function () { SV.busy = false; svUpdateFooter(); svMsg('ARIA ne répond pas.', 'bad'); });
+    }
+
+    function svConfirm(title, text, okLabel, onOk) {
+      var modal = document.getElementById('svModal');
+      document.getElementById('svModalTitle').textContent = title;
+      document.getElementById('svModalText').textContent = text;
+      var ok = document.getElementById('svModalOk');
+      ok.textContent = okLabel;
+      modal.hidden = false;
+      ok.onclick = function () { modal.hidden = true; onOk(); };
+      document.getElementById('svModalCancel').onclick = function () { modal.hidden = true; };
+    }
+
+    document.getElementById('btnSettings').addEventListener('click', svOpen);
+    document.getElementById('svClose').addEventListener('click', function () { svClose(false); });
+    document.getElementById('svSave').addEventListener('click', svSave);
+
+    // -- Cycle de vie iCUE ------------------------------------------------------
+    function onIcueDataUpdated() {
+      applyStyles();
+      restartPolling();
+    }
+
+    function onIcueInitialized() {
+      onIcueDataUpdated();
+    }
+
+    // Retry avant de conclure "hors iCUE" -- ce widget n'utilise aucune plugin
+    // officielle donc un one-shot suffirait, mais le pattern retry ne coute rien
+    // et reste le standard recommande (references/lifecycle-and-plugins.md).
+    var bootAttempts = 0, BOOT_RETRY_MS = 100, BOOT_RETRY_MAX = 15;
+    function bootCheck() {
+      if (typeof iCUE_initialized !== 'undefined' && iCUE_initialized) { onIcueInitialized(); return; }
+      if (bootAttempts < BOOT_RETRY_MAX) { bootAttempts++; setTimeout(bootCheck, BOOT_RETRY_MS); return; }
+      onIcueDataUpdated(); // navigateur simple (dev/preview hors iCUE) -- valeurs par defaut
+    }
+    bootCheck();
+  </script>
+</body>
+</html>

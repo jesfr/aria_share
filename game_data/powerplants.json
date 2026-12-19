@@ -1,0 +1,1345 @@
+[
+  {
+    "key": "POWR_PyroOutpost",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_pyrooutpost.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": null,
+    "size": 0,
+    "grade": 1,
+    "class": null,
+    "power_generation": 10000,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 10000,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S04_Reclaimer_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s04_reclaimer_scitem.xml",
+    "name": "Main Powerplant",
+    "manufacturer": "AEGS",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "power_generation": 28,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 28,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_VNCL_S04_Mauler",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_vncl_s04_mauler.xml",
+    "name": "Mauler Power Plant",
+    "manufacturer": "VNCL",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "power_generation": 100,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 100,
+        "consumption_Coolant": 29.0
+      }
+    }
+  },
+  {
+    "key": "POWR_ORIG_S04_890J_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_orig_s04_890j_scitem.xml",
+    "name": "Stellate",
+    "manufacturer": "ORIG",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "power_generation": 27,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 27,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S04_Idris_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s04_idris_scitem.xml",
+    "name": "Main Powerplant",
+    "manufacturer": "AEGS",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "power_generation": 29,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 29,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_RSI_S04_Bengal_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_rsi_s04_bengal_scitem.xml",
+    "name": "Main Powerplant",
+    "manufacturer": "RSI",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "power_generation": 29,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 29,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_RSI_S04_Polaris_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_rsi_s04_polaris_scitem.xml",
+    "name": "Stellate",
+    "manufacturer": "RSI",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "power_generation": 27,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 27,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S01_DynaFlux_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s01_dynaflux_scitem.xml",
+    "name": "DynaFlux",
+    "manufacturer": "AMRS",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_ACOM_S01_LumaCore_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_acom_s01_lumacore_scitem.xml",
+    "name": "LumaCore",
+    "manufacturer": "ACOM",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_SASU_S01_WhiteRose_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_sasu_s01_whiterose_scitem.xml",
+    "name": "WhiteRose",
+    "manufacturer": "SASU",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "power_generation": 15,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 15,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S01_HyperGen_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s01_hypergen_scitem.xml",
+    "name": "HyperGen",
+    "manufacturer": "AMRS",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S01_PowerBolt_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s01_powerbolt_scitem.xml",
+    "name": "PowerBolt",
+    "manufacturer": "LPLT",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "power_generation": 14,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 14,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_ACOM_S01_StarHeart_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_acom_s01_starheart_scitem.xml",
+    "name": "StarHeart",
+    "manufacturer": "ACOM",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S01_Charger_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s01_charger_scitem.xml",
+    "name": "Charger",
+    "manufacturer": "AEGS",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S01_Quadracell_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s01_quadracell_scitem.xml",
+    "name": "QuadraCell",
+    "manufacturer": "AEGS",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "power_generation": 17,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 17,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S01_Endurance_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s01_endurance_scitem.xml",
+    "name": "Endurance",
+    "manufacturer": "JUST",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "power_generation": 15,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 15,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S01_OverDrive_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s01_overdrive_scitem.xml",
+    "name": "OverDrive",
+    "manufacturer": "AMRS",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S01_IonBurst_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s01_ionburst_scitem.xml",
+    "name": "IonBurst",
+    "manufacturer": "LPLT",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "power_generation": 14,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 14,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S01_FierellCascade_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s01_fierellcascade_scitem.xml",
+    "name": "Fierell Cascade",
+    "manufacturer": "AEGS",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S01_Regulus_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s01_regulus_scitem.xml",
+    "name": "Regulus",
+    "manufacturer": "AEGS",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_TYDT_S01_DeltaMax_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_tydt_s01_deltamax_scitem.xml",
+    "name": "DeltaMax",
+    "manufacturer": "TYDT",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "power_generation": 13,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 13,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S01_Fortitude_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s01_fortitude_scitem.xml",
+    "name": "Fortitude",
+    "manufacturer": "JUST",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "power_generation": 15,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 15,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S01_ZapJet_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s01_zapjet_scitem.xml",
+    "name": "ZapJet",
+    "manufacturer": "LPLT",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "power_generation": 14,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 14,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S01_Roughneck_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s01_roughneck_scitem.xml",
+    "name": "Roughneck",
+    "manufacturer": "JUST",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "power_generation": 15,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 15,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S01_JS300_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s01_js300_scitem.xml",
+    "name": "JS-300",
+    "manufacturer": "AMRS",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "power_generation": 17,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 17,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_TYDT_S01_SonicLite_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_tydt_s01_soniclite_scitem.xml",
+    "name": "SonicLite",
+    "manufacturer": "TYDT",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "power_generation": 13,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 13,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_ACOM_S01_SunFlare_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_acom_s01_sunflare_scitem.xml",
+    "name": "SunFlare",
+    "manufacturer": "ACOM",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_SASU_S01_MagnaBloom_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_sasu_s01_magnabloom_scitem.xml",
+    "name": "MagnaBloom",
+    "manufacturer": "SASU",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "power_generation": 14,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 14,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S01_Breton_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s01_breton_scitem.xml",
+    "name": "Breton",
+    "manufacturer": "JUST",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "power_generation": 16,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 16,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_TYDT_S01_Slipstream_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_tydt_s01_slipstream_scitem.xml",
+    "name": "Slipstream",
+    "manufacturer": "TYDT",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "power_generation": 14,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 14,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_SASU_S01_LightBlossom_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_sasu_s01_lightblossom_scitem.xml",
+    "name": "LightBlossom",
+    "manufacturer": "SASU",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "power_generation": 14,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 14,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S03_FullForcePro_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s03_fullforcepro_scitem.xml",
+    "name": "FullForce Pro",
+    "manufacturer": "LPLT",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "power_generation": 22,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 22,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S03_QuadracellMX_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s03_quadracellmx_scitem.xml",
+    "name": "QuadraCell MX",
+    "manufacturer": "AEGS",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "power_generation": 25,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 25,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S03_Centurion_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s03_centurion_scitem.xml",
+    "name": "Centurion",
+    "manufacturer": "AEGS",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "power_generation": 24,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 24,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S03_SuperDrive_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s03_superdrive_scitem.xml",
+    "name": "SuperDrive",
+    "manufacturer": "AMRS",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "power_generation": 24,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 24,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_SASU_S03_Celestial_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_sasu_s03_celestial_scitem.xml",
+    "name": "Celestial",
+    "manufacturer": "SASU",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "power_generation": 22,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 22,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S03_SmartGen_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s03_smartgen_scitem.xml",
+    "name": "SmartGen",
+    "manufacturer": "AMRS",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "power_generation": 24,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 24,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S03_Fulgur_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s03_fulgur_scitem.xml",
+    "name": "Fulgur",
+    "manufacturer": "AEGS",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "power_generation": 24,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 24,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_SASU_S03_TigerLilly_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_sasu_s03_tigerlilly_scitem.xml",
+    "name": "TigerLilly",
+    "manufacturer": "SASU",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "power_generation": 23,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 23,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S03_Reliance_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s03_reliance_scitem.xml",
+    "name": "Reliance",
+    "manufacturer": "JUST",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "power_generation": 23,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 23,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S03_JS500_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s03_js500_scitem.xml",
+    "name": "JS-500",
+    "manufacturer": "AMRS",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "power_generation": 25,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 25,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S03_Drassik_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s03_drassik_scitem.xml",
+    "name": "Drassik",
+    "manufacturer": "AEGS",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "power_generation": 24,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 24,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S03_Durango_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s03_durango_scitem.xml",
+    "name": "Durango",
+    "manufacturer": "JUST",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "power_generation": 24,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 24,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S03_MegaFlux_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s03_megaflux_scitem.xml",
+    "name": "MegaFlux",
+    "manufacturer": "AMRS",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "power_generation": 24,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 24,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S03_SparkJetPro_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s03_sparkjetpro_scitem.xml",
+    "name": "SparkJet Pro",
+    "manufacturer": "LPLT",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "power_generation": 22,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 22,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_SASU_S03_NewDawn_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_sasu_s03_newdawn_scitem.xml",
+    "name": "NewDawn",
+    "manufacturer": "SASU",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "power_generation": 22,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 22,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S03_Ginzel_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s03_ginzel_scitem.xml",
+    "name": "Ginzel",
+    "manufacturer": "JUST",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "power_generation": 23,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 23,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S03_IonSurgePro_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s03_ionsurgepro_scitem.xml",
+    "name": "IonSurge Pro",
+    "manufacturer": "LPLT",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "power_generation": 22,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 22,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S02_QuadracellMT_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s02_quadracellmt_scitem.xml",
+    "name": "QuadraCell MT",
+    "manufacturer": "AEGS",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "power_generation": 21,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 21,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_TYDT_S02_Eclipse_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_tydt_s02_eclipse_scitem.xml",
+    "name": "Eclipse",
+    "manufacturer": "TYDT",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "power_generation": 18,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 18,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S02_IonSurge_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s02_ionsurge_scitem.xml",
+    "name": "IonSurge",
+    "manufacturer": "LPLT",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "power_generation": 18,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 18,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S02_SparkJet_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s02_sparkjet_scitem.xml",
+    "name": "SparkJet",
+    "manufacturer": "LPLT",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "power_generation": 18,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 18,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S02_TurboDrive_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s02_turbodrive_scitem.xml",
+    "name": "TurboDrive",
+    "manufacturer": "AMRS",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_SASU_S02_Lotus_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_sasu_s02_lotus_scitem.xml",
+    "name": "Lotus",
+    "manufacturer": "SASU",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "power_generation": 19,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 19,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_ACOM_S02_LuxCore_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_acom_s02_luxcore_scitem.xml",
+    "name": "LuxCore",
+    "manufacturer": "ACOM",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_TYDT_S02_GammaMax_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_tydt_s02_gammamax_scitem.xml",
+    "name": "GammaMax",
+    "manufacturer": "TYDT",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "power_generation": 17,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 17,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S02_Genoa_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s02_genoa_scitem.xml",
+    "name": "Genoa",
+    "manufacturer": "JUST",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S02_JS400_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s02_js400_scitem.xml",
+    "name": "JS-400",
+    "manufacturer": "AMRS",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "power_generation": 21,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 21,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_SASU_S02_DayBreak_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_sasu_s02_daybreak_scitem.xml",
+    "name": "DayBreak",
+    "manufacturer": "SASU",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "power_generation": 18,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 18,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S02_Sedulity_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s02_sedulity_scitem.xml",
+    "name": "Sedulity",
+    "manufacturer": "JUST",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "power_generation": 19,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 19,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_ACOM_S02_SolarFlare_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_acom_s02_solarflare_scitem.xml",
+    "name": "SolarFlare",
+    "manufacturer": "ACOM",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_SASU_S02_Radiance_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_sasu_s02_radiance_scitem.xml",
+    "name": "Radiance",
+    "manufacturer": "SASU",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "power_generation": 18,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 18,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S02_Trommel_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s02_trommel_scitem.xml",
+    "name": "Trommel",
+    "manufacturer": "JUST",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "power_generation": 19,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 19,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S02_ExoGen_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s02_exogen_scitem.xml",
+    "name": "ExoGen",
+    "manufacturer": "AMRS",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_TYDT_S02_Cirrus_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_tydt_s02_cirrus_scitem.xml",
+    "name": "Cirrus",
+    "manufacturer": "TYDT",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "power_generation": 17,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 17,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S02_Bolide_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s02_bolide_scitem.xml",
+    "name": "Bolide",
+    "manufacturer": "AEGS",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_ACOM_S02_StarBurn_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_acom_s02_starburn_scitem.xml",
+    "name": "StarBurn",
+    "manufacturer": "ACOM",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S02_FullForce_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s02_fullforce_scitem.xml",
+    "name": "FullForce",
+    "manufacturer": "LPLT",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "power_generation": 18,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 18,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S02_Diligence_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s02_diligence_scitem.xml",
+    "name": "Diligence",
+    "manufacturer": "JUST",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "power_generation": 19,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 19,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S02_Vortex_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s02_vortex_scitem.xml",
+    "name": "Vortex",
+    "manufacturer": "AEGS",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AEGS_S02_Maelstrom_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_aegs_s02_maelstrom_scitem.xml",
+    "name": "Maelstrom",
+    "manufacturer": "AEGS",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_AMRS_S02_UltraFlux_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_amrs_s02_ultraflux_scitem.xml",
+    "name": "UltraFlux",
+    "manufacturer": "AMRS",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "power_generation": 20,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 20,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S00_IonWave_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s00_ionwave_scitem.xml",
+    "name": "IonWave",
+    "manufacturer": "LPLT",
+    "size": 0,
+    "grade": 2,
+    "class": null,
+    "power_generation": 10,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 10,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S00_Jennet_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s00_jennet_scitem.xml",
+    "name": "Jennet",
+    "manufacturer": "JUST",
+    "size": 0,
+    "grade": 4,
+    "class": null,
+    "power_generation": 11,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 11,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S00_DuraJet_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s00_durajet_scitem.xml",
+    "name": "DuraJet",
+    "manufacturer": "LPLT",
+    "size": 0,
+    "grade": 4,
+    "class": null,
+    "power_generation": 10,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 10,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S00_Radix_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s00_radix_scitem.xml",
+    "name": "Radix",
+    "manufacturer": "LPLT",
+    "size": 0,
+    "grade": 3,
+    "class": null,
+    "power_generation": 10,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 10,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S00_SteadFast_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s00_steadfast_scitem.xml",
+    "name": "Steadfast",
+    "manufacturer": "JUST",
+    "size": 0,
+    "grade": 3,
+    "class": null,
+    "power_generation": 11,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 11,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_JUST_S00_Defiant_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_just_s00_defiant_scitem.xml",
+    "name": "Defiant",
+    "manufacturer": "JUST",
+    "size": 0,
+    "grade": 2,
+    "class": null,
+    "power_generation": 11,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 11,
+        "consumption_Coolant": 0.0
+      }
+    }
+  },
+  {
+    "key": "POWR_LPLT_S00_Radix_SCItem_SM_TE",
+    "path": "libs/foundry/records/entities/scitem/ships/powerplant/powr_lplt_s00_radix_scitem_sm_te.xml",
+    "name": "Radix",
+    "manufacturer": "LPLT",
+    "size": 0,
+    "grade": 3,
+    "class": null,
+    "power_generation": 10,
+    "power_consumption": null,
+    "states": {
+      "Online": {
+        "generation_Power": 10,
+        "consumption_Coolant": 0.0
+      }
+    }
+  }
+]

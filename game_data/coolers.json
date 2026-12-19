@@ -1,0 +1,1294 @@
+[
+  {
+    "key": "COOL_AEGS_S01_Polar_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s01_polar_scitem.xml",
+    "name": "Polar",
+    "manufacturer": "AEGS",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S01_UltraFlow_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s01_ultraflow_scitem.xml",
+    "name": "Ultra-Flow",
+    "manufacturer": "JUST",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S01_Hydrocel_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s01_hydrocel_scitem.xml",
+    "name": "Hydrocel",
+    "manufacturer": "JUST",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 29.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 29.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_TYDT_S01_VaporBlock_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_tydt_s01_vaporblock_scitem.xml",
+    "name": "VaporBlock",
+    "manufacturer": "TYDT",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 22.0,
+    "power_consumption": 1,
+    "states": {
+      "Online": {
+        "generation_Coolant": 22.0,
+        "consumption_Power": 1
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S01_Bracer_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s01_bracer_scitem.xml",
+    "name": "Bracer",
+    "manufacturer": "AEGS",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_TYDT_S01_HeatSafe_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_tydt_s01_heatsafe_scitem.xml",
+    "name": "HeatSafe",
+    "manufacturer": "TYDT",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 22.0,
+    "power_consumption": 1,
+    "states": {
+      "Online": {
+        "generation_Coolant": 22.0,
+        "consumption_Power": 1
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S01_Gelid_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s01_gelid_scitem.xml",
+    "name": "Gelid",
+    "manufacturer": "WCPR",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 29.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 29.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_LPLT_S01_BlastChill_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_lplt_s01_blastchill_scitem.xml",
+    "name": "BlastChill",
+    "manufacturer": "LPLT",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 23.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 23.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S01_Glacier_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s01_glacier_scitem.xml",
+    "name": "Glacier",
+    "manufacturer": "AEGS",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 38.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 38.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_LPLT_S01_FlashFreeze_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_lplt_s01_flashfreeze_scitem.xml",
+    "name": "FlashFreeze",
+    "manufacturer": "LPLT",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 26.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 26.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S01_CryoStar_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s01_cryostar_scitem.xml",
+    "name": "Cryo-Star",
+    "manufacturer": "JSPN",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 26.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 26.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_ACOM_S01_ZeroRush_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_acom_s01_zerorush_scitem.xml",
+    "name": "ZeroRush",
+    "manufacturer": "ACOM",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S01_WinterStar_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s01_winterstar_scitem.xml",
+    "name": "Winter-Star",
+    "manufacturer": "JSPN",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 23.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 23.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_ACOM_S01_IcePlunge_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_acom_s01_iceplunge_scitem.xml",
+    "name": "IcePlunge",
+    "manufacturer": "ACOM",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S01_Thermax_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s01_thermax_scitem.xml",
+    "name": "Thermax",
+    "manufacturer": "JUST",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 32.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 32.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S01_EcoFlow_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s01_ecoflow_scitem.xml",
+    "name": "Eco-Flow",
+    "manufacturer": "JUST",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 32.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 32.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S01_Endo_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s01_endo_scitem.xml",
+    "name": "Endo",
+    "manufacturer": "WCPR",
+    "size": 1,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 26.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 26.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_LPLT_S01_ArcticStorm_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_lplt_s01_arcticstorm_scitem.xml",
+    "name": "ArcticStorm",
+    "manufacturer": "LPLT",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 26.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 26.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S01_Tundra_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s01_tundra_scitem.xml",
+    "name": "Tundra",
+    "manufacturer": "AEGS",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 32.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 32.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S01_Berian_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s01_berian_scitem.xml",
+    "name": "Berian",
+    "manufacturer": "WCPR",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 26.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 26.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_ACOM_S01_QuickCool_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_acom_s01_quickcool_scitem.xml",
+    "name": "QuikCool",
+    "manufacturer": "ACOM",
+    "size": 1,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 32.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 32.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S01_FrostStar_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s01_froststar_scitem.xml",
+    "name": "Frost-Star",
+    "manufacturer": "JSPN",
+    "size": 1,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 26.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 26.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_TYDT_S01_SnowBlind_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_tydt_s01_snowblind_scitem.xml",
+    "name": "SnowBlind",
+    "manufacturer": "TYDT",
+    "size": 1,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 24.0,
+    "power_consumption": 1,
+    "states": {
+      "Online": {
+        "generation_Coolant": 24.0,
+        "consumption_Power": 1
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S00_CryoStarSL_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s00_cryostarsl_scitem.xml",
+    "name": "Cryo-Star SL",
+    "manufacturer": "JSPN",
+    "size": 0,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 16.0,
+    "power_consumption": 1,
+    "states": {
+      "Online": {
+        "generation_Coolant": 16.0,
+        "consumption_Power": 1
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S00_WinterStarSL_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s00_winterstarsl_scitem.xml",
+    "name": "Winter-Star SL",
+    "manufacturer": "JSPN",
+    "size": 0,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 14.0,
+    "power_consumption": 1,
+    "states": {
+      "Online": {
+        "generation_Coolant": 14.0,
+        "consumption_Power": 1
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S00_Tepilo_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s00_tepilo_scitem.xml",
+    "name": "Tepilo",
+    "manufacturer": "WCPR",
+    "size": 0,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 17.0,
+    "power_consumption": 1,
+    "states": {
+      "Online": {
+        "generation_Coolant": 17.0,
+        "consumption_Power": 1
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S00_FrostStarSL_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s00_froststarsl_scitem.xml",
+    "name": "Frost-Star SL",
+    "manufacturer": "JSPN",
+    "size": 0,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 16.0,
+    "power_consumption": 1,
+    "states": {
+      "Online": {
+        "generation_Coolant": 16.0,
+        "consumption_Power": 1
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S00_Fridan_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s00_fridan_scitem.xml",
+    "name": "Fridan",
+    "manufacturer": "WCPR",
+    "size": 0,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 16.0,
+    "power_consumption": 1,
+    "states": {
+      "Online": {
+        "generation_Coolant": 16.0,
+        "consumption_Power": 1
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S00_Kelvid_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s00_kelvid_scitem.xml",
+    "name": "Kelvid",
+    "manufacturer": "WCPR",
+    "size": 0,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 16.0,
+    "power_consumption": 1,
+    "states": {
+      "Online": {
+        "generation_Coolant": 16.0,
+        "consumption_Power": 1
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S03_Galinstan_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s03_galinstan_scitem.xml",
+    "name": "Galinstan",
+    "manufacturer": "AEGS",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 50.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 50.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S03_ChillMax_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s03_chillmax_scitem.xml",
+    "name": "Chill-Max",
+    "manufacturer": "JUST",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 58.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 58.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S03_Tempest_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s03_tempest_scitem.xml",
+    "name": "Tempest",
+    "manufacturer": "AEGS",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 56.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 56.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S03_Kragen_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s03_kragen_scitem.xml",
+    "name": "Kragen",
+    "manufacturer": "WCPR",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 49.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 49.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S03_Draug_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s03_draug_scitem.xml",
+    "name": "Draug",
+    "manufacturer": "WCPR",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 49.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 49.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_LPLT_S03_FrostBite_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_lplt_s03_frostbite_scitem.xml",
+    "name": "FrostBite",
+    "manufacturer": "LPLT",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 45.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 45.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S03_CryoStarXL_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s03_cryostarxl_scitem.xml",
+    "name": "Cryo-Star XL",
+    "manufacturer": "JSPN",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 45.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 45.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S03_Blizzard_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s03_blizzard_scitem.xml",
+    "name": "Blizzard",
+    "manufacturer": "AEGS",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 60.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 60.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S03_FrostStarXL_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s03_froststarxl_scitem.xml",
+    "name": "Frost-Star XL",
+    "manufacturer": "JSPN",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 45.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 45.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_LPLT_S03_FrostBurn_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_lplt_s03_frostburn_scitem.xml",
+    "name": "FrostBurn",
+    "manufacturer": "LPLT",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 45.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 45.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S03_Hydropulse_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s03_hydropulse_scitem.xml",
+    "name": "Hydropulse",
+    "manufacturer": "JUST",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 48.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 48.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_LPLT_S03_ColdSurge_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_lplt_s03_coldsurge_scitem.xml",
+    "name": "ColdSurge",
+    "manufacturer": "LPLT",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 41.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 41.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S03_Mercury_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s03_mercury_scitem.xml",
+    "name": "Mercury",
+    "manufacturer": "AEGS",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 56.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 56.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S03_ThermalCore_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s03_thermalcore_scitem.xml",
+    "name": "ThermalCore",
+    "manufacturer": "JUST",
+    "size": 3,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 52.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 52.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S03_WinterStarXL_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s03_winterstarxl_scitem.xml",
+    "name": "Winter-Star XL",
+    "manufacturer": "JSPN",
+    "size": 3,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 41.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 41.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S03_Elsen_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s03_elsen_scitem.xml",
+    "name": "Elsen",
+    "manufacturer": "AEGS",
+    "size": 3,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 49.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 49.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S03_IceFlush_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s03_iceflush_scitem.xml",
+    "name": "Ice-Flush",
+    "manufacturer": "JUST",
+    "size": 3,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 52.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 52.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_ACOM_S02_RapidCool_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_acom_s02_rapidcool_scitem.xml",
+    "name": "RapidCool",
+    "manufacturer": "ACOM",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 43.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 43.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_TYDT_S02_NightFall_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_tydt_s02_nightfall_scitem.xml",
+    "name": "NightFall",
+    "manufacturer": "TYDT",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_TYDT_S02_HeatSink_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_tydt_s02_heatsink_scitem.xml",
+    "name": "HeatSink",
+    "manufacturer": "TYDT",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 32.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 32.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_TYDT_S02_IceBox_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_tydt_s02_icebox_scitem.xml",
+    "name": "IceBox",
+    "manufacturer": "TYDT",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 32.0,
+    "power_consumption": 2,
+    "states": {
+      "Online": {
+        "generation_Coolant": 32.0,
+        "consumption_Power": 2
+      }
+    }
+  },
+  {
+    "key": "COOL_ACOM_S02_IceDive_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_acom_s02_icedive_scitem.xml",
+    "name": "IceDive",
+    "manufacturer": "ACOM",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 46.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 46.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_ACOM_S02_AbsoluteZero_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_acom_s02_absolutezero_scitem.xml",
+    "name": "AbsoluteZero",
+    "manufacturer": "ACOM",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 46.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 46.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S02_Arctic_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s02_arctic_scitem.xml",
+    "name": "Arctic",
+    "manufacturer": "AEGS",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 46.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 46.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S02_Graupel_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s02_graupel_scitem.xml",
+    "name": "Graupel",
+    "manufacturer": "WCPR",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S02_CryoStarEX_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s02_cryostarex_scitem.xml",
+    "name": "Cryo-Star EX",
+    "manufacturer": "JSPN",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S02_WinterStarEX_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s02_winterstarex_scitem.xml",
+    "name": "Winter-Star EX",
+    "manufacturer": "JSPN",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 32.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 32.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_LPLT_S02_WhiteOut_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_lplt_s02_whiteout_scitem.xml",
+    "name": "WhiteOut",
+    "manufacturer": "LPLT",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 32.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 32.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S02_Snowpack_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s02_snowpack_scitem.xml",
+    "name": "Snowpack",
+    "manufacturer": "JUST",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 46.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 46.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_LPLT_S02_FullFrost_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_lplt_s02_fullfrost_scitem.xml",
+    "name": "FullFrost",
+    "manufacturer": "LPLT",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S02_Hydrojet_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s02_hydrojet_scitem.xml",
+    "name": "HydroJet",
+    "manufacturer": "JUST",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 38.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 38.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S02_CoolCore_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s02_coolcore_scitem.xml",
+    "name": "CoolCore",
+    "manufacturer": "JUST",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 41.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 41.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S02_Aufeis_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s02_aufeis_scitem.xml",
+    "name": "Aufeis",
+    "manufacturer": "WCPR",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 39.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 39.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S02_Permafrost_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s02_permafrost_scitem.xml",
+    "name": "Permafrost",
+    "manufacturer": "AEGS",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 46.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 46.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_JSPN_S02_FrostStarEX_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_jspn_s02_froststarex_scitem.xml",
+    "name": "Frost-Star EX",
+    "manufacturer": "JSPN",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S02_Avalanche_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s02_avalanche_scitem.xml",
+    "name": "Avalanche",
+    "manufacturer": "AEGS",
+    "size": 2,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 50.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 50.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S02_Boreal_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s02_boreal_scitem.xml",
+    "name": "Boreal",
+    "manufacturer": "AEGS",
+    "size": 2,
+    "grade": 4,
+    "class": null,
+    "coolant_generation": 41.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 41.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_LPLT_S02_ColdSnap_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_lplt_s02_coldsnap_scitem.xml",
+    "name": "ColdSnap",
+    "manufacturer": "LPLT",
+    "size": 2,
+    "grade": 3,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_WCPR_S02_Taiga_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_wcpr_s02_taiga_scitem.xml",
+    "name": "Taiga",
+    "manufacturer": "WCPR",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 34.0,
+    "power_consumption": 3,
+    "states": {
+      "Online": {
+        "generation_Coolant": 34.0,
+        "consumption_Power": 3
+      }
+    }
+  },
+  {
+    "key": "COOL_JUST_S02_Snowfall_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_just_s02_snowfall_scitem.xml",
+    "name": "Snowfall",
+    "manufacturer": "JUST",
+    "size": 2,
+    "grade": 2,
+    "class": null,
+    "coolant_generation": 41.0,
+    "power_consumption": 4,
+    "states": {
+      "Online": {
+        "generation_Coolant": 41.0,
+        "consumption_Power": 4
+      }
+    }
+  },
+  {
+    "key": "COOL_RSI_S04_Bengal_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_rsi_s04_bengal_scitem.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": null,
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 72.0,
+    "power_consumption": 6,
+    "states": {
+      "Online": {
+        "generation_Coolant": 72.0,
+        "consumption_Power": 6
+      }
+    }
+  },
+  {
+    "key": "COOL_VNCL_S04_Mauler",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_vncl_s04_mauler.xml",
+    "name": "Mauler Cooler",
+    "manufacturer": null,
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 100.0,
+    "power_consumption": 6,
+    "states": {
+      "Online": {
+        "generation_Coolant": 100.0,
+        "consumption_Power": 6
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S04_Idris_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s04_idris_scitem.xml",
+    "name": "Exotherm",
+    "manufacturer": null,
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 102.0,
+    "power_consumption": 6,
+    "states": {
+      "Online": {
+        "generation_Coolant": 102.0,
+        "consumption_Power": 6
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S04_Reclaimer",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s04_reclaimer.xml",
+    "name": "Algid",
+    "manufacturer": null,
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 69.0,
+    "power_consumption": 6,
+    "states": {
+      "Online": {
+        "generation_Coolant": 69.0,
+        "consumption_Power": 6
+      }
+    }
+  },
+  {
+    "key": "COOL_ORIG_S04_890J_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_orig_s04_890j_scitem.xml",
+    "name": "Serac",
+    "manufacturer": null,
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 65.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 65.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_RSI_S04_Polaris_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_rsi_s04_polaris_scitem.xml",
+    "name": "Serac",
+    "manufacturer": "RSI",
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 65.0,
+    "power_consumption": 5,
+    "states": {
+      "Online": {
+        "generation_Coolant": 65.0,
+        "consumption_Power": 5
+      }
+    }
+  },
+  {
+    "key": "COOL_AEGS_S04_Javelin_SCItem",
+    "path": "libs/foundry/records/entities/scitem/ships/cooler/cool_aegs_s04_javelin_scitem.xml",
+    "name": "<= PLACEHOLDER =>",
+    "manufacturer": null,
+    "size": 4,
+    "grade": 1,
+    "class": null,
+    "coolant_generation": 74.0,
+    "power_consumption": 6,
+    "states": {
+      "Online": {
+        "generation_Coolant": 74.0,
+        "consumption_Power": 6
+      }
+    }
+  }
+]

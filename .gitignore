@@ -1,0 +1,39 @@
+# Secrets — ne jamais committer
+.env
+
+# Données personnelles et locales
+config.json
+memory.md
+sc_bindings.json
+sc_keywords.json
+profile.json
+/data/
+/exports/
+/images/
+*.icuewidget
+
+# Logs et fichiers temporaires
+*.wav
+*.mp3
+ARIA_DEBUG_OUTPUT.txt
+tools/hud_learning_snapshot.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.suo
+
+# Claude Code
+.claude/settings.local.json
