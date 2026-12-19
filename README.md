@@ -28,7 +28,6 @@ Tout se règle dans **Paramètres > IA et clés**. Sans aucune clé, la reconnai
 
 - **Widget Corsair Xeneon Edge d'ARIA** (`xeneon_widget/`).
 - **[CLAVIS](clavis/README.md)** : affiche à quoi sert chaque bouton de ton HOTAS, à l'écran et sur le Xeneon Edge.
-- **Plugin StreamDock** : voir [streamdock/README.md](streamdock/README.md).
 
 L'installateur fabrique les fichiers `.icuewidget` à importer dans iCUE.
 

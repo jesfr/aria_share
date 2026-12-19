@@ -22,4 +22,3 @@ kokoro          # voix locale : obligatoire pour lire les alertes de télémétr
 #               # + voix : python -m piper.download_voices fr_FR-siwis-medium, puis deplacer
 #               # fr_FR-siwis-medium.onnx(.json) dans config.data_dir()/piper_voices/
 faster-whisper  # voix -> texte sur ce PC (sans clé)
-websocket-client  # plugin StreamDock

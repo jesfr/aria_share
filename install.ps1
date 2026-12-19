@@ -1,7 +1,7 @@
 ﻿# Installation d'ARIA Share. Lancée par INSTALLER.bat ; on peut la relancer sans risque.
 param(
     [switch]$Clavis,        # installe aussi CLAVIS
-    [switch]$SansQuestion   # aucune question, ni raccourci, ni plugin (essais)
+    [switch]$SansQuestion   # aucune question ni raccourci (essais)
 )
 
 $racine = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -95,10 +95,6 @@ if ($avecClavis) {
         Write-Host "CLAVIS n'a pas pu être installé ; ARIA, lui, est prêt." -ForegroundColor Yellow
         $avecClavis = $false
     }
-}
-
-if ((Test-Path "$env:APPDATA\HotSpot\StreamDock") -and (Test-Oui "StreamDock trouvé. Installer le plugin ARIA Share ?")) {
-    & $venvPython "$racine\streamdock\install.py"
 }
 
 Write-Etape "5/5  Raccourcis"
