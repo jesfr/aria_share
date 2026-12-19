@@ -40,7 +40,7 @@ from urllib.parse import urlparse, parse_qs
 
 _log = logging.getLogger("xeneon_bridge")
 
-DEFAULT_PORT = 8765
+DEFAULT_PORT = 8865
 
 _server: Optional[ThreadingHTTPServer] = None
 _thread: Optional[threading.Thread] = None

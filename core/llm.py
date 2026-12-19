@@ -1,16 +1,18 @@
 """
-Point d'entrée unique API Anthropic : client partagé, registre des modèles,
-usage systématiquement comptabilisé par source.
+Point d'entrée unique vers l'IA choisie (core/providers.py) : client partagé,
+modèles, usage systématiquement comptabilisé par source.
 
 Sources : chat | screen_parser (hud_vision, multi_alert, learning : v1)
 """
 import logging
+import os
 import time
 
 import anthropic
 from dotenv import load_dotenv
 
-from core import usage
+from core import providers, usage
+from core.llm_openai import LLMError, OpenAIClient
 
 load_dotenv()
 
@@ -24,14 +26,60 @@ MODEL_ANALYZE         = "claude-sonnet-4-6"           # analyze_zone (batch)
 MODEL_DEEP            = "claude-opus-4-8"             # analyze_zone_deep (batch)
 
 _client = None
+_client_for = None   # réglages avec lesquels _client a été créé
 
 
-def client() -> anthropic.Anthropic:
-    """Client partagé unique (créé au premier usage)."""
-    global _client
-    if _client is None:
-        _client = anthropic.Anthropic()
+def make_client(p: providers.Provider, key: str = "", url: str = ""):
+    """Client d'un service donné ; l'interface est celle d'anthropic.Anthropic."""
+    if p.id == "anthropic":
+        return anthropic.Anthropic(api_key=key or None)
+    return OpenAIClient(url or p.base_url, key, fallback=p.fallback, max_tokens_field=p.max_tokens_field)
+
+
+def client():
+    """Client partagé, recréé quand le service, l'adresse ou la clé changent."""
+    global _client, _client_for
+    p = providers.current()
+    key = os.environ.get(p.key_env, "") if p.key_env else ""
+    url = providers.base_url()
+    wanted = (p.id, url, key)
+    if _client is None or _client_for != wanted:
+        if p.key_env and not key and p.id != "custom":
+            raise LLMError("Pas de clé pour l'IA. Ouvre les Paramètres, page IA et clés. "
+                           "Les commandes vocales marchent sans clé.", 401)
+        _client, _client_for = make_client(p, key, url), wanted
     return _client
+
+
+def chat_model() -> str:
+    return providers.chat_model()
+
+
+def vision_model() -> str:
+    return providers.vision_model()
+
+
+def vision_fallback_model() -> str:
+    """Modèle plus précis pour relire une capture restée vide (Claude seulement)."""
+    return MODEL_VISION_FALLBACK if providers.current_id() == "anthropic" else providers.vision_model()
+
+
+def test_connection(provider_id: str, key: str, model: str, url: str) -> str:
+    """Envoie une phrase au service choisi. Retourne un texte pour l'utilisateur."""
+    p = providers.PROVIDERS[provider_id]
+    if p.key_env and not key and p.id != "custom":
+        return "✕ Colle d'abord la clé."
+    try:
+        t0 = time.time()
+        make_client(p, key, url).messages.create(
+            model=model or p.chat, max_tokens=16, messages=[{"role": "user", "content": "Réponds : OK"}])
+        return f"✓ L'IA répond ({time.time() - t0:.1f} s)."
+    except LLMError as e:
+        return f"✕ {e.user_message}"
+    except anthropic.AuthenticationError:
+        return "✕ Clé refusée par Anthropic."
+    except Exception as e:
+        return f"✕ Échec : {type(e).__name__}."
 
 
 def _record(source: str, model, resp, batch: bool = False):

@@ -341,7 +341,7 @@ def test_notice_page_describes_v2(dlg, qapp):
     assert {"telemetrie", "alertes", "questions", "limites", "prix", "projet"} <= set(anchors)
     text = " ".join(f"{title} {intro} " + " ".join(f"{n} {x}" for n, x in entries)
                     for _, title, intro, entries in SECTIONS)
-    for expected in ("Game Telemetry", "mode NAV", "munitions des armes", "Claude ne reçoit jamais",
+    for expected in ("Game Telemetry", "mode NAV", "munitions des armes", "L'IA ne reçoit jamais",
                      "non officiel", "captures d'écran"):
         assert expected in text, expected
     for gone in ("apprentissage", "Pipette", "OCR"):

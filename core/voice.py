@@ -13,6 +13,7 @@ import edge_tts
 import pygame
 import soundfile as sf
 from groq import Groq
+from core import config
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -158,11 +159,43 @@ def _is_hallucination(text: str) -> bool:
 
 GROQ_STT_MODEL = "whisper-large-v3"
 
+# Vocabulaire du jeu donne a Whisper pour qu'il l'ecrive correctement
+STT_VOCABULARY = (
+    "Star Citizen, vaisseau, aUEC, UEC, quantum drive, QD, mobiGlas, SCU, "
+    "Cutlass Black, Freelancer, Caterpillar, Constellation Taurus, RAFT, Hull C, "
+    "Avenger Titan, Aurora MR, Hammerhead, Carrack, Reclaimer, Prospector, "
+    "Hurston, Lorville, ArcCorp, Area18, microTech, New Babbage, Crusader, "
+    "Orison, Stanton, Pyro, Nyx, Levski, Port Tressler, Seraphim Station, "
+    "commodité, mining, raffinage, trading, bounty, PvP, multicrew, armure, "
+    "composant, bouclier, réacteur, moteur quantique, postcombustion, afterburner, "
+    "amarrage, docking, VTOL, éjection, vision nocturne, ping, scanner, MFD"
+)
+
+
+def use_groq_stt() -> bool:
+    """Groq si une cle est presente et que le reglage ne force pas ce PC."""
+    if config.load().get("stt_engine", "auto") == "local":
+        return False
+    return bool(os.environ.get("GROQ_API_KEY"))
+
 
 def transcribe(audio: np.ndarray, sample_rate: int = 16000) -> str:
+    """Voix -> texte : Groq si possible, sinon (ou si Groq echoue) sur ce PC."""
     if audio is None or len(audio) == 0:
         return ""
+    if use_groq_stt():
+        try:
+            return _transcribe_groq(audio, sample_rate)
+        except Exception as e:
+            _log.warning(f"Groq indisponible ({type(e).__name__}) : transcription sur ce PC")
+    text = transcribe_local(audio, sample_rate)
+    if _is_hallucination(text):
+        _log.info(f"Transcription ignoree (hallucination Whisper connue): '{text}'")
+        return ""
+    return text
 
+
+def _transcribe_groq(audio: np.ndarray, sample_rate: int) -> str:
     wav_bytes = _numpy_to_wav_bytes(audio, sample_rate)
 
     client = _get_groq()
@@ -171,16 +204,7 @@ def transcribe(audio: np.ndarray, sample_rate: int = 16000) -> str:
         model=GROQ_STT_MODEL,
         language="fr",
         response_format="text",
-        prompt=(
-            "Star Citizen, vaisseau, aUEC, UEC, quantum drive, QD, mobiGlas, SCU, "
-            "Cutlass Black, Freelancer, Caterpillar, Constellation Taurus, RAFT, Hull C, "
-            "Avenger Titan, Aurora MR, Hammerhead, Carrack, Reclaimer, Prospector, "
-            "Hurston, Lorville, ArcCorp, Area18, microTech, New Babbage, Crusader, "
-            "Orison, Stanton, Pyro, Nyx, Levski, Port Tressler, Seraphim Station, "
-            "commodité, mining, raffinage, trading, bounty, PvP, multicrew, armure, "
-            "composant, bouclier, réacteur, moteur quantique, postcombustion, afterburner, "
-            "amarrage, docking, VTOL, éjection, vision nocturne, ping, scanner, MFD"
-        )
+        prompt=STT_VOCABULARY,
     )
     # Facture par Groq des que la requete aboutit, y compris quand le texte est
     # ensuite ecarte (hallucination) -- comptabilise avant le filtre.
@@ -214,14 +238,16 @@ def transcribe(audio: np.ndarray, sample_rate: int = 16000) -> str:
 # matcher, ce qui retombe silencieusement sur Groq sans aucun risque
 # d'action incorrecte.
 _whisper_local_model = None
-_WHISPER_LOCAL_SIZE = "base"
+_whisper_local_lock = threading.Lock()
 
 
 def _get_local_whisper():
     global _whisper_local_model
-    if _whisper_local_model is None:
-        from faster_whisper import WhisperModel
-        _whisper_local_model = WhisperModel(_WHISPER_LOCAL_SIZE, device="cpu", compute_type="int8")
+    with _whisper_local_lock:   # le prechargement et la premiere phrase se croisent
+        if _whisper_local_model is None:
+            from faster_whisper import WhisperModel
+            size = config.load().get("local_whisper_model") or "small"
+            _whisper_local_model = WhisperModel(size, device="cpu", compute_type="int8")
     return _whisper_local_model
 
 
@@ -249,7 +275,8 @@ def transcribe_local(audio: np.ndarray, sample_rate: int = 16000) -> str:
     if audio is None or len(audio) == 0:
         return ""
     model = _get_local_whisper()
-    segments, _info = model.transcribe(audio, language="fr", beam_size=1)
+    segments, _info = model.transcribe(audio, language="fr", beam_size=1, vad_filter=True,
+                                       initial_prompt=STT_VOCABULARY)
     return " ".join(s.text for s in segments).strip()
 
 
@@ -285,6 +312,8 @@ async def transcribe_racing(audio: np.ndarray, sample_rate: int = 16000) -> str:
     attend/retourne Groq comme avant -- comportement historique inchange
     dans tous les cas ou le pre-filtre n'aide pas.
     """
+    if not use_groq_stt():   # tout se fait deja sur ce PC : pas de course
+        return await asyncio.to_thread(transcribe, audio, sample_rate)
     groq_task  = asyncio.ensure_future(asyncio.to_thread(transcribe, audio, sample_rate))
     local_task = asyncio.ensure_future(asyncio.to_thread(try_local_fastpath, audio, sample_rate))
     try:
@@ -331,7 +360,7 @@ def _get_kokoro():
             with warnings.catch_warnings():
                 warnings.simplefilter("ignore")
                 from kokoro import KPipeline
-                _kokoro = KPipeline(lang_code='f')
+                _kokoro = KPipeline(lang_code='f', repo_id='hexgrad/Kokoro-82M')
         finally:
             if _fake_stderr:
                 sys.stderr.close()

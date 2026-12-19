@@ -41,7 +41,7 @@ def test_overlay_status_reports_ship():
 def test_icuewidget_archive_contains_ships(tmp_path, monkeypatch):
     # L'archive n'est pas versionnée : le test la fabrique, hors du projet
     import package_widget
-    monkeypatch.setattr(package_widget, "OUTPUT_FILE", tmp_path / "aria-dashboard.icuewidget")
+    monkeypatch.setattr(package_widget, "OUTPUT_FILE", tmp_path / "aria-share.icuewidget")
     widget_zip = package_widget.build_icuewidget()
 
     with zipfile.ZipFile(widget_zip, "r") as zf:

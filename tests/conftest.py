@@ -29,6 +29,29 @@ _stub.FAILSAFE = False
 _stub.PAUSE = 0.0
 sys.modules.setdefault("pydirectinput", _stub)
 
+# pyautogui envoie aussi de vraies touches (message en chat du jeu, commandes)
+_gui = types.ModuleType("pyautogui")
+for _fn in ("press", "keyDown", "keyUp", "write", "typewrite", "hotkey", "moveTo",
+            "click", "mouseDown", "mouseUp", "scroll"):
+    setattr(_gui, _fn, _forbidden)
+_gui.FAILSAFE = False
+_gui.PAUSE = 0.0
+sys.modules.setdefault("pyautogui", _gui)
+
+# core/sc_bindings.py appelle aussi Windows directement : bloqué à la source
+if sys.platform == "win32":
+    import ctypes
+    for _fn in ("SendInput", "keybd_event", "mouse_event"):
+        setattr(ctypes.windll.user32, _fn, _forbidden)
+
+
+@pytest.fixture(autouse=True)
+def _no_real_api_keys(monkeypatch):
+    """Aucun test n'appelle un vrai service, meme si le .env contient des cles."""
+    from core import api_keys
+    for key in api_keys.KEYS:
+        monkeypatch.delenv(key, raising=False)
+
 
 @pytest.fixture(autouse=True)
 def _isolated_usage_file(tmp_path, monkeypatch):

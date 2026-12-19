@@ -17,9 +17,9 @@ mss
 grpcio>=1.80.0  # télémétrie officielle Star Citizen (core/telemetry)
 protobuf>=6.31.1,<7  # stubs générés depuis les .proto du SDK CIG
 psutil          # detection process StarCitizen.exe (tts_engine=auto)
-pytest          # dev : suite tests/
 kokoro          # voix locale : obligatoire pour lire les alertes de télémétrie (tire torch)
 # piper-tts     # optionnel : TTS local alternatif (ONNX, leger) — tts_engine=piper (session AM)
 #               # + voix : python -m piper.download_voices fr_FR-siwis-medium, puis deplacer
 #               # fr_FR-siwis-medium.onnx(.json) dans config.data_dir()/piper_voices/
-# faster-whisper # optionnel : pre-filtre STT local rapide pour fast-paths (config.json::local_whisper_prefilter, session AM)
+faster-whisper  # voix -> texte sur ce PC (sans clé)
+websocket-client  # plugin StreamDock

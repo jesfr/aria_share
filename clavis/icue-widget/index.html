@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>tr('CLAVIS HOTAS')</title>
+  <link rel="icon" href="resources/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles/main.css" />
+
+  <meta name="x-icue-property" content="busPort" data-label="tr('Bus port')" data-type="textfield" data-default="'8741'" />
+  <meta name="x-icue-property" content="showDevice" data-label="tr('Show device name')" data-type="switch" data-default="true" />
+  <meta name="x-icue-property" content="ttlMs" data-label="tr('Display duration')" data-type="slider" data-default="3500" data-min="1000" data-max="8000" data-step="500" data-unit-label="'ms'" />
+  <meta name="x-icue-property" content="transparency" data-label="tr('Transparency')" data-type="slider" data-default="0" data-min="0" data-max="60" data-step="5" data-unit-label="'%'" />
+
+  <script id="x-icue-groups" type="application/json">
+  [
+    {
+      "title": "tr('CLAVIS HOTAS')",
+      "properties": ["busPort", "showDevice", "ttlMs", "transparency"]
+    }
+  ]
+  </script>
+</head>
+<body>
+  <main id="card" data-layout="A">
+    <div id="accent"></div>
+    <div id="text">
+      <h1 id="label">tr('Waiting for CLAVIS...')</h1>
+      <p id="subtitle">tr('Start the CLAVIS overlay on this PC')</p>
+    </div>
+    <div id="code"></div>
+    <div id="stack"></div>
+    <button id="assign-toggle" type="button" aria-label="tr('Assign an out-of-game function')" hidden>
+      <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+        <line x1="12" y1="5" x2="12" y2="19"/>
+        <line x1="5" y1="12" x2="19" y2="12"/>
+      </svg>
+    </button>
+    <button id="search-toggle" type="button" aria-label="tr('Search a binding')">
+      <svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+        <circle cx="10.5" cy="10.5" r="6.5"/>
+        <line x1="15.5" y1="15.5" x2="21" y2="21"/>
+      </svg>
+    </button>
+  </main>
+
+  <section id="search-panel" hidden>
+    <div id="search-bar">
+      <input id="search-input" type="text" placeholder="tr('Search a binding...')" autocomplete="off" />
+      <button id="search-close" type="button" aria-label="tr('Close')">×</button>
+    </div>
+    <div id="search-results"></div>
+  </section>
+
+  <section id="assign-panel" hidden>
+    <p id="assign-hint">tr('Not a game action? Name what this button does (Discord, TeamSpeak, ARIA...)')</p>
+    <div id="assign-bar">
+      <input id="assign-input" type="text" placeholder="tr('e.g. Discord push-to-talk')" autocomplete="off" />
+      <button id="assign-close" type="button" aria-label="tr('Close')">×</button>
+    </div>
+    <div id="assign-actions">
+      <button id="assign-clear" type="button">tr('Clear')</button>
+      <button id="assign-save" type="button">tr('Save')</button>
+    </div>
+  </section>
+  <script src="scripts/main.js"></script>
+  <script>
+    icueEvents = {
+      onICUEInitialized: function (payload) { applySettings(payload && payload.settings); },
+      onDataUpdated: function (payload) { applySettings(payload && payload.settings); },
+    };
+
+    if (iCUE_initialized) {
+      applySettings();
+    }
+  </script>
+</body>
+</html>

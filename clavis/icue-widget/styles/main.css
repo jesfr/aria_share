@@ -1,0 +1,491 @@
+:root {
+  --bg: #161a1e;
+  --text: #ffffff;
+  --muted: rgba(255, 255, 255, 0.55);
+  --accent: #5b8cff;
+  --transparency: 0%;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  background: transparent;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+  overflow: hidden;
+}
+
+#card {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  border-radius: clamp(10px, 2vw, 18px);
+  background: color-mix(in srgb, var(--bg) calc(100% - var(--transparency)), transparent);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  transition: opacity 220ms ease;
+}
+
+#card.waiting {
+  opacity: 0.55;
+}
+
+/* --- layout A : compact horizontal (barre à gauche, code à droite) --- */
+
+#card[data-layout="A"] {
+  display: flex;
+  align-items: center;
+  padding: clamp(14px, 5vh, 28px) clamp(16px, 4vw, 28px);
+}
+
+#card[data-layout="A"] #accent {
+  flex: 0 0 auto;
+  width: clamp(5px, 0.8vw, 8px);
+  align-self: stretch;
+  border-radius: 999px;
+  background: var(--accent);
+  margin-right: clamp(10px, 2vw, 18px);
+}
+
+#card[data-layout="A"] #text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+#card[data-layout="A"] #code {
+  flex: 0 0 auto;
+  margin-left: clamp(10px, 2vw, 18px);
+  padding: clamp(7px, 1.4vh, 12px) clamp(12px, 2vw, 20px);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+/* --- layout B : empilé (bandeau en haut, badge de code en bas à droite) --- */
+
+#card[data-layout="B"] {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+#card[data-layout="B"] #accent {
+  width: 100%;
+  height: clamp(5px, 1vh, 8px);
+  background: var(--accent);
+}
+
+#card[data-layout="B"] #text {
+  padding: clamp(12px, 3vh, 22px) clamp(16px, 3.5vw, 26px) clamp(64px, 12vh, 92px);
+}
+
+#card[data-layout="B"] #code {
+  position: absolute;
+  right: clamp(14px, 3vw, 22px);
+  bottom: clamp(12px, 2.5vh, 18px);
+  padding: clamp(8px, 1.6vh, 14px) clamp(16px, 2.6vw, 24px);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+/* --- layout C : deux zones (texte en haut, bandeau teinté avec le code) --- */
+
+#card[data-layout="C"] {
+  display: flex;
+  flex-direction: column;
+}
+
+#card[data-layout="C"] #accent {
+  display: none;
+}
+
+#card[data-layout="C"] #text {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 clamp(16px, 3.5vw, 26px);
+  min-height: 0;
+}
+
+#card[data-layout="C"] #code {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: clamp(8px, 1.6vh, 14px) clamp(16px, 3.5vw, 26px);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+/* --- éléments communs, redimensionnés par JS via des variables si besoin --- */
+
+#label {
+  margin: 0;
+  font-size: clamp(46px, 11vh, 84px);
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#subtitle {
+  margin: clamp(8px, 1.8vh, 14px) 0 0;
+  font-size: clamp(26px, 5.5vh, 40px);
+  line-height: 1.2;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: clamp(26px, 5.5vh, 40px);
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+/* --- recherche inverse tactile (§7.1 mode 4) --- */
+
+#search-toggle {
+  position: absolute;
+  top: clamp(10px, 2vh, 16px);
+  right: clamp(10px, 2vw, 16px);
+  width: clamp(34px, 6.5vh, 46px);
+  height: clamp(34px, 6.5vh, 46px);
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.75);
+  font-size: clamp(15px, 2.8vh, 20px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+#search-toggle:active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+#search-panel {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(12px, 2.5vh, 20px);
+  border-radius: clamp(10px, 2vw, 18px);
+  background: var(--bg);
+}
+
+#search-panel[hidden] {
+  display: none;
+}
+
+#search-bar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1.6vw, 14px);
+  margin-bottom: clamp(8px, 1.6vh, 14px);
+}
+
+#search-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  box-sizing: border-box;
+  font-size: clamp(18px, 4vh, 28px);
+  padding: clamp(8px, 1.4vh, 12px) clamp(12px, 2vw, 16px);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  outline: none;
+  font-family: inherit;
+}
+
+#search-input:focus {
+  border-color: var(--accent);
+}
+
+#search-close {
+  flex: 0 0 auto;
+  width: clamp(34px, 6.5vh, 46px);
+  height: clamp(34px, 6.5vh, 46px);
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text);
+  font-size: clamp(20px, 4vh, 28px);
+  line-height: 1;
+  cursor: pointer;
+}
+
+#search-results {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(6px, 1.2vh, 10px);
+}
+
+.search-result {
+  box-sizing: border-box;
+  padding: clamp(8px, 1.4vh, 12px) clamp(10px, 2vw, 14px);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: clamp(8px, 1.6vw, 14px);
+}
+
+.search-result .result-text {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.search-result .result-label {
+  display: block;
+  font-size: clamp(15px, 2.6vh, 20px);
+  font-weight: 600;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.search-result .result-meta {
+  display: block;
+  font-size: clamp(12px, 2vh, 15px);
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.search-result .result-code {
+  flex: 0 0 auto;
+  font-family: Consolas, "Courier New", monospace;
+  font-weight: 700;
+  color: var(--accent);
+  font-size: clamp(13px, 2.2vh, 17px);
+}
+
+.search-hint {
+  margin-top: clamp(12px, 3vh, 24px);
+  text-align: center;
+  color: var(--muted);
+  font-size: clamp(14px, 2.4vh, 18px);
+}
+
+/* --- empilement (§ "appui court + maintien sur le même bouton") ---
+   Un seul message CLAVIS avec plusieurs bindings = un seul appui physique →
+   empilé dans la carte. Des messages séparés (appuis distincts) ne passent
+   jamais par ici : chacun remplace juste #text/#code normalement. Placé en fin
+   de fichier pour l'emporter sur les règles de layout A/B/C (même spécificité,
+   l'ordre dans la feuille de style tranche). */
+
+#stack {
+  display: none;
+}
+
+#card.stacked #stack {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#card.stacked #accent,
+#card.stacked #text,
+#card.stacked #code {
+  display: none;
+}
+
+.stack-row {
+  flex: 1 1 0;
+  min-height: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2vw, 18px);
+  padding: clamp(8px, 2vh, 16px) clamp(16px, 3.5vw, 26px);
+}
+
+.stack-row + .stack-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stack-row .row-accent {
+  flex: 0 0 auto;
+  width: clamp(4px, 0.7vw, 7px);
+  align-self: stretch;
+  border-radius: 999px;
+}
+
+.stack-row .row-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.stack-row .row-label {
+  display: block;
+  font-size: clamp(20px, 4.5vh, 34px);
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stack-row .row-meta {
+  display: block;
+  margin-top: 2px;
+  font-size: clamp(12px, 2vh, 16px);
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stack-row .row-code {
+  flex: 0 0 auto;
+  font-family: Consolas, "Courier New", monospace;
+  font-weight: 700;
+  font-size: clamp(13px, 2.4vh, 18px);
+}
+
+/* --- assignation manuelle hors-jeu (bouton "+" en haut à gauche) --- */
+
+#assign-toggle {
+  position: absolute;
+  top: clamp(10px, 2vh, 16px);
+  left: clamp(10px, 2vw, 16px);
+  width: clamp(34px, 6.5vh, 46px);
+  height: clamp(34px, 6.5vh, 46px);
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 77, 77, 0.16);
+  color: #ff4d4d;
+  font-size: clamp(15px, 2.8vh, 20px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+#assign-toggle[hidden] {
+  display: none;
+}
+
+#assign-toggle:active {
+  background: rgba(255, 77, 77, 0.28);
+}
+
+#assign-panel {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(12px, 2.5vh, 20px);
+  border-radius: clamp(10px, 2vw, 18px);
+  background: var(--bg);
+}
+
+#assign-panel[hidden] {
+  display: none;
+}
+
+#assign-hint {
+  flex: 0 0 auto;
+  margin: 0 0 clamp(10px, 2vh, 16px);
+  font-size: clamp(13px, 2.2vh, 17px);
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+#assign-bar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1.6vw, 14px);
+  margin-bottom: clamp(10px, 2vh, 16px);
+}
+
+#assign-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  box-sizing: border-box;
+  font-size: clamp(18px, 4vh, 28px);
+  padding: clamp(8px, 1.4vh, 12px) clamp(12px, 2vw, 16px);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 77, 77, 0.35);
+  background: rgba(255, 255, 255, 0.06);
+  color: #ff4d4d;
+  outline: none;
+  font-family: inherit;
+}
+
+#assign-input:focus {
+  border-color: #ff4d4d;
+}
+
+#assign-close {
+  flex: 0 0 auto;
+  width: clamp(34px, 6.5vh, 46px);
+  height: clamp(34px, 6.5vh, 46px);
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text);
+  font-size: clamp(20px, 4vh, 28px);
+  line-height: 1;
+  cursor: pointer;
+}
+
+#assign-actions {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: flex-end;
+  gap: clamp(8px, 1.6vw, 14px);
+}
+
+#assign-actions button {
+  border: none;
+  border-radius: 10px;
+  padding: clamp(8px, 1.6vh, 12px) clamp(16px, 3vw, 24px);
+  font-size: clamp(14px, 2.4vh, 18px);
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+#assign-clear {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--muted);
+}
+
+#assign-save {
+  background: #ff4d4d;
+  color: #1a0505;
+}

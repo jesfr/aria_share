@@ -8,14 +8,6 @@ from logging.handlers import RotatingFileHandler
 
 from core import config
 
-# Migration des données historiques (session AO : depuis l'ancien
-# %LOCALAPPDATA%\StarAI vers data_dir() maintenant dans le projet) AVANT
-# d'ouvrir le fichier de log au nouvel emplacement.
-try:
-    _moved = config.migrate_legacy_data()
-except Exception:
-    _moved = []
-
 _LOG_FILE = config.data_path("aria.log")
 
 logging.basicConfig(
@@ -28,9 +20,6 @@ logging.basicConfig(
         logging.StreamHandler(),
     ]
 )
-
-if _moved:
-    logging.getLogger("config").info(f"Migration données -> {config.data_dir()}: {_moved}")
 
 # Silence les libs externes trop verbeuses
 for _noisy in ("httpcore", "httpx", "anthropic._base_client", "asyncio", "urllib3",

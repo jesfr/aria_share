@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>tr('ARIA Dashboard')</title>
+  <title>tr('ARIA Share')</title>
   <link rel="icon" type="image/svg+xml" href="resources/icon.svg" />
 
   <!-- Connexion au pont local (core/xeneon_bridge.py, ARIA doit tourner sur la meme machine) -->
   <meta name="x-icue-property" content="bridgePort" data-label="tr('Adresse du pont (port)')"
-        data-type="textfield" data-default="'8765'" />
+        data-type="textfield" data-default="'8865'" />
   <meta name="x-icue-property" content="bridgeToken" data-label="tr('Jeton du pont')"
         data-type="textfield" data-default="''" />
   <meta name="x-icue-property" content="refreshMs" data-label="tr('Intervalle de rafraichissement')"
@@ -611,10 +611,10 @@
     // localStorage = simple confort par appareil, pas une donnee partagee --
     // si indisponible (webview restreinte), on retombe silencieusement sur "data".
     function loadModePref() {
-      try { return localStorage.getItem('ariaXeneonMode') || 'data'; } catch (e) { return 'data'; }
+      try { return localStorage.getItem('ariaShareXeneonMode') || 'data'; } catch (e) { return 'data'; }
     }
     function saveModePref(m) {
-      try { localStorage.setItem('ariaXeneonMode', m); } catch (e) {}
+      try { localStorage.setItem('ariaShareXeneonMode', m); } catch (e) {}
     }
     var currentMode = loadModePref();
 
@@ -636,7 +636,7 @@
     }
     function bridgeBase() {
       if (isDevPreview()) return location.origin;
-      var port = getIcueProperty('bridgePort') || '8765';
+      var port = getIcueProperty('bridgePort') || '8865';
       return 'http://127.0.0.1:' + port;
     }
     // Attention : ne JAMAIS nommer une fonction comme une propriete iCUE
@@ -2050,11 +2050,12 @@
     function svPageAdvanced(m) {
       var k = SV.data.meta.api_keys;
       m.appendChild(svSection('Clés API (.env)'));
-      m.appendChild(svCard([
-        svRow('ANTHROPIC_API_KEY', 'Claude — IA, lecture des prix', [svChip(k.ANTHROPIC_API_KEY ? 'ok' : 'bad', k.ANTHROPIC_API_KEY ? '✓  présente' : '✕  absente')]),
-        svRow('GROQ_API_KEY', 'Groq — transcription Whisper', [svChip(k.GROQ_API_KEY ? 'ok' : 'bad', k.GROQ_API_KEY ? '✓  présente' : '✕  absente')])
-      ]));
-      m.appendChild(el('div', 'sv-note', 'Les clés ne sont jamais affichées.'));
+      var noms = Object.keys(k).filter(function (n) { return k[n] || n === 'GROQ_API_KEY'; });
+      m.appendChild(svCard(noms.map(function (n) {
+        var role = n === 'GROQ_API_KEY' ? 'Groq — IA et voix' : 'Service d’IA';
+        return svRow(n, role, [svChip(k[n] ? 'ok' : 'bad', k[n] ? '✓  présente' : '✕  absente')]);
+      })));
+      m.appendChild(el('div', 'sv-note', 'Les clés ne sont jamais affichées. Le service d’IA se choisit sur le PC : Paramètres > IA et clés.'));
       m.appendChild(svSection('Données'));
       m.appendChild(svCard([svRow('Dossier des données', SV.data.meta.data_dir)]));
     }

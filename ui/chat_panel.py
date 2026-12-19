@@ -123,7 +123,7 @@ class ChatPanel(QWidget):
         self._init_ui()
 
     def _init_ui(self):
-        self.setWindowTitle("ARIA — Chat")
+        self.setWindowTitle("ARIA Share — Chat")
         self.setWindowFlags(
             Qt.WindowType.FramelessWindowHint |
             Qt.WindowType.WindowStaysOnTopHint
@@ -157,7 +157,7 @@ class ChatPanel(QWidget):
 
         # Header
         header = QHBoxLayout()
-        title = QLabel("ARIA — Chat")
+        title = QLabel("ARIA Share — Chat")
         title.setFont(QFont("Consolas", 9, QFont.Weight.Bold))
         title.setStyleSheet("color: #00d4ff;")
         close_btn = QPushButton("✕")

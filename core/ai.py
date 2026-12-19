@@ -9,6 +9,7 @@ from core import game_data
 from core import config
 from core import starhead
 from core import llm
+from core import providers
 from core import usage
 from core import gamelog_watcher
 from core import knowledge
@@ -25,7 +26,6 @@ from core.logger import log
 load_dotenv()
 
 _log = log("ai")
-client = llm.client()   # client Anthropic partagé (core/llm.py)
 
 # ── Mémoire ─────────────────────────────────────────────────────────────────
 MEMORY_FILE = Path(__file__).parent.parent / "memory.md"
@@ -148,6 +148,8 @@ def build_system_blocks() -> list:
     - Bloc 2 (dynamique, non caché) : état joueur en temps réel
     """
     static = _BASE_SYSTEM
+    if not _starhead_active():   # ne pas annoncer des outils qui ne sont pas envoyés
+        static = "\n".join(line for line in static.split("\n") if not line.startswith("Outils sc_*"))
     profile_ctx = pilot_profile.build_context()
     if profile_ctx:
         static += f"\n\n{profile_ctx}"
@@ -172,7 +174,8 @@ def _starhead_active() -> list[dict]:
     """Outils StarHead donnes a Claude : interrupteur general + choix outil par
     outil (Parametres -> Integrations -> Choisir…), dans l'ordre du catalogue."""
     cfg = config.load()
-    if not cfg.get("starhead_enabled", True):
+    # Offres gratuites : les définitions StarHead dépasseraient le quota
+    if not cfg.get("starhead_enabled", True) or providers.current(cfg).light:
         return []
     return [_STARHEAD_DEFS[n] for n in starhead.enabled_names(cfg) if n in _STARHEAD_DEFS]
 
@@ -430,7 +433,7 @@ async def _execute_tool(name: str, inp: dict, _force: bool = False) -> str:
             return f"Aucune action configurée pour '{keyword}'. Vérifie les commandes vocales dans les paramètres."
         if not has_key:
             act_name = value if isinstance(value, str) else kw_found
-            return f"Aucune touche configurée pour '{keyword}' (action: {act_name}). Définis un raccourci clavier dans les paramètres de Star Citizen ou StarAI pour que je puisse l'exécuter."
+            return f"Aucune touche configurée pour '{keyword}' (action: {act_name}). Définis un raccourci clavier dans les paramètres de Star Citizen ou d'ARIA pour que je puisse l'exécuter."
         action = trigger_by_keyword(keyword)
         if action:
             if any(p in keyword.lower() for p in ("autodestruction", "auto-destruction", "auto destruction", "self_destruct", "self destruct")):
@@ -748,7 +751,8 @@ async def ask(user_message: str, history: list, extra_context: str = "",
         return await _fp(f"Message envoyé en chat : {chat_msg}")
 
     # ── Appel IA avec tool use ────────────────────────────────────────────────
-    messages_api = history.copy()
+    # Offres gratuites : historique court pour tenir dans le quota par minute
+    messages_api = history[-8:] if providers.current().light else history.copy()
     content = user_message if not extra_context else f"{user_message}\n{extra_context}"
     messages_api.append({"role": "user", "content": content})
 
@@ -759,7 +763,8 @@ async def ask(user_message: str, history: list, extra_context: str = "",
     try:
         _sys_blocks  = build_system_blocks()
         _cached_tools = _tools_with_cache()
-        _model = llm.MODEL_CHAT
+        _model = llm.chat_model()
+        client = llm.client()
 
         for turn in range(5):  # max 5 tours tool use
 
@@ -888,7 +893,10 @@ async def ask(user_message: str, history: list, extra_context: str = "",
 
     except Exception as api_err:
         _log.error(f"Erreur API: {type(api_err).__name__}: {api_err}", exc_info=True)
-        reply = f"Erreur API: {type(api_err).__name__}. Vérifie aria.log."
+        reply = getattr(api_err, "user_message", "")
+        if not reply and getattr(api_err, "status_code", None) in (401, 403):
+            reply = "Clé refusée par le service d'IA. Vérifie-la dans les Paramètres."
+        reply = reply or f"Erreur API: {type(api_err).__name__}. Vérifie aria.log."
         if sentence_queue is not None:
             await sentence_queue.put(reply)
             await sentence_queue.put(None)

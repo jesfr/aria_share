@@ -1,0 +1,4 @@
+{"ts": 1757400000.000, "device_path": "hdevice-1", "vendor_id": 9053, "product_id": 512, "usage_page": 1, "usage": 34, "kind": "button", "index": 34, "value": 1, "direction": null}
+{"ts": 1757400000.180, "device_path": "hdevice-1", "vendor_id": 9053, "product_id": 512, "usage_page": 1, "usage": 34, "kind": "button", "index": 34, "value": 0, "direction": null}
+{"ts": 1757400000.400, "device_path": "hdevice-1", "vendor_id": 9053, "product_id": 512, "usage_page": 1, "usage": 57, "kind": "hat", "index": 1, "value": 0, "direction": "up"}
+{"ts": 1757400000.900, "device_path": "hdevice-1", "vendor_id": 9053, "product_id": 512, "usage_page": 1, "usage": 57, "kind": "hat", "index": 1, "value": -1, "direction": null}

@@ -6,7 +6,7 @@ via core/settings_api.py). Session AS.
 Toute regle de validation vit ici : les deux interfaces affichent les memes
 erreurs et aucune ne peut enregistrer une valeur que l'autre refuserait.
 """
-from core import hotkey, telemetry
+from core import hotkey, providers, telemetry
 from core.telemetry import alerts
 
 TTS_ENGINES = ("auto", "kokoro", "edge", "piper")
@@ -30,6 +30,10 @@ EDITABLE = {
     "xeneon_bridge_port":      ("int", (1024, 65535)),
     "starhead_enabled":        ("bool", None),
     "starhead_tools":          ("tools", None),
+    "ai_provider":             ("choice", tuple(providers.PROVIDERS)),
+    "ai_model":                ("str", None),
+    "ai_base_url":             ("str", None),
+    "stt_engine":              ("choice", ("auto", "local", "groq")),
 }
 
 # Seuils d'alerte : une cle « alert_<nom> » par entree de DEFAULT_THRESHOLDS
@@ -41,6 +45,8 @@ for _name, _default in telemetry.DEFAULT_THRESHOLDS.items():
 
 # Secrets : saisis dans la fenetre du PC uniquement, jamais lus ni ecrits de l'exterieur
 SECRET_KEYS = ("telemetry_passphrase",)
+# Fenetre du PC uniquement : une adresse changee de l'exterieur recevrait la cle
+PC_ONLY_KEYS = ("ai_base_url",)
 
 # (seuil d'avertissement, seuil critique, libelle)
 _LEVELS = (("shields", "Boucliers"), ("hull", "Coque"), ("h2", "Hydrogène"), ("qt", "Quantique"))
@@ -49,9 +55,9 @@ _LEVELS = (("shields", "Boucliers"), ("hull", "Coque"), ("h2", "Hydrogène"), ("
 def current_values(cfg: dict) -> dict:
     """Valeurs editables telles qu'affichees (defauts appliques)."""
     from core import starhead
-    out = {k: cfg.get(k) for k in EDITABLE}
-    out["hotkey"] = cfg.get("hotkey", "f13")
-    out["capture_hotkey"] = cfg.get("capture_hotkey", "f14")
+    out = {k: cfg.get(k) for k in EDITABLE if k not in PC_ONLY_KEYS}
+    out["hotkey"] = cfg.get("hotkey", "f17")
+    out["capture_hotkey"] = cfg.get("capture_hotkey", "f18")
     out["joystick_binding"] = cfg.get("joystick_binding") or None
     out["joystick_binding_2"] = cfg.get("joystick_binding_2") or None
     out["tts_engine"] = cfg.get("tts_engine", "kokoro")
@@ -67,9 +73,12 @@ def current_values(cfg: dict) -> dict:
     out["gamelog_path"] = cfg.get("gamelog_path", "")
     out["capture_monitor"] = int(cfg.get("capture_monitor", 1))
     out["xeneon_bridge_enabled"] = bool(cfg.get("xeneon_bridge_enabled"))
-    out["xeneon_bridge_port"] = int(cfg.get("xeneon_bridge_port", 8765))
+    out["xeneon_bridge_port"] = int(cfg.get("xeneon_bridge_port", 8865))
     out["starhead_enabled"] = bool(cfg.get("starhead_enabled", True))
     out["starhead_tools"] = list(starhead.enabled_names(cfg))
+    out["ai_provider"] = providers.current_id(cfg)
+    out["ai_model"] = cfg.get("ai_model", "")
+    out["stt_engine"] = cfg.get("stt_engine", "auto")
     return out
 
 
@@ -91,6 +100,14 @@ def problems(values: dict) -> list[str]:
     if (values.get("xeneon_bridge_enabled")
             and values.get("telemetry_port") == values.get("xeneon_bridge_port")):
         probs.append("La télémétrie et le pont Xeneon doivent utiliser des ports différents.")
+    if values.get("ai_provider") == "custom":
+        # l'adresse n'est pas transmise à l'écran Xeneon : vérifiée seulement si présente
+        url = (values.get("ai_base_url", "https://") or "").strip().lower()
+        local = url.startswith(("http://localhost", "http://127.0.0.1"))
+        if not (url.startswith("https://") or local):
+            probs.append("Service personnalisé : l'adresse doit commencer par https:// (ou http://localhost).")
+        if not (values.get("ai_model") or "").strip():
+            probs.append("Service personnalisé : indique le nom du modèle.")
     return probs
 
 
@@ -115,6 +132,9 @@ def sanitize(changes: dict) -> tuple[dict, list[str]]:
     for key, value in (changes or {}).items():
         if key in SECRET_KEYS:
             errors.append("La phrase de passe se règle uniquement dans les Paramètres du PC.")
+            continue
+        if key in PC_ONLY_KEYS:
+            errors.append("L'adresse du service d'IA se règle uniquement dans les Paramètres du PC.")
             continue
         spec = EDITABLE.get(key)
         if spec is None:

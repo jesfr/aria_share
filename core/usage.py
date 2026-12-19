@@ -14,6 +14,8 @@ _DEFAULT_PRICE = (1.0, 5.0)   # haiku — tarif des tokens historiques non venti
 
 
 def _price_for(model) -> tuple[float, float]:
+    if model and not model.startswith("claude"):
+        return (0.0, 0.0)   # autres services : tarif inconnu, rien n'est estimé
     for prefix, p in _PRICES.items():
         if model and model.startswith(prefix):
             return p

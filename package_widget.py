@@ -1,5 +1,6 @@
 """
-Empaquete le dossier xeneon_widget/ en archive Corsair .icuewidget (format ZIP).
+Empaquete les widgets Xeneon Edge en archives Corsair .icuewidget (format ZIP) :
+ARIA (xeneon_widget/) et CLAVIS (clavis/icue-widget/).
 Usage: python package_widget.py
 """
 import os
@@ -8,24 +9,27 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 WIDGET_DIR = ROOT / "xeneon_widget"
-OUTPUT_FILE = ROOT / "aria-dashboard.icuewidget"
+OUTPUT_FILE = ROOT / "aria-share.icuewidget"
+CLAVIS_DIR = ROOT / "clavis" / "icue-widget"
+CLAVIS_FILE = ROOT / "clavis-hotas-share.icuewidget"
 
 
-def build_icuewidget() -> Path:
-    if not WIDGET_DIR.exists():
-        raise FileNotFoundError(f"Dossier source introuvable : {WIDGET_DIR}")
+def build_icuewidget(source: Path | None = None, output: Path | None = None) -> Path:
+    source, output = source or WIDGET_DIR, output or OUTPUT_FILE
+    if not source.exists():
+        raise FileNotFoundError(f"Dossier source introuvable : {source}")
 
-    with zipfile.ZipFile(OUTPUT_FILE, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-        for root, _, files in os.walk(WIDGET_DIR):
+    with zipfile.ZipFile(output, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        for root, dirs, files in os.walk(source):
+            dirs[:] = [d for d in dirs if d != "dist"]
             for f in sorted(files):
                 full_path = Path(root) / f
-                arcname = full_path.relative_to(WIDGET_DIR).as_posix()
-                zf.write(full_path, arcname)
-                print(f"  + {arcname} ({full_path.stat().st_size:,} octets)")
+                zf.write(full_path, full_path.relative_to(source).as_posix())
 
-    print(f"\nArchive générée avec succès : {OUTPUT_FILE} ({OUTPUT_FILE.stat().st_size:,} octets)")
-    return OUTPUT_FILE
+    print(f"Widget prêt : {output.name} ({output.stat().st_size:,} octets)")
+    return output
 
 
 if __name__ == "__main__":
     build_icuewidget()
+    build_icuewidget(CLAVIS_DIR, CLAVIS_FILE)

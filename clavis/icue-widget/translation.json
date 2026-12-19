@@ -1,0 +1,20 @@
+{
+  "widget_name": "CLAVIS HOTAS",
+  "Connection": "Connection",
+  "Bus port": "Bus port",
+  "Show device name": "Show device name",
+  "Display duration": "Display duration",
+  "Transparency": "Transparency",
+  "Waiting for CLAVIS...": "Waiting for CLAVIS...",
+  "Start the CLAVIS overlay on this PC": "Start the CLAVIS overlay on this PC",
+  "Search a binding": "Search a binding",
+  "Search a binding...": "Search a binding...",
+  "Close": "Close",
+  "No match": "No match",
+  "Type to search": "Type to search",
+  "Assign an out-of-game function": "Assign an out-of-game function",
+  "Not a game action? Name what this button does (Discord, TeamSpeak, ARIA...)": "Not a game action? Name what this button does (Discord, TeamSpeak, ARIA...)",
+  "e.g. Discord push-to-talk": "e.g. Discord push-to-talk",
+  "Clear": "Clear",
+  "Save": "Save"
+}

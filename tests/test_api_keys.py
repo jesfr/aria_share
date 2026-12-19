@@ -32,7 +32,7 @@ def test_replaces_an_existing_key_once(env):
     env.write_text("GROQ_API_KEY=ancienne_cle_000\n", encoding="utf-8")
     api_keys.save({"GROQ_API_KEY": "gsk_nouvelle_cle_111"})
     assert env.read_text(encoding="utf-8") == "GROQ_API_KEY=gsk_nouvelle_cle_111\n"
-    assert api_keys.missing() == ["ANTHROPIC_API_KEY"]
+    assert api_keys.missing() == []
 
 
 @pytest.mark.parametrize("bad", ["abc", "cle avec espaces 000", "cle\nAUTRE=injectee_000", '"sk-ant-0000000000"'])
@@ -40,4 +40,4 @@ def test_rejects_what_is_not_a_key_and_writes_nothing(env, bad):
     with pytest.raises(ValueError):
         api_keys.save({"ANTHROPIC_API_KEY": bad, "GROQ_API_KEY": "gsk_nouvelle_cle_111"})
     assert not env.exists()
-    assert api_keys.missing() == list(api_keys.KEYS)
+    assert api_keys.missing() == ["GROQ_API_KEY"]

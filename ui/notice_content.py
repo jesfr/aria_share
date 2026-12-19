@@ -26,6 +26,8 @@ SECTIONS = [
         ("Contrôles", "Touche pour parler (à maintenir), touche de capture d'écran, bouton joystick pour parler. "
          "Clique sur une touche affichée puis appuie sur la nouvelle ; Échap annule. La touche pressée pendant "
          "la détection ne déclenche rien."),
+        ("IA et clés", "Service d'IA qui répond aux questions, ta clé, le modèle, et la façon de comprendre ta "
+         "voix (Groq ou ce PC). « Tester » envoie une courte phrase au service choisi."),
         ("Voix", "Moteur de voix d'ARIA : Auto (Edge quand Star Citizen tourne, Kokoro sinon), Kokoro, Edge ou "
          "Piper. « Écouter » teste le moteur choisi, « Enregistrer 3 s » teste le micro et la transcription. "
          "Le pré-filtre local transcrit aussi sur ton PC pour réagir plus vite aux commandes connues."),
@@ -36,11 +38,11 @@ SECTIONS = [
          "notes) envoyé à l'IA, et durée d'autodestruction par vaisseau."),
         ("Jeu", "Dossier des captures d'écran et chemin du Game.log (✓ / ✕ indique s'ils existent), moniteur de "
          "capture de secours (l'écran du jeu est d'abord reconnu par sa résolution)."),
-        ("Intégrations", "StarHead (données en ligne pour l'IA, avec choix outil par outil) et pont local pour "
+        ("Intégrations", "StarHead (données en ligne, avec Claude seulement) et pont local pour "
          "l'écran Corsair Xeneon Edge (port et jeton à recopier dans le widget iCUE)."),
         ("Coût API", "Estimation de ce que coûtent Claude et Groq, par usage. La facture exacte est sur les "
          "consoles Anthropic et Groq."),
-        ("Avancé", "Saisie des clés API (jamais réaffichées) et dossier des données (journal, bases, cache)."),
+        ("Avancé", "Dossier des données (journal, bases, cache)."),
     ]),
     ("telemetrie", "Télémétrie officielle", "ARIA ne lit plus l'écran du HUD : le jeu lui donne directement les "
      "valeurs exactes par son service de télémétrie, en lecture seule. Aucune action n'est envoyée au jeu par ce "
@@ -88,15 +90,15 @@ SECTIONS = [
         ("Armes et cible", "Pas de munitions des armes, pas de coque de la cible."),
         ("Coque par face", "La coque est donnée pour le vaisseau entier, pas avant / arrière / côtés."),
         ("Kills et tchat", "Ni les victoires ni les messages du tchat."),
-        ("L'IA ne voit pas ces valeurs", "Claude ne reçoit jamais la télémétrie. Une question formulée autrement, "
+        ("L'IA ne voit pas ces valeurs", "L'IA ne reçoit jamais la télémétrie. Une question formulée autrement, "
          "non reconnue, part à l'IA, qui ne connaît pas l'état de ton vaisseau. Elle reçoit ta question, ton "
          "profil pilote et des informations du Game.log (lieu, destination…)."),
     ]),
     ("prix", "Prix lus sur captures d'écran", "Seule lecture d'image conservée : les prix des magasins et "
      "terminaux.", [
         ("Capturer", "Appuie sur la touche de capture, ou prends une capture dans le dossier surveillé."),
-        ("Analyse", "L'image est envoyée à Claude Vision (payant), qui en extrait les prix ; ils sont enregistrés "
-         "sur ton PC et servent aux routes commerciales."),
+        ("Analyse", "Chaque image de ce dossier est envoyée au service d'IA choisi, qui en extrait les prix ; "
+         "ils sont enregistrés sur ton PC et servent aux routes commerciales."),
     ]),
     ("projet", "Projet non officiel", "ARIA est un projet de fan.", [
         ("Aucune affiliation", "ARIA n'est ni affiliée à Cloud Imperium Games ni approuvée par elle. Star Citizen "

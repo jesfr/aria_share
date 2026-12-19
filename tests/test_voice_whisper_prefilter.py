@@ -21,6 +21,7 @@ import core.voice as voice
 
 @pytest.fixture
 def voice_isolated(monkeypatch):
+    monkeypatch.setenv("GROQ_API_KEY", "gsk_fausse_cle_000")   # la course n'existe qu'avec Groq
     monkeypatch.setattr(voice, "_speaking_count", 0)
     monkeypatch.setattr(voice, "is_speaking", False)
     voice._speaking_stop.clear()

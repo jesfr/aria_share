@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARIA Share — Notice</title>
+<style>
+  :root { --bg:#f6f8fb; --card:#fff; --text:#17202b; --muted:#5a6b80; --accent:#0a7fb8; --line:#dde4ee; --warn:#fff5df; --code:#eef2f8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0b111b; --card:#111a27; --text:#e6edf5; --muted:#8a9bb0; --accent:#22c7ff; --line:#223047; --warn:#2b2411; --code:#0c1420; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 4px; }
+  h2 { font-size:1.3rem; margin:40px 0 12px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+  h3 { font-size:1.05rem; margin:22px 0 6px; }
+  a { color:var(--accent); }
+  .sub { color:var(--muted); margin:0; }
+  .box { background:var(--warn); border-radius:10px; padding:12px 16px; margin:18px 0; }
+  nav { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin-top:22px; }
+  nav a { display:inline-block; margin-right:16px; }
+  ol, ul { padding-left:22px; } li { margin:6px 0; }
+  code, kbd { background:var(--code); border:1px solid var(--line); border-radius:5px; padding:0 6px; font:0.92em Consolas, monospace; }
+  .table { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; background:var(--card); }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; font-size:0.95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ARIA Share</h1>
+  <p class="sub">Un copilote vocal pour Star Citizen, sur Windows. Gratuit et sans publicité.</p>
+  <div class="box">
+    <strong>Projet de joueur, non officiel.</strong> Ni approuvé ni pris en charge par Roberts Space Industries
+    ou Cloud Imperium. Réservé aux adultes. Fourni tel quel, sans garantie.
+  </div>
+
+  <nav>
+    <a href="#installer">1. Installer</a>
+    <a href="#regler">2. Premiers réglages</a>
+    <a href="#parler">3. Utiliser</a>
+    <a href="#ecrans">4. Écrans et boîtiers</a>
+    <a href="#donnees">5. Tes données</a>
+    <a href="#panne">6. En cas de problème</a>
+  </nav>
+
+  <h2 id="installer">1. Installer</h2>
+  <p>Il te faut Windows 10 ou 11 (64 bits), un micro, internet et environ 3 Go libres.</p>
+  <ol>
+    <li>Sur la page GitHub d'ARIA Share : bouton vert <strong>Code</strong>, puis <strong>Download ZIP</strong>.</li>
+    <li>Clic droit sur le fichier ZIP &gt; <strong>Propriétés</strong> &gt; coche <strong>Débloquer</strong> (si la case existe) &gt; OK.</li>
+    <li>Clic droit &gt; <strong>Extraire tout</strong>, dans un dossier simple comme <code>C:\ARIA-Share</code>.</li>
+    <li>Ouvre ce dossier et double-clique sur <strong><code>INSTALLER.bat</code></strong>.
+      Si Windows affiche « Windows a protégé votre ordinateur » : <strong>Informations complémentaires</strong> puis
+      <strong>Exécuter quand même</strong> (seulement si tu as bien téléchargé le fichier sur la page officielle du projet).</li>
+    <li>Réponds aux questions dans la fenêtre noire : <kbd>o</kbd> pour oui, <kbd>n</kbd> pour non, puis <kbd>Entrée</kbd>.
+      Cela dure 5 à 15 minutes. Ne ferme pas la fenêtre.</li>
+  </ol>
+  <p>À la fin, un raccourci <strong>ARIA Share</strong> est sur ton Bureau. Ne déplace pas le dossier après coup
+    (sinon relance <code>INSTALLER.bat</code>).</p>
+
+  <h2 id="regler">2. Premiers réglages (2 minutes)</h2>
+  <p>Au premier lancement, ARIA ouvre ses Paramètres. Tu peux y revenir par un clic droit sur son icône, près de l'horloge.</p>
+  <h3>Choisir la touche pour parler</h3>
+  <ol>
+    <li>Page <strong>Contrôles</strong> : clique sur la case « Parler à ARIA ».</li>
+    <li>Appuie sur la touche, ou le bouton de joystick, que tu veux. Choisis-en une qui ne sert à rien dans le jeu.</li>
+  </ol>
+  <h3>Obtenir ta clé gratuite (pour poser des questions)</h3>
+  <ol>
+    <li>Page <strong>IA et clés</strong> : bouton <strong>Créer ma clé</strong>. Le site de Groq s'ouvre.</li>
+    <li>Crée un compte (gratuit, sans carte bancaire), puis <strong>API Keys</strong> &gt; <strong>Create API Key</strong>.</li>
+    <li>Copie la clé, colle-la dans ARIA, clique sur <strong>Tester</strong> puis sur <strong>Enregistrer</strong>.</li>
+  </ol>
+  <p>Une clé est comme un mot de passe : ne la montre à personne, ni en stream ni en capture d'écran.</p>
+  <p><strong>Autre IA ?</strong> Dans la même page, choisis Claude, OpenAI, Mistral, Gemini, OpenRouter, Ollama (sur ton PC)
+    ou un service compatible OpenAI, et colle la clé correspondante. Les services payants te facturent directement.</p>
+  <p><strong>Sans aucune clé</strong>, la reconnaissance de ta voix (sur ton PC), tes commandes vocales et les alertes
+    du vaisseau fonctionnent. Seules les questions à l'IA ne répondent pas.</p>
+
+  <h3>Activer l'état du vaisseau (télémétrie officielle)</h3>
+  <ol>
+    <li>Dans le jeu : Options &gt; Comms, FOIP, VR &amp; Head Tracking &gt; <strong>Game Telemetry</strong> = Yes.</li>
+    <li>Copie la <strong>Game Telemetry Passphrase</strong>.</li>
+    <li>Dans ARIA : Paramètres &gt; <strong>Télémétrie</strong>, colle-la, puis <strong>Tester</strong>.</li>
+  </ol>
+
+  <h3>Créer tes commandes vocales</h3>
+  <p>ARIA ne presse aucune touche tant que tu ne lui as pas appris de commande.</p>
+  <ol>
+    <li>Paramètres &gt; <strong>Commandes &amp; profil</strong> &gt; ouvre les commandes vocales.</li>
+    <li>Le plus simple : en bas, <strong>+ Ajouter</strong>, écris un mot (« sors le train ») et la touche du jeu (<code>n</code>).</li>
+    <li>Ou, dans le tableau, double-clique sur la colonne « Mot-clé vocal » d'une action.</li>
+    <li><strong>Enregistrer</strong>. Vérifie ta commande au hangar, moteurs au repos.</li>
+  </ol>
+
+  <h2 id="parler">3. Utiliser ARIA</h2>
+  <ul>
+    <li>Lance le jeu en <strong>fenêtré sans bordure</strong> pour voir ARIA par-dessus.</li>
+    <li><strong>Maintiens</strong> ta touche, parle, <strong>relâche</strong>.</li>
+    <li>Exemples : « sors le train » (après l'avoir créée), « c'est quoi la touche du train d'atterrissage ? », « où suis-je ? ».</li>
+    <li>Les captures d'écran du jeu servent à lire les prix des boutiques et terminaux (avec une IA qui lit les images).</li>
+    <li>Pour arrêter : clic droit sur l'icône, ou <code>ARIA_STOP.vbs</code>.</li>
+  </ul>
+  <p><strong>Limites :</strong> l'IA peut se tromper ; les prix et informations peuvent être dépassés après une mise à jour du jeu.
+    La clé gratuite Groq permet environ 100 questions par jour ; au-delà, attends le lendemain ou change de service.
+    Les outils de recherche StarHead ne sont disponibles qu'avec Claude. Si le jeu tourne en administrateur,
+    lance aussi ARIA en administrateur.</p>
+
+  <h2 id="ecrans">4. Écrans et boîtiers (facultatif)</h2>
+  <h3>Corsair Xeneon Edge</h3>
+  <ol>
+    <li>Dans iCUE, importe <code>aria-share.icuewidget</code> (dans le dossier d'ARIA Share).</li>
+    <li>Dans ARIA : Paramètres &gt; <strong>Intégrations</strong>, active le pont et copie le jeton dans le widget.</li>
+  </ol>
+  <h3>CLAVIS : à quoi sert ce bouton ?</h3>
+  <p>CLAVIS affiche à l'écran (et sur le Xeneon Edge) l'action du bouton de HOTAS ou de joystick que tu presses.
+    Il lit seulement, sans envoyer de touche.</p>
+  <ol>
+    <li>Réponds <kbd>o</kbd> à la question sur CLAVIS pendant l'installation (tu peux relancer <code>INSTALLER.bat</code>).</li>
+    <li>Dans le jeu : Options &gt; Personnalisation des touches &gt; profils de contrôle &gt; <strong>Exporter</strong>.</li>
+    <li>Lance le raccourci <strong>CLAVIS (ARIA Share)</strong>.</li>
+    <li>Pour le Xeneon Edge : importe <code>clavis-hotas-share.icuewidget</code> dans iCUE.</li>
+  </ol>
+  <h3>StreamDock</h3>
+  <p>Si StreamDock est installé, l'installateur propose le plugin : catégorie « ARIA Share » après redémarrage de StreamDock.</p>
+
+  <h2 id="donnees">5. Tes données</h2>
+  <p>ARIA n'a pas de serveur à elle, et son auteur ne reçoit rien. Selon tes réglages, certaines informations
+    vont directement chez les services suivants :</p>
+  <div class="table">
+  <table>
+    <tr><th>Information</th><th>Destination</th></tr>
+    <tr><td>Télémétrie du vaisseau et sa phrase secrète</td><td>Restent sur ton PC. Jamais envoyées à une IA.</td></tr>
+    <tr><td>Ta voix</td><td>Reste sur ton PC ; envoyée à Groq (États-Unis) si tu as mis une clé Groq.
+      Pour l'éviter : IA et clés &gt; « Toujours sur ce PC ».</td></tr>
+    <tr><td>Ta question, les derniers échanges, ton profil et tes notes, et ce que dit le journal du jeu
+      (lieu, vaisseau, contrat, ton pseudo)</td><td>Le service d'IA choisi.</td></tr>
+    <tr><td><strong>Chaque capture d'écran</strong> faite dans le jeu, automatiquement</td>
+      <td>Le service d'IA choisi, pour lire les prix. Ne prends pas de capture avec des informations privées.</td></tr>
+    <tr><td>Réponses d'ARIA lues à voix haute</td><td>Voix fabriquée sur ton PC. Avec la voix « edge », le texte part chez Microsoft.</td></tr>
+    <tr><td>Recherches d'informations (joueur, StarHead)</td><td>Le site RSI ou StarHead, seulement quand tu le demandes.</td></tr>
+    <tr><td>Clés, réglages, historique, journal d'ARIA</td><td>Dans le dossier d'ARIA Share, sur ton PC.</td></tr>
+  </table>
+  </div>
+  <p>Chaque service applique ses propres règles de conservation : lis-les avant de créer ta clé.
+    Pour tout effacer : supprime le dossier d'ARIA Share, ses raccourcis, et ta clé sur le site du service.</p>
+
+  <h2 id="panne">6. En cas de problème</h2>
+  <ul>
+    <li><strong>Rien ne se passe quand je parle :</strong> vérifie la touche (page Contrôles) et le micro par défaut de Windows.</li>
+    <li><strong>« Clé refusée » :</strong> recrée une clé et colle-la dans IA et clés.</li>
+    <li><strong>« Limite atteinte » :</strong> attends un peu, ou change de service.</li>
+    <li><strong>La première phrase est lente :</strong> les voix se chargent ; les suivantes sont plus rapides.</li>
+    <li><strong>L'installation s'arrête :</strong> relance <code>INSTALLER.bat</code> ; vérifie internet et l'antivirus.</li>
+    <li><strong>ARIA ne démarre pas :</strong> lance <code>ARIA_DEBUG.bat</code>, le détail est écrit dans <code>ARIA_DEBUG_OUTPUT.txt</code>.</li>
+  </ul>
+  <p><strong>Mettre à jour :</strong> télécharge le nouveau ZIP, extrais-le dans un nouveau dossier, copies-y tes fichiers
+    <code>.env</code>, <code>config.json</code>, <code>sc_keywords.json</code> et le dossier <code>data</code> (ceux qui existent),
+    puis lance <code>INSTALLER.bat</code>.</p>
+  <p><strong>Aide et confidentialité :</strong> écris dans l'onglet <strong>Issues</strong> de la page GitHub d'ARIA Share.
+    Ces messages sont visibles par d'autres : n'y colle jamais de clé, de phrase secrète ni de journal complet.</p>
+</main>
+</body>
+</html>

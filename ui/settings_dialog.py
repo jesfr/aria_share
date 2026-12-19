@@ -24,6 +24,7 @@ background: transparent; }` en tete de _STYLE (le style propre d'un widget
 l'emporte toujours sur celui herite du parent).
 """
 import asyncio
+import webbrowser
 import os
 import tempfile
 import threading
@@ -39,7 +40,7 @@ from PyQt6.QtWidgets import (
     QVBoxLayout, QWidget,
 )
 
-from core import api_keys, config, hotkey, self_destruct, settings_api, settings_model, telemetry
+from core import api_keys, config, hotkey, llm, providers, self_destruct, settings_api, settings_model, telemetry
 from core.hotkey import list_joysticks
 from core.usage import (GROQ_MIN_BILLED_S, get_stats, groq_prices, prices as usage_prices,
                         reset as reset_usage)
@@ -64,6 +65,7 @@ OK, BAD, WARN = "#3ddc97", "#ff6b6b", "#ffb547"
 # (titre, glyphe Segoe Fluent Icons / MDL2 Assets)
 PAGES = [
     ("Contrôles",          "\ue765"),   # KeyboardClassic
+    ("IA et clés",         "\ue99a"),   # Robot
     ("Voix",               "\ue720"),   # Microphone
     ("Overlay",            "\ue7f4"),   # TVMonitor
     ("Télémétrie",         "\ue9d9"),   # Diagnostic
@@ -384,7 +386,7 @@ class StarHeadToolsDialog(QDialog):
         from core import starhead
         self._catalog = starhead.CATALOG
         self._defaults = set(starhead.DEFAULT_TOOLS)
-        self.setWindowTitle("ARIA — Outils StarHead")
+        self.setWindowTitle("ARIA Share — Outils StarHead")
         self.setWindowFlags(Qt.WindowType.Dialog | Qt.WindowType.WindowStaysOnTopHint)
         self.setStyleSheet(_style())
         self.resize(760, 720)
@@ -480,6 +482,7 @@ class SettingsDialog(QDialog):
     _tts_done        = pyqtSignal(str)
     _mic_done        = pyqtSignal(str)
     _starhead_done   = pyqtSignal(str)
+    _ai_test_done = pyqtSignal(str)
     _telemetry_done  = pyqtSignal(bool, str)
 
     PAGES = [t for t, _ in PAGES]
@@ -496,6 +499,7 @@ class SettingsDialog(QDialog):
         self._mic_done.connect(self._on_mic_done)
         self._starhead_done.connect(self._on_starhead_done)
         self._telemetry_done.connect(self._on_telemetry_done)
+        self._ai_test_done.connect(self._on_ai_test_done)
         self._status_timer = QTimer(self)
         self._status_timer.setInterval(1000)
         self._status_timer.timeout.connect(self._refresh_telemetry_status)
@@ -508,7 +512,7 @@ class SettingsDialog(QDialog):
 
     # ── Structure ────────────────────────────────────────────────────────────
     def _init_ui(self):
-        self.setWindowTitle("ARIA — Paramètres")
+        self.setWindowTitle("ARIA Share — Paramètres")
         self.setWindowFlags(Qt.WindowType.Dialog | Qt.WindowType.WindowStaysOnTopHint)
         self.setStyleSheet(_style())
         self.resize(960, 660)
@@ -527,7 +531,7 @@ class SettingsDialog(QDialog):
         sv = QVBoxLayout(side)
         sv.setContentsMargins(14, 18, 14, 14)
         sv.setSpacing(2)
-        sv.addWidget(_label("ARIA", "brand"))
+        sv.addWidget(_label("ARIA Share", "brand"))
         sv.addWidget(_label("Paramètres", "brandSub"))
         sv.addSpacing(14)
         self._nav = QListWidget()
@@ -549,12 +553,13 @@ class SettingsDialog(QDialog):
         # Pages
         self._stack = QStackedWidget()
         self._page_scrolls: list[QScrollArea] = []
-        builders = [self._page_controls, self._page_voice, self._page_overlay,
+        builders = [self._page_controls, self._page_ai, self._page_voice, self._page_overlay,
                     self._page_telemetry, self._page_alerts, self._page_commands, self._page_game,
                     self._page_integrations, self._page_cost, self._page_advanced,
                     self._page_notice]
         subtitles = [
             "Touches et bouton joystick pour parler à ARIA et capturer l'écran.",
+            "Quelle intelligence artificielle répond à tes questions, et ta clé.",
             "Moteur de synthèse vocale, test du micro et reconnaissance vocale.",
             "Apparence de la fenêtre de réponse au-dessus du jeu.",
             "Les valeurs exactes du vaisseau, données par le jeu lui-même.",
@@ -562,8 +567,8 @@ class SettingsDialog(QDialog):
             "Commandes vocales Star Citizen, profil pilote et autodestruction.",
             "Emplacements des fichiers Star Citizen et moniteur de capture.",
             "Services en ligne et écrans compagnons.",
-            "Ce que te coûtent Claude (IA) et Groq (transcription de ta voix).",
-            "Clés API et dossier des données.",
+            "Estimation pour Claude (IA) et Groq (voix). Les autres services ne sont pas estimés.",
+            "Dossier des données.",
             "À quoi sert chaque réglage, la télémétrie et les alertes.",
         ]
         for (title, _), sub, build in zip(PAGES, subtitles, builders):
@@ -617,8 +622,8 @@ class SettingsDialog(QDialog):
     def _page_controls(self, lay: QVBoxLayout):
         self._section(lay, "Clavier")
         card = _Card()
-        self._key_edit = KeyCap(self._cfg.get("hotkey", "f13"))
-        self._cap_key_edit = KeyCap(self._cfg.get("capture_hotkey", "f14"))
+        self._key_edit = KeyCap(self._cfg.get("hotkey", "f17"))
+        self._cap_key_edit = KeyCap(self._cfg.get("capture_hotkey", "f18"))
         self._key_edit.clicked.connect(lambda: self._start_key_capture("hotkey"))
         self._cap_key_edit.clicked.connect(lambda: self._start_key_capture("capture_hotkey"))
         # alias conserves pour la logique d'activation pendant une capture
@@ -1023,7 +1028,7 @@ class SettingsDialog(QDialog):
         self._starhead_chk.toggled.connect(self._refresh_state)
         scard.row("StarHead", "Données Star Citizen en ligne pour l'IA : vaisseaux, équipement, "
                   "commerce, minage, crafting, lieux. Service gratuit de Wingman AI, sans clé ; "
-                  "réponses en anglais traduites par ARIA.", self._starhead_chk)
+                  "réponses en anglais traduites par ARIA. Avec Claude seulement.", self._starhead_chk)
         self._starhead_tools = starhead.enabled_names(self._cfg)
         choose_btn = QPushButton("Choisir…")
         choose_btn.clicked.connect(self._choose_starhead_tools)
@@ -1122,33 +1127,129 @@ class SettingsDialog(QDialog):
         self._cost_items: list[tuple[QLabel, QLabel]] = []
         self._refresh_cost()
 
+    # -- IA et clés ---------------------------------------------------------------
+    def _page_ai(self, lay: QVBoxLayout):
+        def field(placeholder: str, secret: bool = False) -> QLineEdit:
+            edit = QLineEdit()
+            edit.setObjectName("mono")
+            edit.setPlaceholderText(placeholder)
+            edit.setMinimumWidth(200)
+            if secret:
+                edit.setEchoMode(QLineEdit.EchoMode.Password)
+            return edit
+
+        self._section(lay, "Intelligence artificielle")
+        card = _Card()
+        self._ai_combo = QComboBox()
+        self._ai_combo.setMinimumWidth(280)
+        for p in providers.PROVIDERS.values():
+            self._ai_combo.addItem(p.label, p.id)
+        self._ai_combo.setCurrentIndex(self._ai_combo.findData(providers.current_id(self._cfg)))
+        card.row("Service d'IA", "", self._ai_combo)
+        self._ai_key_chip = QLabel("")
+        self._ai_key_edit = field("Coller la clé ici", secret=True)
+        self._ai_key_btn = QPushButton("Créer ma clé")
+        self._ai_key_btn.clicked.connect(self._open_key_page)
+        card.row("Clé du service", "", self._ai_key_chip, self._ai_key_edit, self._ai_key_btn)
+        self._ai_model_edit = field("")
+        self._ai_model_edit.setText(self._cfg.get("ai_model", ""))
+        card.row("Modèle", "Laisser vide pour le modèle conseillé.", self._ai_model_edit)
+        self._ai_url_edit = field("https://…/v1")
+        self._ai_url_edit.setText(self._cfg.get("ai_base_url", ""))
+        card.row("Adresse", "Seulement pour « Autre service ».", self._ai_url_edit)
+        self._ai_test_btn = QPushButton("Tester")
+        self._ai_test_btn.clicked.connect(self._test_ai)
+        self._ai_test_row = card.row("Essayer", "Envoie une courte phrase au service.", self._ai_test_btn)
+        lay.addWidget(card)
+        self._ai_help = _label("", "note", wrap=True)
+        lay.addWidget(self._ai_help)
+
+        self._section(lay, "Compréhension de ta voix")
+        vcard = _Card()
+        self._stt_combo = QComboBox()
+        self._stt_combo.setMinimumWidth(280)
+        for key, text in (("auto", "Automatique"),
+                          ("local", "Toujours sur ce PC"),
+                          ("groq", "Groq (clé gratuite)")):
+            self._stt_combo.addItem(text, key)
+        self._stt_combo.setCurrentIndex(self._stt_combo.findData(self._cfg.get("stt_engine", "auto")))
+        vcard.row("Voix → texte", "Automatique : Groq si sa clé est là, sinon ce PC (sans clé ni limite).", self._stt_combo)
+        self._voice_key_chip = QLabel("")
+        self._voice_key_edit = field("Coller la clé Groq", secret=True)
+        vcard.row("Clé Groq pour la voix", "Facultative.", self._voice_key_chip, self._voice_key_edit)
+        lay.addWidget(vcard)
+        self._key_note = _label("Les clés restent sur ce PC, dans le fichier .env, et ne sont jamais "
+                                "réaffichées. « Enregistrer » les prend en compte tout de suite.",
+                                "note", wrap=True)
+        lay.addWidget(self._key_note)
+
+        self._ai_combo.currentIndexChanged.connect(self._on_provider_changed)
+        self._stt_combo.currentIndexChanged.connect(self._refresh_state)
+        for edit in (self._ai_key_edit, self._voice_key_edit, self._ai_model_edit, self._ai_url_edit):
+            edit.textChanged.connect(self._refresh_state)
+        self._refresh_ai_fields()
+
+    def _ai_provider(self):
+        return providers.PROVIDERS[self._ai_combo.currentData()]
+
+    def _on_provider_changed(self, *_):
+        # Ne jamais garder une clé ou un modèle tapés pour un autre service
+        self._ai_key_edit.clear()
+        self._ai_model_edit.clear()
+        self._refresh_ai_fields()
+        self._refresh_state()
+
+    def _refresh_ai_fields(self):
+        p = self._ai_provider()
+        self._ai_help.setText(p.help)
+        self._ai_key_edit.setEnabled(bool(p.key_env))
+        self._ai_key_btn.setEnabled(bool(p.key_url))
+        self._ai_key_btn.setText("Créer ma clé" if p.key_env else "Télécharger")
+        self._ai_model_edit.setPlaceholderText(p.chat or "Nom du modèle")
+        self._ai_url_edit.setEnabled(p.id == "custom")
+        if p.key_env:
+            present = bool(os.environ.get(p.key_env))
+            _set_chip(self._ai_key_chip, present, "présente" if present else "absente")
+        else:
+            _set_chip(self._ai_key_chip, None, "inutile")
+        groq_present = bool(os.environ.get("GROQ_API_KEY"))
+        _set_chip(self._voice_key_chip, groq_present, "présente" if groq_present else "absente")
+        # La clé Groq se saisit déjà au-dessus quand Groq est le service d'IA
+        self._voice_key_edit.setEnabled(p.id != "groq")
+
+    def _open_key_page(self):
+        url = self._ai_provider().key_url
+        if url:
+            webbrowser.open(url)
+
+    def _test_ai(self):
+        p = self._ai_provider()
+        key = self._ai_key_edit.text().strip() or (os.environ.get(p.key_env, "") if p.key_env else "")
+        model = self._ai_model_edit.text().strip()
+        url = self._ai_url_edit.text().strip().rstrip("/") if p.id == "custom" else ""
+        self._ai_test_btn.setEnabled(False)
+        self._ai_test_row.desc_label.setText("Essai en cours…")
+
+        def run():
+            self._ai_test_done.emit(llm.test_connection(p.id, key, model, url))
+
+        threading.Thread(target=run, daemon=True, name="settings-ai-test").start()
+
+    def _on_ai_test_done(self, text: str):
+        self._ai_test_row.desc_label.setText(text)
+        self._ai_test_btn.setEnabled(True)
+
+    def _typed_keys(self) -> dict:
+        keys = {}
+        p = self._ai_provider()
+        if p.key_env and self._ai_key_edit.text().strip():
+            keys[p.key_env] = self._ai_key_edit.text().strip()
+        if p.id != "groq" and self._voice_key_edit.text().strip():
+            keys["GROQ_API_KEY"] = self._voice_key_edit.text().strip()
+        return keys
+
     # -- Avancé -------------------------------------------------------------------
     def _page_advanced(self, lay: QVBoxLayout):
-        self._section(lay, "Clés API (.env)")
-        card = _Card()
-        self._key_edits: dict[str, QLineEdit] = {}
-        self._key_chips: dict[str, QLabel] = {}
-        for key, what in (("ANTHROPIC_API_KEY", "Claude — IA, prix sur captures"),
-                          ("GROQ_API_KEY", "Groq — transcription Whisper")):
-            chip = self._key_chips[key] = QLabel("")
-            edit = self._key_edits[key] = QLineEdit()
-            edit.setObjectName("mono")
-            edit.setEchoMode(QLineEdit.EchoMode.Password)
-            edit.setPlaceholderText("Coller une nouvelle clé")
-            edit.setMinimumWidth(220)
-            card.row(key, what, chip, edit)
-        lay.addWidget(card)
-        self._key_note = _label("Les clés restent sur ce PC, dans le fichier .env, et ne sont jamais "
-                                "réaffichées.", "note", wrap=True)
-        lay.addWidget(self._key_note)
-        row = QHBoxLayout()
-        row.addStretch()
-        save_keys = QPushButton("Enregistrer les clés")
-        save_keys.clicked.connect(self._save_keys)
-        row.addWidget(save_keys)
-        lay.addLayout(row)
-        self._refresh_key_chips()
-
         self._section(lay, "Données")
         dcard = _Card()
         data_dir = str(config.data_dir())
@@ -1157,23 +1258,7 @@ class SettingsDialog(QDialog):
         dcard.row("Dossier des données", data_dir, open_btn)
         lay.addWidget(dcard)
         lay.addWidget(_label("Pour le déplacer : clé « data_dir » dans config.json, puis redémarrer "
-                             "ARIA (migration automatique au lancement).", "note", wrap=True))
-
-    def _refresh_key_chips(self):
-        for key, chip in self._key_chips.items():
-            present = bool(os.environ.get(key))
-            _set_chip(chip, present, "présente" if present else "absente")
-
-    def _save_keys(self):
-        try:
-            saved = api_keys.save({k: e.text() for k, e in self._key_edits.items()})
-        except (ValueError, OSError) as e:
-            self._key_note.setText(f"Rien n'a été enregistré. {e}")
-            return
-        for name in saved:
-            self._key_edits[name].clear()
-        self._refresh_key_chips()
-        self._key_note.setText("Clés enregistrées, actives tout de suite." if saved else "Aucune clé saisie.")
+                             "ARIA.", "note", wrap=True))
 
     def show_page(self, title: str):
         self._nav.setCurrentRow(self.PAGES.index(title))
@@ -1243,6 +1328,10 @@ class SettingsDialog(QDialog):
             "xeneon_bridge_port": self._xeneon_port.value(),
             "starhead_enabled": self._starhead_chk.isChecked(),
             "starhead_tools": list(self._starhead_tools),
+            "ai_provider": self._ai_combo.currentData(),
+            "ai_model": self._ai_model_edit.text().strip(),
+            "ai_base_url": self._ai_url_edit.text().strip().rstrip("/"),
+            "stt_engine": self._stt_combo.currentData(),
         }
         values.update({"alert_" + name: spin.value() for name, spin in self._alert_spins.items()})
         return values
@@ -1261,7 +1350,7 @@ class SettingsDialog(QDialog):
                   "Trouvé" if gl_ok else "Introuvable — normal si le jeu n'a jamais été lancé")
         probs = self._problems(values)
         warns = settings_model.warnings(values)
-        dirty = values != getattr(self, "_initial", values)
+        dirty = values != getattr(self, "_initial", values) or bool(self._typed_keys())
         if probs:
             name, text = "msgBad", "✕  " + " ".join(probs)
         elif warns:
@@ -1639,6 +1728,14 @@ class SettingsDialog(QDialog):
         values = self._collect()
         if self._problems(values):
             return
+        keys = self._typed_keys()
+        if keys:
+            try:
+                api_keys.save(keys)
+            except (ValueError, OSError) as e:
+                self._key_note.setText(f"Rien n'a été enregistré. {e}")
+                self.show_page("IA et clés")
+                return
         cfg = settings_model.merge_into_config(config.load(), values)
         config.save(cfg)
         self._initial = values

@@ -138,19 +138,19 @@ import core.config as config
 
 
 def test_tools_included_only_when_enabled(monkeypatch):
-    monkeypatch.setattr(config, "load", lambda: {"starhead_enabled": True})
+    monkeypatch.setattr(config, "load", lambda: {"ai_provider": "anthropic", "starhead_enabled": True})
     names = [t["name"] for t in ai._tools_with_cache()]
     assert "sc_trade_route" in names and "search_vehicle" in names
     assert "cache_control" in ai._tools_with_cache()[-1]
 
     assert len([n for n in names if n.startswith("sc_")]) == 14      # defaut
 
-    monkeypatch.setattr(config, "load", lambda: {"starhead_enabled": True,
+    monkeypatch.setattr(config, "load", lambda: {"ai_provider": "anthropic", "starhead_enabled": True,
                                                  "starhead_tools": ["sc_search", "sc_mining"]})
     names = [t["name"] for t in ai._tools_with_cache()]
     assert [n for n in names if n.startswith("sc_")] == ["sc_mining", "sc_search"]
 
-    monkeypatch.setattr(config, "load", lambda: {"starhead_enabled": False})
+    monkeypatch.setattr(config, "load", lambda: {"ai_provider": "anthropic", "starhead_enabled": False})
     names = [t["name"] for t in ai._tools_with_cache()]
     assert not any(n.startswith("sc_") for n in names)
 
@@ -162,15 +162,15 @@ def test_execute_tool_routes_to_starhead(monkeypatch):
         seen.append((name, args))
         return "ok"
 
-    monkeypatch.setattr(config, "load", lambda: {"starhead_enabled": True})
+    monkeypatch.setattr(config, "load", lambda: {"ai_provider": "anthropic", "starhead_enabled": True})
     monkeypatch.setattr(ai.starhead, "call_tool", fake_call)
     assert asyncio.run(ai._execute_tool("sc_where_to_buy", {"item": "P4-AR"})) == "ok"
     assert seen == [("sc_where_to_buy", {"item": "P4-AR"})]
 
-    monkeypatch.setattr(config, "load", lambda: {"starhead_enabled": False})
+    monkeypatch.setattr(config, "load", lambda: {"ai_provider": "anthropic", "starhead_enabled": False})
     assert "désactivé" in asyncio.run(ai._execute_tool("sc_where_to_buy", {"item": "P4-AR"}))
 
     # outil decoche individuellement : refuse meme si StarHead est actif
-    monkeypatch.setattr(config, "load", lambda: {"starhead_enabled": True, "starhead_tools": ["sc_mining"]})
+    monkeypatch.setattr(config, "load", lambda: {"ai_provider": "anthropic", "starhead_enabled": True, "starhead_tools": ["sc_mining"]})
     assert "désactivé" in asyncio.run(ai._execute_tool("sc_where_to_buy", {"item": "P4-AR"}))
     assert len(seen) == 1

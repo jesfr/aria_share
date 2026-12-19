@@ -6,8 +6,14 @@ conditions reelles (data/aria.log, 24 occurrences de la meme phrase,
 toujours suivies de "Je ne comprends pas ta demande.").
 """
 import numpy as np
+import pytest
 
 import core.voice as voice
+
+
+@pytest.fixture(autouse=True)
+def _groq_key(monkeypatch):
+    monkeypatch.setenv("GROQ_API_KEY", "gsk_fausse_cle_000")
 
 
 def _fake_groq_response(text: str):

@@ -6,7 +6,7 @@ import ctypes
 import ctypes.wintypes
 import math
 from PyQt6.QtWidgets import (
-    QApplication, QWidget, QPushButton, QSystemTrayIcon, QMenu, QLabel,
+    QApplication, QWidget, QPushButton, QSystemTrayIcon, QMenu, QLabel, QMessageBox,
     QFrame, QHBoxLayout, QVBoxLayout
 )
 from PyQt6.QtCore import Qt, QThread, pyqtSignal, QRect, QTimer
@@ -25,7 +25,7 @@ def _force_topmost(hwnd: int):
     _user32.SetWindowPos(hwnd, _HWND_TOPMOST, 0, 0, 0, 0,
                          _SWP_NOMOVE | _SWP_NOSIZE | _SWP_NOACTIVATE)
 
-from core.voice import record_audio, transcribe, transcribe_racing, speak, speak_from_queue, preload_kokoro, set_tts_engine, stop_speaking, beep_start, beep_end, toggle_mute, is_muted
+from core.voice import record_audio, use_groq_stt, transcribe, transcribe_racing, speak, speak_from_queue, preload_kokoro, set_tts_engine, stop_speaking, beep_start, beep_end, toggle_mute, is_muted
 import core.voice as voice
 from core.ai import ask
 from core.screenshot_watcher import get_last_context, clear_context, start as start_watcher, stop as stop_watcher, analyze as analyze_screenshot
@@ -215,7 +215,7 @@ class OverlayWindow(QWidget):
         self._init_ui()
         self._start_services()
         preload_kokoro()
-        if self._cfg.get("local_whisper_prefilter"):
+        if self._cfg.get("local_whisper_prefilter") or not use_groq_stt():
             from core.voice import preload_local_whisper
             preload_local_whisper()
         if self._cfg.get("xeneon_bridge_enabled"):
@@ -269,7 +269,7 @@ class OverlayWindow(QWidget):
         return QIcon(px)
 
     def _init_ui(self):
-        self.setWindowTitle("ARIA")
+        self.setWindowTitle("ARIA Share")
         self.setWindowFlags(
             Qt.WindowType.FramelessWindowHint |
             Qt.WindowType.WindowStaysOnTopHint |
@@ -331,7 +331,7 @@ class OverlayWindow(QWidget):
         icon = self._make_icon(64)
         self.setWindowIcon(icon)
         self._tray = QSystemTrayIcon(icon, self)
-        self._tray.setToolTip("ARIA — Co-pilote Star Citizen")
+        self._tray.setToolTip("ARIA Share — Co-pilote Star Citizen")
         tray_menu = QMenu()
         tray_menu.setStyleSheet("""
             QMenu { background: #08121f; color: #c8dce8; border: 1px solid #00c8ff44;
@@ -710,7 +710,7 @@ class OverlayWindow(QWidget):
         cfg = self._cfg
         # Global hotkey (voix)
         hotkey.start(
-            hotkey=cfg.get("hotkey", "f13"),
+            hotkey=cfg.get("hotkey", "f17"),
             press_callback=lambda: self._trigger_signal.emit(),
             release_callback=lambda: self._release_signal.emit(),
             joystick_binding=cfg.get("joystick_binding"),
@@ -718,7 +718,7 @@ class OverlayWindow(QWidget):
         )
         # Hotkey capture d'écran directe
         hotkey.set_capture_hotkey(
-            hotkey=cfg.get("capture_hotkey", "f14"),
+            hotkey=cfg.get("capture_hotkey", "f18"),
             callback=lambda: self._capture_signal.emit()
         )
 
@@ -740,8 +740,20 @@ class OverlayWindow(QWidget):
             self._chat_panel._input.setFocus()
 
     def ask_for_keys(self):
-        """Premier lancement : sans clé, ARIA démarre et ouvre la page où les saisir."""
-        self._open_settings(page="Avancé")
+        """Sans clé pour l'IA, ARIA démarre et ouvre la page où la saisir."""
+        self._open_settings(page="IA et clés")
+
+    def welcome(self):
+        """Tout premier lancement : les deux réglages à faire, puis les Paramètres."""
+        QMessageBox.information(
+            self, "Bienvenue dans ARIA Share",
+            "Deux réglages et c'est prêt :\n\n"
+            "1. Page « Contrôles » : clique sur la case « Parler à ARIA », puis appuie sur la touche "
+            "ou le bouton que tu veux utiliser.\n\n"
+            "2. Page « IA et clés » : colle ta clé gratuite Groq (bouton « Créer ma clé »). "
+            "Sans clé, les commandes vocales et l'état du vaisseau marchent quand même.\n\n"
+            "Termine par « Enregistrer ».")
+        self._open_settings()
 
     def _open_settings(self, *_, page: str | None = None):
         dlg = SettingsDialog(self, on_save=self._apply_settings)
@@ -787,7 +799,8 @@ class OverlayWindow(QWidget):
             self._refresh_telemetry_view()
         else:
             telemetry.set_thresholds(cfg)
-        if changed("local_whisper_prefilter") and cfg.get("local_whisper_prefilter"):
+        if (changed("local_whisper_prefilter", "stt_engine")
+                and (cfg.get("local_whisper_prefilter") or not use_groq_stt())):
             from core.voice import preload_local_whisper
             preload_local_whisper()
         if changed("xeneon_bridge_enabled", "xeneon_bridge_port", "xeneon_bridge_token"):
@@ -800,7 +813,7 @@ class OverlayWindow(QWidget):
         self._resize_to_content()
 
     def _on_capture_hotkey(self):
-        """Hotkey F14 : capture l'écran avec mss → analyse immédiate."""
+        """Hotkey de capture : capture l'écran avec mss → analyse immédiate."""
         from core.logger import log as _mk_log
         _log = _mk_log("capture")
         try:

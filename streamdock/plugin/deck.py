@@ -9,7 +9,7 @@ from dials import DIALS
 from widgets import KEYS
 
 _log = logging.getLogger("stardeck")
-PREFIX = "com.aria.stardeck."
+PREFIX = "com.ariashare.telemetry."
 STATUS_TEXT = {"connected": "Connecté au jeu", "waiting": "Connecté, en attente du jeu",
                "connecting": "Connexion au jeu…", "unreachable": "Jeu fermé ou télémétrie désactivée",
                "refused": "Phrase de passe refusée : copie-la depuis les options du jeu"}

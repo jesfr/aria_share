@@ -112,7 +112,7 @@ def make(tmp_path, game):
 def appear(deck, kind, context="k1", controller=None, **settings):
     if controller is None:
         controller = "Knob" if kind.startswith("encoder-") else "Keypad"
-    deck.handle({"event": "willAppear", "context": context, "action": "com.aria.stardeck." + kind,
+    deck.handle({"event": "willAppear", "context": context, "action": "com.ariashare.telemetry." + kind,
                  "payload": {"settings": settings, "controller": controller}})
     return deck.widgets[context]
 
@@ -347,7 +347,7 @@ def test_install_builds_a_self_contained_stardeck_plugin(tmp_path):
     target = tmp_path / "out"
     assert install.install(str(target), str(icons)) == ["derived"]
     manifest = json.loads((target / "manifest.json").read_text(encoding="utf-8"))
-    assert manifest["Name"] == "StarDeck"
+    assert manifest["Name"] == "ARIA Share"
     knobs = [a["UUID"] for a in manifest["Actions"] if a["Controllers"] == ["Knob"]]
     assert len(knobs) == 7 and len(manifest["Actions"]) == 21
     for name in ("main.py", "deck.py", "widgets.py", "dials.py", "sdk/client.py", "sdk/LICENSE",

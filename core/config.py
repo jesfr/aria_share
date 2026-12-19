@@ -1,22 +1,26 @@
 import json
 import os
-import shutil
 from pathlib import Path
 
 CONFIG_FILE = Path(__file__).parent.parent / "config.json"
 PROJECT_DIR = Path(__file__).parent.parent
 
 _defaults = {
-    "hotkey": "f13",
-    "capture_hotkey": "f14",
+    "hotkey": "f17",
+    "capture_hotkey": "f18",
     "capture_monitor": 1,
     "screenshot_folder": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\screenshots",
     "gamelog_path": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\Game.log",
     "knowledge_db_path": "",  # vide = data_dir()/knowledge.db
     "data_dir": "",           # vide = <projet>/data
+    "ai_provider": "groq",    # service d'IA (core/providers.py)
+    "ai_model": "",           # vide = modele conseille du service
+    "ai_base_url": "",        # service « compatible OpenAI » personnalise
+    "stt_engine": "auto",     # voix -> texte : auto | local | groq
+    "local_whisper_model": "small",  # tiny | base | small | medium
     "local_whisper_prefilter": False,  # session AM : pre-filtre STT local optionnel (faster-whisper)
     "xeneon_bridge_enabled": False,  # session AP : pont HTTP local pour le widget Xeneon Edge (off par defaut)
-    "xeneon_bridge_port": 8765,
+    "xeneon_bridge_port": 8865,
     "telemetry_enabled": True,   # lecture de la telemetrie officielle (core/telemetry)
     "telemetry_port": 2942,      # doit correspondre a grpc.client.server.port du jeu
     "telemetry_passphrase": "",  # « Game Telemetry Passphrase » du menu du jeu (secret)
@@ -33,6 +37,10 @@ _defaults = {
     "joystick_binding": None,
     "joystick_binding_2": None,
 }
+
+def load_defaults() -> dict:
+    return dict(_defaults)
+
 
 def load() -> dict:
     if CONFIG_FILE.exists():
@@ -68,30 +76,7 @@ def resolve_capture_monitor(sct_monitors: list) -> int:
 
 
 # ── Dossier données (dans le projet, session AO) ────────────────────────────
-# Les données runtime (logs, bases SQLite, caches) vivent dans le dossier
-# projet lui-même (`data/`, git-ignoré). Auparavant placées hors OneDrive
-# (%LOCALAPPDATA%\StarAI) pour eviter la synchro de gros fichiers changeants
-# -- choix abandonne (session AO) : usage strictement personnel, la synchro
-# OneDrive de ces fichiers n'est pas un probleme a resoudre cote code, et les
-# avoir dans le projet les rend directement accessibles pour l'analyse/debug
-# sans etape de copie manuelle.
-
-# Fichiers/dossiers données à migrer vers data_dir() (session AO : depuis
-# l'ancien %LOCALAPPDATA%\StarAI, avant ca depuis la racine projet)
-_LEGACY_DATA = [
-    "aria.log",
-    "aria.log.1",
-    "aria.log.2",
-    "aria.log.3",
-    "hud_learning.db",   # v1 : conserve pour la migration
-    "sc_prices.db",
-    "knowledge.db",
-    "knowledge.db-journal",
-    "usage.json",
-    ".rsi_cache",
-    "tts_cache",
-    "piper_voices",
-]
+# Les données (journaux, bases, caches) restent dans `data/`, ignoré par Git.
 
 
 def data_dir() -> Path:
@@ -108,44 +93,3 @@ def data_dir() -> Path:
 def data_path(name: str) -> Path:
     """Chemin d'un fichier de données (dans data_dir)."""
     return data_dir() / name
-
-
-def migrate_legacy_data(src_dir: Path | None = None) -> list[str]:
-    """
-    Déplace les données historiques vers data_dir() -- par défaut depuis
-    l'ancien emplacement %LOCALAPPDATA%\\StarAI (session AO : data_dir()
-    est repassé dans le projet ; avant ça, cette même fonction migrait
-    depuis la racine projet vers %LOCALAPPDATA%\\StarAI, sens inverse).
-    - destination absente  -> déplacement simple
-    - destination existante -> l'ancien devient '<nom>.legacy' dans data_dir
-      (aucune perte)
-    Un fichier verrouillé (app déjà lancée) est ignoré : retenté au prochain
-    démarrage. Retourne la liste des éléments migrés.
-    """
-    if src_dir is None:
-        local = os.environ.get("LOCALAPPDATA") or str(Path.home() / "AppData" / "Local")
-        src_dir = Path(local) / "StarAI"
-    dest_dir = data_dir()
-    moved: list[str] = []
-    for name in _LEGACY_DATA:
-        src = src_dir / name
-        if not src.exists():
-            continue
-        dest = dest_dir / name
-        try:
-            if dest.exists():
-                legacy = dest_dir / f"{name}.legacy"
-                if legacy.exists():
-                    if legacy.is_dir():
-                        shutil.rmtree(legacy)
-                    else:
-                        legacy.unlink()
-                shutil.move(str(src), str(legacy))
-                moved.append(f"{name} -> {name}.legacy")
-            else:
-                shutil.move(str(src), str(dest))
-                moved.append(name)
-        except OSError:
-            # verrouillé (app en cours ?) — on réessaiera au prochain lancement
-            pass
-    return moved

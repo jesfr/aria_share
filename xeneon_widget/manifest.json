@@ -1,7 +1,7 @@
 {
   "author": "Pilote",
-  "id": "com.aria.aria-dashboard",
-  "name": "ARIA Dashboard",
+  "id": "com.ariashare.dashboard",
+  "name": "ARIA Share",
   "description": "Statut vocal ARIA, mode de vol, télémétrie Star Citizen en direct et Paramètres d'ARIA",
   "version": "2.0.1",
   "preview_icon": "resources/icon.svg",

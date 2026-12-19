@@ -1,0 +1,4 @@
+# Les scripts Windows gardent leurs fins de ligne CRLF, y compris dans le ZIP
+*.bat -text
+*.vbs -text
+*.ps1 -text

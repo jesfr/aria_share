@@ -1,31 +1,59 @@
-# ARIA v2
+# ARIA Share
 
-Copilote vocal pour Star Citizen : overlay, voix, IA, prix lus sur les captures d'écran, et état du vaisseau par la **télémétrie officielle** du jeu.
+Copilote vocal pour Star Citizen (Windows) : tu parles, ARIA répond, passe tes commandes, lit les prix sur tes captures d'écran et suit l'état de ton vaisseau par la **télémétrie officielle** du jeu.
 
-Projet **non officiel**, ni approuvé ni pris en charge par Roberts Space Industries ou Cloud Imperium. Usage personnel et gratuit. Réservé aux adultes (conditions du SDK).
+**Projet de joueur, non officiel**, ni approuvé ni pris en charge par Roberts Space Industries ou Cloud Imperium. Gratuit, sans publicité. Réservé aux adultes (conditions du SDK).
 
-## Installer et lancer
+## Installer (débutants)
 
-Windows, avec Python 3.12.
+1. Bouton vert **Code** > **Download ZIP**.
+2. Clic droit sur le ZIP > **Propriétés** > **Débloquer** > OK, puis **Extraire tout** (par exemple dans `C:\ARIA-Share`).
+3. Double-clic sur **`INSTALLER.bat`** et réponds aux questions. Python est installé si besoin.
+4. Lance le raccourci **ARIA Share** du Bureau.
 
-1. `python -m pip install -r requirements.txt`
-2. Lancer `ARIA.bat`. Les lanceurs cherchent Python dans `C:\Python312\` : adaptez le chemin si le vôtre est ailleurs.
-3. Au premier lancement, ARIA ouvre **Paramètres > Avancé** : collez votre clé Anthropic et votre clé Groq, puis « Enregistrer les clés ».
+La suite (touche pour parler, clé gratuite, commandes, télémétrie, tes données, pannes) est dans **`NOTICE.html`** : ouvre-le d'un double-clic après l'extraction.
 
-Les clés sont écrites dans le fichier `.env` de ce dossier, qui n'est jamais versionné. On peut aussi créer ce fichier à la main avec `ANTHROPIC_API_KEY=` et `GROQ_API_KEY=`. L'utilisation de ces deux services est facturée par leurs éditeurs.
+## Quelle IA ?
 
-## Activer la télémétrie
+| Service | Prix | Ce qu'il faut |
+|---|---|---|
+| **Groq** (par défaut) | gratuit, environ 100 questions par jour | une clé à créer en 2 minutes |
+| Claude, OpenAI, Mistral, Gemini, OpenRouter | facturé par le service | ta clé |
+| Ollama | gratuit, sur ton PC | un PC puissant |
+| Autre service compatible OpenAI | selon le service | son adresse |
 
-1. En jeu : Options > Comms, FOIP, VR & Head Tracking > « Game Telemetry » = Yes
-2. Copier « Game Telemetry Passphrase »
-3. Dans ARIA : Paramètres > Télémétrie, coller la phrase, puis « Tester »
+Tout se règle dans **Paramètres > IA et clés**. Sans aucune clé, la reconnaissance vocale (sur le PC), les commandes et les alertes fonctionnent ; seules les questions à l'IA attendent une clé.
 
-Les données de télémétrie et la phrase de passe restent sur ce PC.
+## Compris dans le dépôt
 
-## Compléments
+- **Widget Corsair Xeneon Edge d'ARIA** (`xeneon_widget/`).
+- **[CLAVIS](clavis/README.md)** : affiche à quoi sert chaque bouton de ton HOTAS, à l'écran et sur le Xeneon Edge.
+- **Plugin StreamDock** : voir [streamdock/README.md](streamdock/README.md).
 
-- **Écran Corsair Xeneon Edge** : `python package_widget.py` fabrique `aria-dashboard.icuewidget`, à importer dans iCUE. Activer le pont dans Paramètres > Intégrations et coller le jeton dans le widget.
-- **StreamDock** : voir [streamdock/README.md](streamdock/README.md).
+L'installateur fabrique les fichiers `.icuewidget` à importer dans iCUE.
+
+## Aide et confidentialité
+
+Ouvre une « Issue » sur ce dépôt. N'y colle jamais de clé, de phrase secrète ni de journal complet. Le détail de ce qui quitte ton PC est dans `NOTICE.html`, partie « Tes données ».
+
+<!-- DON PAYPAL : à activer en remplaçant TON_PSEUDO_PAYPAL et NOM_AFFICHÉ, puis en retirant ces marques de commentaire.
+
+## Soutenir le projet
+
+[![Faire un don avec PayPal](https://img.shields.io/badge/Faire%20un%20don-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/TON_PSEUDO_PAYPAL)
+
+Don libre et facultatif à **NOM_AFFICHÉ**, l'auteur d'ARIA Share, pour le développement de l'outil. Roberts Space Industries ne collecte pas ces dons et ne les cautionne pas. Un don ne donne aucun avantage : ni fonction, ni accès anticipé, ni assistance prioritaire.
+
+-->
+
+## Pour les développeurs
+
+```powershell
+python -m pip install -r requirements-dev.txt
+python -m pytest tests -q
+```
+
+Les tests de CLAVIS se lancent depuis `clavis/`. Aucun test n'envoie de touche ni n'appelle un vrai service.
 
 ## Licences
 

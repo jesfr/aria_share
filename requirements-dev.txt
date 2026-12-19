@@ -1,0 +1,4 @@
+-r requirements.txt
+-r clavis/requirements.txt
+pytest
+pytest-asyncio

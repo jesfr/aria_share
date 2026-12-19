@@ -53,7 +53,7 @@ class ProfileDialog(QDialog):
         self._init_ui()
 
     def _init_ui(self):
-        self.setWindowTitle("ARIA — Profil pilote")
+        self.setWindowTitle("ARIA Share — Profil pilote")
         self.setMinimumSize(520, 640)
         self.setWindowFlags(Qt.WindowType.Dialog | Qt.WindowType.WindowStaysOnTopHint)
         self.setStyleSheet(_STYLE)

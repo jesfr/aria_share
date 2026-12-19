@@ -57,7 +57,7 @@ class TelemetryPanel(QWidget):
                          Qt.WindowType.FramelessWindowHint |
                          Qt.WindowType.WindowStaysOnTopHint |
                          Qt.WindowType.WindowDoesNotAcceptFocus)
-        self.setWindowTitle("ARIA — Télémétrie")
+        self.setWindowTitle("ARIA Share — Télémétrie")
         self.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
         self.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating)
         self.setStyleSheet(_STYLE)

@@ -249,7 +249,7 @@ async def extract_screen_data(image_path: Path) -> dict:
         b64 = _img_to_b64(_resize_to_max(image))
         resp = llm.messages(
             "screen_parser",
-            model=llm.MODEL_VISION,
+            model=llm.vision_model(),
             max_tokens=2500,
             messages=[{"role": "user", "content": [
                 {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},
@@ -270,7 +270,7 @@ async def extract_screen_data(image_path: Path) -> dict:
         content.append({"type": "text", "text": _EXTRACTION_PROMPT_TILED})
         resp = llm.messages(
             "screen_parser",
-            model=llm.MODEL_VISION,
+            model=llm.vision_model(),
             max_tokens=2500,
             messages=[{"role": "user", "content": content}],
             output_config={"format": {"type": "json_schema", "schema": _JSON_SCHEMA}}
@@ -298,7 +298,7 @@ async def extract_screen_data(image_path: Path) -> dict:
         content.append({"type": "text", "text": _EXTRACTION_PROMPT_TILED})
         resp = llm.messages(
             "screen_parser",
-            model=llm.MODEL_VISION_FALLBACK,
+            model=llm.vision_fallback_model(),
             max_tokens=2500,
             messages=[{"role": "user", "content": content}],
             output_config={"format": {"type": "json_schema", "schema": _JSON_SCHEMA}}
@@ -330,7 +330,7 @@ async def extract_screen_data(image_path: Path) -> dict:
                     b64 = _img_to_b64(_resize_to_max(image))
                     resp = llm.messages(
                         "screen_parser",
-                        model=llm.MODEL_VISION_FALLBACK,
+                        model=llm.vision_fallback_model(),
                         max_tokens=2500,
                         messages=[{"role": "user", "content": [
                             {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},

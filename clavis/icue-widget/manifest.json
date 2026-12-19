@@ -1,0 +1,13 @@
+{
+  "author": "CLAVIS",
+  "id": "com.ariashare.clavis-hotas",
+  "name": "CLAVIS HOTAS (Share)",
+  "description": "Affiche en direct l'action liée au dernier bouton HOTAS actionné (connecté au bus local de l'app CLAVIS)",
+  "version": "1.6.0",
+  "preview_icon": "resources/icon.svg",
+  "min_app_version": "5.45",
+  "min_framework_version": "1.0.0",
+  "interactive": true,
+  "os": [{ "platform": "windows" }],
+  "supported_devices": [{ "type": "dashboard_lcd" }]
+}

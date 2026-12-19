@@ -34,7 +34,7 @@ import time
 from pathlib import Path
 from typing import Callable, Optional
 
-from core import config, settings_model, telemetry
+from core import api_keys, config, settings_model, telemetry
 
 _log = logging.getLogger("settings_api")
 
@@ -195,8 +195,7 @@ class SettingsApi:
             "profile": {"main_ship": p.get("main_ship") or "", "home_base": p.get("home_base") or "",
                         "notes": len(p.get("notes", []))},
             "xeneon": {"running": xeneon_bridge.is_running(), "port": xeneon_bridge.current_port()},
-            "api_keys": {"ANTHROPIC_API_KEY": bool(os.environ.get("ANTHROPIC_API_KEY")),
-                         "GROQ_API_KEY": bool(os.environ.get("GROQ_API_KEY"))},
+            "api_keys": {name: bool(os.environ.get(name)) for name in api_keys.KEYS},
             "data_dir": str(config.data_dir()),
             "hotkeys_running": hotkey.is_running(),
             "pc_dialog_open": bool(self._pc_dialog_open()),

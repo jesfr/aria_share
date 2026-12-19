@@ -1,0 +1,19 @@
+capture:
+  backend: rawinput        # rawinput | sdl | replay
+overlay:
+  mode: toast
+  anchor: bottom-right
+  toast_ttl_ms: 2500
+  opacity: 0.85
+  hide_from_capture: false
+  mute:
+    controls: ["vpc_alpha_L:btn1", "*:x", "*:y"]
+    categories: ["Axes"]
+bus:
+  host: 127.0.0.1
+  port: 8741
+  lan_client: true         # expose le client web sur le LAN
+games:
+  dcs:
+    aircraft: "F-16C_50"
+language: fr

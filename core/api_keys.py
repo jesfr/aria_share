@@ -7,10 +7,10 @@ from __future__ import annotations
 import os
 import re
 
-from core import config
+from core import config, providers
 
-KEYS = ("ANTHROPIC_API_KEY", "GROQ_API_KEY")
-_VALID = re.compile(r"[A-Za-z0-9_\-]{10,}")
+KEYS = providers.KEY_NAMES
+_VALID = re.compile(r"[A-Za-z0-9_.\-]{10,}")
 
 
 def env_file():
@@ -18,7 +18,11 @@ def env_file():
 
 
 def missing() -> list[str]:
-    return [k for k in KEYS if not os.environ.get(k)]
+    """Clé nécessaire à l'IA choisie et absente (la voix marche aussi sans clé)."""
+    p = providers.current()
+    if p.id == "custom" or not p.key_env or os.environ.get(p.key_env):
+        return []
+    return [p.key_env]
 
 
 def save(values: dict[str, str]) -> list[str]:

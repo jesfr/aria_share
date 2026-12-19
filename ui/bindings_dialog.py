@@ -154,7 +154,7 @@ class _DirectCmdDialog(QDialog):
 class BindingsDialog(QDialog):
     def __init__(self, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("ARIA — Commandes vocales SC")
+        self.setWindowTitle("ARIA Share — Commandes vocales SC")
         self.setWindowFlags(Qt.WindowType.Dialog | Qt.WindowType.WindowStaysOnTopHint)
         self.setStyleSheet(_STYLE)
         self.setMinimumSize(750, 700)

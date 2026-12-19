@@ -18,7 +18,7 @@ Dans le jeu, Options > Comms, FOIP, VR & Head Tracking :
 - **Game Telemetry Actions** : Yes (sans quoi les touches ne peuvent rien déclencher)
 - **Game Telemetry Debug Info** : seulement pour les FPS et le réseau
 
-La phrase de passe et le port (2942 par défaut) sont repris de `config.json` d'ARIA v2 : rien à saisir dans StreamDock. Les champs n'apparaissent dans les réglages d'une action que si le jeu refuse la phrase.
+La phrase de passe et le port (2942 par défaut) sont repris de `config.json` d'ARIA Share : rien à saisir dans StreamDock. Les champs n'apparaissent dans les réglages d'une action que si le jeu refuse la phrase.
 
 ## Molettes
 
