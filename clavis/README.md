@@ -16,6 +16,18 @@ et ne s'y accroche pas.
 
 `Arreter CLAVIS.bat` le ferme.
 
+## La liste des touches
+
+Tu n'as aucun fichier à copier : à chaque démarrage, CLAVIS cherche l'export sur
+les disques C à L, dans `StarCitizen\LIVE` ou `Roberts Space Industries\StarCitizen\LIVE`
+(à la racine du disque ou un dossier en dessous), et le copie dans
+`clavis\samples\star_citizen\`. Après un nouvel export, relance CLAVIS ; si un autre
+profil reste sélectionné, choisis le nouveau dans le menu « Profil » de l'icône.
+
+S'il ne trouve rien (jeu rangé ailleurs), copie le fichier `.xml` depuis
+`StarCitizen\LIVE\user\client\0\controls\mappings\` vers
+`clavis\samples\star_citizen\` (crée ce dossier s'il n'existe pas).
+
 ## Widget Xeneon Edge
 
 Importe `clavis-hotas-share.icuewidget` (à la racine du dossier) dans iCUE.
